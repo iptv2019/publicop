@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Moon, Sun, Landmark, Activity, Building2, Scale, Gavel, MapPin, ExternalLink,
   ShieldCheck, Info, MessageSquare, Heart, Eye, Smile, TrendingUp, Sparkles, Radio,
@@ -13,18 +13,21 @@ import { ChartCard, VolumeChart, SentimentDonut, TopicBarChart, OutletChart, Sen
 import { DataTable } from "./components/DataTable";
 import { FilterBar, RANGE_DAYS, emptyFilters, countFilters, type FilterState, type RangeKey } from "./components/Filters";
 import { AutomationCard } from "./components/AutomationCard";
-import { mergeArticles, refreshFromFeeds, loadCache, saveCache, lastNoon, type SyncRecord } from "./lib/live";
+import { BRASILIA, mergeArticles, refreshFromFeeds, loadCache, saveCache, lastNoon, startOfBrasiliaDay } from "./lib/live";
 import feedSnapshot from "./data/feed.json";
 
 const DAY = 86400000;
 
 interface FeedFile {
   updatedAt: string | null;
+  coverageThrough?: string;
   items: Article[];
 }
 
 const FEED = feedSnapshot as unknown as FeedFile;
 const BUILD_ITEMS: Article[] = Array.isArray(FEED.items) ? FEED.items : [];
+const COVERAGE_THROUGH = FEED.coverageThrough ? Date.parse(FEED.coverageThrough) : null;
+const BUILD_SYNC = FEED.updatedAt ? Date.parse(FEED.updatedAt) : null;
 
 function applySegments(posts: Article[], f: FilterState) {
   return posts.filter(p =>
@@ -93,7 +96,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
   }, [filtered, outletStats]);
 
   const activeFilterCount = countFilters(filters);
-  const rangeLabel = `${new Date(cutoff).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })} — ${new Date(reference).toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" })}`;
+  const rangeLabel = `${new Date(cutoff).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })} — ${new Date(reference).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short", year: "numeric" })}`;
 
   const topicChips = useMemo(() => {
     const map = new Map<string, number>();
@@ -195,7 +198,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
                     <p className="line-clamp-2 text-xs font-semibold leading-snug text-slate-800 group-hover:text-emerald-700 dark:text-slate-200 dark:group-hover:text-emerald-400">{p.text}</p>
                     <div className="mt-1 flex items-center gap-2 text-[10px] text-slate-400">
                       <span className="font-bold" style={{ color: Object.values(OUTLETS).find(o => o.name === p.author)?.color }}>{p.author}</span>
-                      <span>{new Date(p.timestamp).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</span>
+                      <span>{new Date(p.timestamp).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })}</span>
                       <span>· {fmt(p.engagement)} interações</span>
                       <ExternalLink className="h-2.5 w-2.5" />
                     </div>
@@ -217,7 +220,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-x-2 text-[11px]">
                       <span className="font-bold text-slate-900 dark:text-white">{p.author}</span>
-                      <span className="text-slate-400">{new Date(p.timestamp).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</span>
+                      <span className="text-slate-400">{new Date(p.timestamp).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })}</span>
                       <span className="rounded-full px-1.5 py-0.5 text-[9px] font-bold" style={{ background: TONE_COLORS[p.tone] + "1a", color: TONE_COLORS[p.tone] }}>{p.tone}</span>
                       {newIds.has(p.id) && <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[9px] font-black text-white">NOVA</span>}
                     </div>
@@ -251,57 +254,65 @@ export default function App() {
   const [dark, setDark] = useState(false);
   const [liveItems, setLiveItems] = useState<Article[]>(() => {
     const cached = loadCache();
-    return cached?.items?.length ? cached.items : BUILD_ITEMS;
+    return cached && cached.at > (COVERAGE_THROUGH ?? 0) ? mergeArticles(BUILD_ITEMS, cached.items) : BUILD_ITEMS;
   });
   const [syncState, setSyncState] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [syncMessage, setSyncMessage] = useState("");
   const [lastSync, setLastSync] = useState<number | null>(() => {
-    if (FEED.updatedAt) return new Date(FEED.updatedAt).getTime();
     const cached = loadCache();
-    return cached?.at ?? null;
+    if (cached && cached.at > Math.max(COVERAGE_THROUGH ?? 0, BUILD_SYNC ?? 0)) return cached.at;
+    return COVERAGE_THROUGH === null ? BUILD_SYNC : null;
   });
+  const syncing = useRef(false);
 
   useEffect(() => { document.documentElement.classList.toggle("dark", dark); }, [dark]);
 
   const runSync = useCallback(async (manual = false) => {
+    if (syncing.current) return;
+    syncing.current = true;
     setSyncState("loading");
     setSyncMessage(manual ? "Consultando feeds dos veículos…" : "Atualização automática das 12h em andamento…");
     try {
       const rec = await refreshFromFeeds();
-      if (rec.sources === 0) throw new Error("Nenhum feed respondeu (proxies de CORS indisponíveis neste ambiente).");
-      const merged = mergeArticles([...ARTICLES, ...liveItems], rec.items);
-      const stored: SyncRecord = { ...rec, items: merged.filter(a => (a.url ?? "").includes("http") && !ARTICLES.some(b => b.id === a.id)) };
-      saveCache(stored);
-      setLiveItems(stored.items);
+      const merged = mergeArticles(liveItems, rec.items);
+      saveCache({ ...rec, items: merged.slice(0, 400) });
+      setLiveItems(merged);
       setLastSync(rec.at);
-      const addedToday = rec.items.filter(a => a.timestamp >= lastNoon(new Date(rec.at)).getTime()).length;
+      const previous = new Set(liveItems.map(article => article.id));
+      const added = merged.filter(article => !previous.has(article.id));
+      const addedToday = added.filter(article => article.timestamp >= startOfBrasiliaDay(rec.at)).length;
+      const date = new Date(rec.at).toLocaleDateString("pt-BR", { timeZone: BRASILIA });
       setSyncState("success");
       setSyncMessage(
-        `${rec.fetched} matérias do governo coletadas em ${rec.sources} feeds; ${addedToday} com data de hoje.` +
+        `${rec.sources} feeds consultados. ${added.length} novas matérias; ${addedToday} publicadas em ${date}.` +
         (rec.errors.length ? ` ${rec.errors.length} feed(s) indisponível(is): ${rec.errors.slice(0, 3).join(" · ")}` : "")
       );
     } catch (err) {
       const msg = (err as Error).message;
       setSyncState("error");
-      setSyncMessage(`Não foi possível buscar agora: ${msg} O painel segue com o snapshot publicado pelo build diário (GitHub Actions). Tente novamente mais tarde.`);
+      setSyncMessage(`Não foi possível buscar agora: ${msg} As matérias anteriores foram mantidas. Tente novamente mais tarde.`);
+    } finally {
+      syncing.current = false;
     }
   }, [liveItems]);
 
-  // Tentativa automática: uma vez por dia após as 12h de Brasília.
   useEffect(() => {
     const now = new Date();
+    const today = startOfBrasiliaDay(now.getTime());
+    if (COVERAGE_THROUGH !== null && today <= startOfBrasiliaDay(COVERAGE_THROUGH) + DAY) return;
     const noon = lastNoon(now);
     const key = "pa-brasil-autorefresh";
     const lastAuto = Number(localStorage.getItem(key) ?? 0);
-    const buildFresh = FEED.updatedAt ? new Date(FEED.updatedAt).getTime() >= noon.getTime() : false;
-    const alreadyToday = lastAuto >= noon.getTime() || buildFresh;
-    if (!alreadyToday && now.getTime() >= noon.getTime()) {
-      localStorage.setItem(key, String(Date.now()));
-      const t = setTimeout(() => { void runSync(false); }, 2500);
+    const alreadyToday = lastAuto >= noon.getTime() || (lastSync ?? 0) >= noon.getTime();
+    if (!alreadyToday && noon.getTime() >= today) {
+      const t = setTimeout(() => {
+        if (syncing.current) return;
+        localStorage.setItem(key, String(Date.now()));
+        void runSync(false);
+      }, 2500);
       return () => clearTimeout(t);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [lastSync, runSync]);
 
   const reference = useMemo(() => {
     const latestLive = liveItems.reduce((m, a) => Math.max(m, a.timestamp), 0);
@@ -310,15 +321,9 @@ export default function App() {
 
   const corpus = useMemo(() => mergeArticles(ARTICLES, liveItems), [liveItems]);
 
-  const newIds = useMemo(() => {
-    const noon = lastNoon(new Date()).getTime();
-    return new Set(liveItems.filter(a => a.timestamp >= noon).map(a => a.id));
-  }, [liveItems]);
-
-  const addedToday = useMemo(() => {
-    const noon = lastNoon(new Date()).getTime();
-    return corpus.filter(a => a.timestamp >= noon).length;
-  }, [corpus]);
+  const today = startOfBrasiliaDay();
+  const newIds = useMemo(() => new Set(liveItems.filter(article => article.timestamp >= today).map(article => article.id)), [liveItems, today]);
+  const addedToday = newIds.size;
 
   const counts = useMemo(() => ({
     articles: corpus.length,
@@ -394,6 +399,7 @@ export default function App() {
 
         <AutomationCard
           lastSync={lastSync}
+          coverageThrough={COVERAGE_THROUGH}
           syncState={syncState}
           syncMessage={syncMessage}
           addedToday={addedToday}
@@ -414,7 +420,7 @@ export default function App() {
         <Dashboard articles={corpus} reference={reference} dark={dark} accent="#047857" newIds={newIds} />
 
         <footer className="flex flex-col items-center justify-between gap-2 pb-6 pt-2 text-center text-[11px] text-slate-400 sm:flex-row sm:text-left dark:text-slate-500">
-          <p>PolictsAnalysis Brasil · Opção A · {counts.articles} matérias de {counts.outlets} veículos, entre {new Date(DATASET_START).toLocaleDateString("pt-BR")} e {new Date(counts.latest).toLocaleDateString("pt-BR")}. Atualização automática diária às 12h (Brasília).</p>
+          <p>PolictsAnalysis Brasil · Opção A · {counts.articles} matérias de {counts.outlets} veículos, entre {new Date(DATASET_START).toLocaleDateString("pt-BR", { timeZone: BRASILIA })} e {new Date(counts.latest).toLocaleDateString("pt-BR", { timeZone: BRASILIA })}. Atualização automática diária às 12h (Brasília).</p>
           <p className="inline-flex items-center gap-1.5"><TrendingUp className="h-3.5 w-3.5" /> Engajamento e alcance estimados · tom classificado por palavras-chave</p>
         </footer>
       </main>

@@ -26,18 +26,24 @@ no corpus.
 4. **Publicação** — grava `src/data/feed.json` (até 400 matérias), faz commit e rebuild.
    O painel importa o JSON no build; KPIs, gráficos, insights e tabela recalculam.
 
-## Fallback no navegador
+## Busca no painel
 
-Ao abrir o painel depois das 12h, ele tenta uma atualização automática (uma vez por dia)
-usando proxies CORS públicos para ler os mesmos feeds. O resultado é guardado em
-`localStorage`. Se os proxies estiverem indisponíveis, o painel mantém o snapshot do
-build e informa o usuário; nenhuma métrica é inventada.
+O botão **Buscar agora** consulta `/api/news`, que lê os mesmos feeds diretamente na
+Netlify. O painel combina o resultado com o snapshot e mantém um cache no navegador.
+Se a coleta falhar, as matérias anteriores continuam disponíveis.
+
+O snapshot de teste cobre publicações até **05/12/2026**, no horário de Brasília. Em
+**06/12/2026**, a busca automática ao abrir o painel fica suspensa para que o clique
+seja o primeiro a trazer as matérias do dia. Para repetir o teste, abra uma nova
+janela anônima. Fora desse intervalo, o painel tenta atualizar ao abrir depois das
+12h, uma vez por dia.
 
 ## Comandos
 
 ```bash
 node scripts/ingest.mjs --dry-run   # simula, sem gravar
 node scripts/ingest.mjs             # atualiza src/data/feed.json
+node scripts/ingest.mjs --through=2026-12-05 # limita o snapshot a publicações até 05/12 (Brasília)
 npm run build                       # recompila o painel
 ```
 
