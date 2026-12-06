@@ -3,13 +3,7 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
-
-# O painel é uma página única: sem rotas no servidor.
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  NODE_VERSION = "24"
 
 [[headers]]
   for = "/*"

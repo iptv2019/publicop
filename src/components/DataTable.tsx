@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { ArrowUpDown, ArrowUp, ArrowDown, ChevronLeft, ChevronRight, BadgeCheck, Search, Download, ExternalLink, Newspaper } from "lucide-react";
 import { fmt, fmtFull, TONE_COLORS, OUTLETS, topicColor, type Article } from "../lib/data";
+import { BRASILIA } from "../lib/live";
 
 type SortKey = "timestamp" | "engagement" | "views" | "toneScore" | "likes" | "author";
 type SortDir = "asc" | "desc";
@@ -92,8 +93,8 @@ export function DataTable({ posts, search, setSearch, onExport, title = "Reporta
               return (
                 <tr key={p.id} className="transition-colors hover:bg-slate-50 dark:hover:bg-slate-800/40">
                   <td className="whitespace-nowrap px-4 py-3.5 text-xs text-slate-500 dark:text-slate-400">
-                    <div className="font-semibold text-slate-700 dark:text-slate-200">{new Date(p.timestamp).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })}</div>
-                    <div className="text-[11px] text-slate-400">{new Date(p.timestamp).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" })}</div>
+                    <div className="font-semibold text-slate-700 dark:text-slate-200">{new Date(p.timestamp).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })}</div>
+                    <div className="text-[11px] text-slate-400">{new Date(p.timestamp).toLocaleTimeString("pt-BR", { timeZone: BRASILIA, hour: "2-digit", minute: "2-digit" })}</div>
                   </td>
                   <td className="px-4 py-3.5">
                     <div className="flex items-center gap-2">

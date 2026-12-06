@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@netlify/server": "^0.1.6",
     "clsx": "2.1.1",
     "lucide-react": "^1.84.0",
     "react": "19.2.6",

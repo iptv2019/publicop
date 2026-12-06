@@ -3,7 +3,7 @@ import {
   RefreshCw, Clock, CheckCircle2, AlertCircle, ChevronDown, Server, ListChecks,
   GitBranch, Database, Calculator, LayoutDashboard, CalendarClock, Zap,
 } from "lucide-react";
-import { SOURCES, nextNoon, lastNoon, REFRESH_CRON_UTC } from "../lib/live";
+import { BRASILIA, SOURCES, nextNoon, startOfBrasiliaDay, REFRESH_CRON_UTC } from "../lib/live";
 
 function countdown(target: Date, now: number) {
   const ms = Math.max(0, target.getTime() - now);
@@ -20,8 +20,9 @@ const STEPS = [
   { icon: <Database className="h-4 w-4" />, n: "4", title: "Publicação", desc: "Grava src/data/feed.json e recompila o painel estático. O painel recalcula KPIs, gráficos e tabela." },
 ];
 
-export function AutomationCard({ lastSync, syncState, syncMessage, addedToday, onRefresh, totalLive }: {
+export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessage, addedToday, onRefresh, totalLive }: {
   lastSync: number | null;
+  coverageThrough: number | null;
   syncState: "idle" | "loading" | "success" | "error";
   syncMessage: string;
   addedToday: number;
@@ -38,8 +39,9 @@ export function AutomationCard({ lastSync, syncState, syncMessage, addedToday, o
   }, []);
 
   const next = nextNoon(new Date(now));
-  const last = lastNoon(new Date(now));
-  const doneToday = lastSync !== null && lastSync >= last.getTime();
+  const doneToday = lastSync !== null && lastSync >= startOfBrasiliaDay(now);
+  const showingSnapshot = lastSync === null && coverageThrough !== null;
+  const shownDate = lastSync ?? coverageThrough;
 
   return (
     <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
@@ -54,7 +56,7 @@ export function AutomationCard({ lastSync, syncState, syncMessage, addedToday, o
         <div className="flex flex-wrap items-center gap-2">
           <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-bold ${doneToday ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300" : "bg-amber-50 text-amber-700 dark:bg-amber-950/50 dark:text-amber-300"}`}>
             {doneToday ? <CheckCircle2 className="h-3.5 w-3.5" /> : <Clock className="h-3.5 w-3.5" />}
-            {doneToday ? "Atualizado hoje" : "Aguardando 12h"}
+            {doneToday ? "Atualizado hoje" : "Aguardando atualização"}
           </span>
           <button onClick={onRefresh} disabled={syncState === "loading"} className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-emerald-800 disabled:cursor-wait disabled:opacity-60">
             <RefreshCw className={`h-3.5 w-3.5 ${syncState === "loading" ? "animate-spin" : ""}`} />
@@ -67,14 +69,14 @@ export function AutomationCard({ lastSync, syncState, syncMessage, addedToday, o
         <div className="bg-white p-4 dark:bg-slate-900">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Próxima execução</p>
           <p className="mt-1 font-mono text-lg font-black text-slate-900 dark:text-white">{countdown(next, now)}</p>
-          <p className="text-[11px] text-slate-400">{next.toLocaleDateString("pt-BR", { day: "2-digit", month: "short" })} · 12:00 BRT</p>
+          <p className="text-[11px] text-slate-400">{next.toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })} · 12:00 BRT</p>
         </div>
         <div className="bg-white p-4 dark:bg-slate-900">
-          <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Última atualização</p>
+          <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{showingSnapshot ? "Base de notícias até" : "Última atualização"}</p>
           <p className="mt-1 text-lg font-black text-slate-900 dark:text-white">
-            {lastSync ? new Date(lastSync).toLocaleDateString("pt-BR", { day: "2-digit", month: "short" }) : "—"}
+            {shownDate !== null ? new Date(shownDate).toLocaleDateString("pt-BR", { timeZone: BRASILIA }) : "—"}
           </p>
-          <p className="text-[11px] text-slate-400">{lastSync ? new Date(lastSync).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) : "snapshot do corpus"}</p>
+          <p className="text-[11px] text-slate-400">{lastSync ? `${new Date(lastSync).toLocaleTimeString("pt-BR", { timeZone: BRASILIA, hour: "2-digit", minute: "2-digit" })} · Brasília` : "Base inicial do painel"}</p>
         </div>
         <div className="bg-white p-4 dark:bg-slate-900">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Novas hoje</p>
@@ -91,7 +93,7 @@ export function AutomationCard({ lastSync, syncState, syncMessage, addedToday, o
       </div>
 
       {(syncState === "success" || syncState === "error") && (
-        <div className={`flex items-start gap-2 border-t px-5 py-3 text-[11px] font-medium ${syncState === "success" ? "border-emerald-100 bg-emerald-50/60 text-emerald-800 dark:border-emerald-950 dark:bg-emerald-950/20 dark:text-emerald-300" : "border-amber-100 bg-amber-50/70 text-amber-800 dark:border-amber-950 dark:bg-amber-950/20 dark:text-amber-300"}`}>
+        <div role="status" className={`flex items-start gap-2 border-t px-5 py-3 text-[11px] font-medium ${syncState === "success" ? "border-emerald-100 bg-emerald-50/60 text-emerald-800 dark:border-emerald-950 dark:bg-emerald-950/20 dark:text-emerald-300" : "border-amber-100 bg-amber-50/70 text-amber-800 dark:border-amber-950 dark:bg-amber-950/20 dark:text-amber-300"}`}>
           {syncState === "success" ? <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0" /> : <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />}
           <span>{syncMessage}</span>
         </div>
@@ -134,7 +136,7 @@ export function AutomationCard({ lastSync, syncState, syncMessage, addedToday, o
                 <span className="inline-flex items-center gap-1.5"><LayoutDashboard className="h-3.5 w-3.5 text-slate-400" /> Saída: <code className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] dark:bg-slate-800">src/data/feed.json</code></span>
               </div>
               <p className="mt-2 text-[10px] leading-relaxed text-slate-400">
-                O cron do GitHub pode atrasar alguns minutos em horários de pico; use “Buscar agora” para atualizar na hora. O tempo do navegador tentará atualizar sozinho uma vez por dia após as 12h quando houver conexão com os feeds. Engajamento e alcance são estimados; manchetes, datas e links são da publicação original.
+                Use “Buscar agora” para consultar os feeds diretamente. Fora do dia reservado para o teste manual, o painel também tenta atualizar uma vez por dia após as 12h. Engajamento e alcance são estimados; manchetes, datas e links são da publicação original.
               </p>
             </div>
           </div>
