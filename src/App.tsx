@@ -13,6 +13,7 @@ import { ChartCard, VolumeChart, SentimentDonut, TopicBarChart, OutletChart, Sen
 import { DataTable } from "./components/DataTable";
 import { FilterBar, RANGE_DAYS, emptyFilters, countFilters, type FilterState, type RangeKey } from "./components/Filters";
 import { AutomationCard } from "./components/AutomationCard";
+import { ApprovalModel } from "./components/ApprovalModel";
 import { BRASILIA, mergeArticles, refreshFromFeeds, loadCache, saveCache, lastNoon, startOfBrasiliaDay } from "./lib/live";
 import feedSnapshot from "./data/feed.json";
 
@@ -376,7 +377,7 @@ export default function App() {
             </div>
             <h2 className="mt-1.5 font-serif text-2xl font-bold tracking-tight sm:text-3xl">O Governo Brasileiro na cobertura da imprensa</h2>
             <p className="mt-1 max-w-2xl text-sm text-slate-500 dark:text-slate-400">
-              Executivo, Congresso, STF, economia, segurança e Amazônia nas manchetes dos veículos. <b className="text-slate-700 dark:text-slate-200">{fmtFull(counts.articles)} matérias reais</b> de {counts.outlets} veículos.
+              Executivo, Congresso, STF, economia, segurança e Amazônia nas manchetes dos veículos, com um modelo discreto de aprovação e avaliação calculado somente a partir dessas matérias. <b className="text-slate-700 dark:text-slate-200">{fmtFull(counts.articles)} matérias reais</b> de {counts.outlets} veículos.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -384,6 +385,8 @@ export default function App() {
             <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-900"><MapPin className="h-3.5 w-3.5" /> {new Set(corpus.map(a => a.region)).size} regiões</span>
           </div>
         </div>
+
+        <ApprovalModel articles={corpus} reference={reference} />
 
         <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {powers.map(p => (

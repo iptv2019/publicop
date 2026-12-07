@@ -62,3 +62,28 @@ O painel tem uma única página — Governo Brasileiro — sem as abas individua
 Flávio Bolsonaro. As notícias sobre ambos continuam entrando quando são do governo
 (ministérios, Congresso, STF, economia etc.) e podem ser filtradas por veículo, tema,
 tom e região.
+
+## Modelo de aprovação e avaliação
+
+A página inicial exibe, logo após a apresentação, um modelo editorial de
+aprovação/reprovação e avaliação (Ótimo, Bom, Ruim, Péssimo e Regular)
+calculado somente a partir das matérias do corpus. Nenhuma pesquisa de opinião
+ou agregador entra no cálculo.
+
+- Janela móvel de 14 dias encerrada na matéria relevante mais recente.
+- Base matemática neutra no início da janela: aprovação/reprovação 50/50 e
+  avaliação 10/25/20/15/30, sempre somando 100%.
+- Matérias cujo assunto principal é Flávio Bolsonaro ficam fora, para não
+  transformar desgaste da oposição em reprovação do governo.
+- Saldo diário `S = 20 × média do tom das manchetes`, limitado a [-10, +10].
+  Dias sem cobertura ou com menos de cinco matérias relevantes têm `S = 0`
+  e não movem o modelo, para uma manchete isolada não dominar o resultado.
+- Movimentos diários: aprovação `+0,35 × S`; Ótimo `+0,08 × S`;
+  Bom `+0,20 × S`; Ruim `−0,14 × S`; Péssimo `−0,10 × S`;
+  Regular `−0,04 × S` ponto percentual.
+- O tom vem da classificação por palavras-chave já usada no painel; o
+  engajamento estimado não é usado. Os percentuais exibidos têm uma casa
+  decimal e preservam a soma exata de 100%.
+
+É um termômetro da cobertura jornalística acompanhada, não uma medição direta
+da opinião da população.
