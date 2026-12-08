@@ -1,3 +1,5 @@
+# PolictsAnalysis Brasil — configuração de deploy na Netlify
+# Modelo de aprovação e avaliação na página inicial (commit 22ba075)
 [build]
   command = "npm run build"
   publish = "dist"
