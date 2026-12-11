@@ -377,7 +377,7 @@ export default function App() {
             </div>
             <h2 className="mt-1.5 font-serif text-2xl font-bold tracking-tight sm:text-3xl">O Governo Brasileiro na cobertura da imprensa</h2>
             <p className="mt-1 max-w-2xl text-sm text-slate-500 dark:text-slate-400">
-              Executivo, Congresso, STF, economia, segurança e Amazônia nas manchetes dos veículos, com um modelo discreto de aprovação e avaliação calculado somente a partir dessas matérias. <b className="text-slate-700 dark:text-slate-200">{fmtFull(counts.articles)} matérias reais</b> de {counts.outlets} veículos.
+              Executivo, Congresso, STF, economia, segurança e Amazônia nas manchetes dos veículos, com um modelo discreto de aprovação e avaliação ancorado na AtlasIntel e movido dia a dia por essas matérias. <b className="text-slate-700 dark:text-slate-200">{fmtFull(counts.articles)} matérias reais</b> de {counts.outlets} veículos.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">

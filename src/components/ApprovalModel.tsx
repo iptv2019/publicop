@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { ArrowDownRight, ArrowUpRight, Minus } from "lucide-react";
 import type { Article } from "../lib/data";
-import { buildApprovalModel } from "../lib/approval";
+import { buildApprovalModel, type ApprovalDay } from "../lib/approval";
 
 const pct = (value: number) =>
   `${value.toLocaleString("pt-BR", {
@@ -17,6 +17,73 @@ const signedPoints = (value: number) => {
   if (Math.abs(value) < 0.05) return "0,0 p.p.";
   return `${value > 0 ? "+" : "−"}${formatted} p.p.`;
 };
+
+const signedBalance = (value: number) =>
+  `${value > 0 ? "+" : value < 0 ? "−" : ""}${Math.abs(value).toLocaleString(
+    "pt-BR",
+    { minimumFractionDigits: 1, maximumFractionDigits: 1 },
+  )}`;
+
+const fullDate = (key: string) =>
+  new Intl.DateTimeFormat("pt-BR", {
+    timeZone: "UTC",
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  }).format(new Date(`${key}T12:00:00Z`));
+
+function SentimentBadge({ sentiment }: { sentiment: -1 | 0 | 1 }) {
+  const styles =
+    sentiment > 0
+      ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-400"
+      : sentiment < 0
+        ? "bg-rose-50 text-rose-700 dark:bg-rose-950/40 dark:text-rose-400"
+        : "bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400";
+  const label = sentiment > 0 ? "Positiva" : sentiment < 0 ? "Negativa" : "Neutra";
+  return (
+    <span className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold ${styles}`}>
+      {label}
+    </span>
+  );
+}
+
+function HistoryDay({ day }: { day: ApprovalDay }) {
+  return (
+    <details className="rounded-xl border border-slate-100 px-3 py-2 dark:border-slate-800">
+      <summary className="cursor-pointer text-xs text-slate-600 marker:text-slate-400 dark:text-slate-300">
+        <span className="font-semibold">{fullDate(day.date)}</span>
+        {" · saldo "}
+        <span className="font-mono font-semibold">{signedBalance(day.balance)}</span>
+        {" · aprovação "}
+        <span className="font-semibold">{pct(day.approval)}</span>
+        {" · "}
+        {day.articles} matérias ({day.positive} positivas, {day.neutral} neutras,{" "}
+        {day.negative} negativas)
+      </summary>
+      <ul className="mt-2 space-y-2 border-t border-slate-100 pt-2 dark:border-slate-800">
+        {day.stories.map((story) => (
+          <li key={`${story.url}-${story.title}`} className="text-xs leading-relaxed">
+            <div className="flex items-start justify-between gap-3">
+              <a
+                href={story.url}
+                target="_blank"
+                rel="noreferrer"
+                className="font-medium text-slate-700 underline decoration-slate-300 underline-offset-2 hover:text-emerald-700 hover:decoration-emerald-500 dark:text-slate-200 dark:decoration-slate-600 dark:hover:text-emerald-400"
+              >
+                {story.title}
+              </a>
+              <SentimentBadge sentiment={story.sentiment} />
+            </div>
+            <p className="mt-0.5 text-[11px] text-slate-400">
+              {story.source} · {story.theme}
+            </p>
+            <p className="mt-0.5 text-slate-500 dark:text-slate-400">{story.summary}</p>
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
 
 function Delta({ value, inverse = false }: { value: number; inverse?: boolean }) {
   const favorable = inverse ? value < 0 : value > 0;
@@ -48,8 +115,6 @@ export function ApprovalModel({
     () => buildApprovalModel(articles, reference),
     [articles, reference],
   );
-
-  if (!model) return null;
 
   const { current, previous } = model;
   const approvalDelta = previous ? current.approval - previous.approval : 0;
@@ -85,7 +150,7 @@ export function ApprovalModel({
       <div className="flex flex-col gap-2 border-b border-slate-100 pb-4 dark:border-slate-800 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Modelo pelas notícias
+            Âncora AtlasIntel · movimentos pelas notícias
           </p>
           <h3
             id="approval-model-title"
@@ -94,16 +159,19 @@ export function ApprovalModel({
             Aprovação e avaliação do governo
           </h3>
           <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-            Estimativa editorial a partir do tom das matérias dos veículos acompanhados.
-            Não é pesquisa de opinião e não usa agregadores.
+            Série ancorada somente na AtlasIntel/Bloomberg (campo de 25 a 29/11/2026,
+            divulgada em 02/12) e movida dia a dia pelo saldo das notícias — o mesmo
+            método e o mesmo levantamento histórico do painel de aprovação.
           </p>
         </div>
         <div className="shrink-0 text-left text-[11px] leading-relaxed text-slate-400 sm:text-right">
           <p>
-            Janela de {model.windowDays} dias · {model.articles} matérias
+            Âncora em {fullDate(model.anchor.anchorDate)} · {model.articles} matérias
+            no levantamento
           </p>
           <p>
-            Cobertura suficiente em {model.coverageDays} dias · até {current.label}
+            Histórico vinculado até {fullDate(model.historyEnd)} · leitura atual de{" "}
+            {current.label}
           </p>
         </div>
       </div>
@@ -199,7 +267,7 @@ export function ApprovalModel({
             <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">
               Evolução da aprovação
             </h4>
-            <span className="text-[11px] text-slate-400">últimos 7 dias da janela</span>
+            <span className="text-[11px] text-slate-400">últimos 7 dias da série</span>
           </div>
 
           <svg
@@ -207,7 +275,7 @@ export function ApprovalModel({
             preserveAspectRatio="none"
             className="mt-3 h-24 w-full overflow-visible"
             role="img"
-            aria-label={`Aprovação variou de ${pct(lastSeven[0].approval)} para ${pct(current.approval)} nos últimos sete dias da janela`}
+            aria-label={`Aprovação variou de ${pct(lastSeven[0].approval)} para ${pct(current.approval)} nos últimos sete dias da série`}
           >
             <line
               x1="0"
@@ -308,31 +376,66 @@ export function ApprovalModel({
 
       <details className="mt-5 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
         <summary className="cursor-pointer font-semibold text-slate-600 marker:text-slate-400 dark:text-slate-300">
+          Levantamento histórico vinculado (30/11 a 11/12/2026)
+        </summary>
+        <p className="mt-2">
+          As mesmas matérias classificadas e os mesmos saldos diários do painel de
+          aprovação, dia a dia. O dia 11/12 é a parcial das 13h45 desse levantamento.
+          Clique em um dia para ver as matérias, com link para a fonte original.
+        </p>
+        <div className="mt-3 space-y-2">
+          {model.series
+            .filter((day) => day.source === "painel")
+            .slice()
+            .reverse()
+            .map((day) => (
+              <HistoryDay key={day.date} day={day} />
+            ))}
+        </div>
+      </details>
+
+      <details className="mt-3 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
+        <summary className="cursor-pointer font-semibold text-slate-600 marker:text-slate-400 dark:text-slate-300">
           Como o modelo é calculado
         </summary>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           <p>
-            A janela móvel de 14 dias começa de uma base matemática neutra de 50% de
-            aprovação e 50% de reprovação. Na avaliação, a base é Ótimo 10%, Bom 25%,
-            Ruim 20%, Péssimo 15% e Regular 30%.
+            A série é ancorada somente na pesquisa AtlasIntel/Bloomberg, com campo de
+            25 a 29/11/2026 e divulgação em 02/12: aprovação de 48%, desaprovação de
+            49,2% e 2,7% de “não sabe”; Ótimo/Bom de 38,7%, Ruim/Péssimo de 45,4% e
+            Regular de 15,9%. Redistribuindo o “não sabe”, o nível de partida em
+            29/11 é Aprovação 49,4% / Reprovação 50,6%, com Ótimo 11,1%, Bom 27,6%,
+            Ruim 25,9%, Péssimo 19,5% e Regular 15,9%. Nenhuma outra pesquisa entra.{" "}
+            <a
+              href={model.anchor.sourceUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="font-medium underline decoration-slate-300 underline-offset-2 hover:text-emerald-700 dark:decoration-slate-600 dark:hover:text-emerald-400"
+            >
+              Fonte da âncora
+            </a>
+            .
           </p>
           <p>
-            A cada dia, o saldo das notícias é 20 vezes a média do tom das manchetes,
-            limitado entre −10 e +10. A aprovação se move 0,35 ponto por unidade desse
-            saldo; a avaliação se move em coeficientes menores. Matérias centradas em
+            De 30/11 a 11/12/2026, os saldos diários e as matérias são os do
+            levantamento histórico vinculado acima — idênticos aos do painel de
+            aprovação. A aprovação se move 0,35 ponto por unidade do saldo do dia;
+            Ótimo, Bom, Ruim, Péssimo e Regular se movem 0,08, 0,20, −0,14, −0,10 e
+            −0,04 ponto por unidade, sempre fechando 100,0%.
+          </p>
+          <p>
+            Depois de 11/12, a cadeia continua com as matérias do próprio site
+            (snapshot diário e busca ao vivo): o saldo do dia é 20 vezes a média do
+            tom das manchetes relevantes, limitado entre −10 e +10, e dias com menos
+            de cinco matérias relevantes não movem o modelo. Matérias centradas em
             Flávio Bolsonaro ficam fora para não confundir desgaste da oposição com
-            avaliação do governo.
+            avaliação do governo, e o engajamento estimado não é usado.
           </p>
           <p>
-            O tom é classificado por palavras-chave na manchete, sem usar engajamento
-            estimado. Dias sem cobertura ou com menos de cinco matérias relevantes
-            são tratados como cobertura insuficiente e não movem o modelo. Os percentuais são
-            arredondados para uma casa decimal preservando a soma de 100%.
-          </p>
-          <p>
-            É um termômetro da cobertura jornalística acompanhada pelo painel, não uma
-            medição direta da opinião da população. Mudanças na seleção de veículos ou
-            na classificação das manchetes podem alterar o resultado.
+            É uma estimativa editorial ancorada numa única pesquisa e movida pela
+            cobertura jornalística, não uma medição direta e contínua da opinião da
+            população. Mudanças na seleção de veículos ou na classificação das
+            manchetes podem alterar os movimentos posteriores a 11/12.
           </p>
         </div>
       </details>

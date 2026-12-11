@@ -65,25 +65,42 @@ tom e região.
 
 ## Modelo de aprovação e avaliação
 
-A página inicial exibe, logo após a apresentação, um modelo editorial de
+A página inicial exibe, logo após a apresentação, o modelo de
 aprovação/reprovação e avaliação (Ótimo, Bom, Ruim, Péssimo e Regular)
-calculado somente a partir das matérias do corpus. Nenhuma pesquisa de opinião
-ou agregador entra no cálculo.
+alinhado ao painel Muse de aprovação: mesmo método, mesma âncora e mesmo
+levantamento histórico, vinculados ao site em 11/12/2026 a pedido de Antone.
+A decisão anterior de manter os dois modelos independentes foi substituída
+por esse alinhamento total.
 
-- Janela móvel de 14 dias encerrada na matéria relevante mais recente.
-- Base matemática neutra no início da janela: aprovação/reprovação 50/50 e
-  avaliação 10/25/20/15/30, sempre somando 100%.
-- Matérias cujo assunto principal é Flávio Bolsonaro ficam fora, para não
-  transformar desgaste da oposição em reprovação do governo.
-- Saldo diário `S = 20 × média do tom das manchetes`, limitado a [-10, +10].
-  Dias sem cobertura ou com menos de cinco matérias relevantes têm `S = 0`
-  e não movem o modelo, para uma manchete isolada não dominar o resultado.
+- Âncora única: AtlasIntel/Bloomberg, campo de 25 a 29/11/2026, divulgada em
+  02/12/2026 — aprovação 48%, desaprovação 49,2%, não sabe 2,7%;
+  Ótimo/Bom 38,7%, Ruim/Péssimo 45,4%, Regular 15,9%. A Ipsos-Ipec não entra.
+  Redistribuindo o "não sabe", o nível de partida em 29/11 é
+  Aprovação 49,4% / Reprovação 50,6% e Ótimo 11,1%, Bom 27,6%, Ruim 25,9%,
+  Péssimo 19,5%, Regular 15,9% (a divisão interna de Ótimo/Bom segue a
+  proporção 10:25 e a de Ruim/Péssimo, 20:15).
+- Histórico travado de 30/11 a 11/12/2026 em `src/data/approvalHistory.ts`:
+  as mesmas 154 matérias classificadas do painel (título com link para a
+  fonte, veículo, tema, sentimento, peso e resumo), agrupadas por dia na
+  seção expansível "Levantamento histórico vinculado", e os mesmos saldos
+  diários S: 30/11 −2,5; 01/12 +1,5; 02/12 −4,5; 03/12 −1,0; 04/12 +0,5;
+  05/12 −2,0; 06/12 −1,0; 07/12 +1,1; 08/12 −2,6; 09/12 −1,1; 10/12 +3,5;
+  11/12 +3,9 (parcial das 13h45). Resultado conferido: 10/12 fecha em
+  46,5%/53,5% e 11/12 em 47,9%/52,1%, com Ótimo 10,7%, Bom 26,8%,
+  Ruim 26,5%, Péssimo 19,9% e Regular 16,1%.
 - Movimentos diários: aprovação `+0,35 × S`; Ótimo `+0,08 × S`;
   Bom `+0,20 × S`; Ruim `−0,14 × S`; Péssimo `−0,10 × S`;
-  Regular `−0,04 × S` ponto percentual.
-- O tom vem da classificação por palavras-chave já usada no painel; o
-  engajamento estimado não é usado. Os percentuais exibidos têm uma casa
-  decimal e preservam a soma exata de 100%.
+  Regular `−0,04 × S` ponto percentual. Percentuais com uma casa decimal,
+  fechando exatamente 100,0% (ajuste da diferença na maior categoria).
+- Depois de 11/12, a cadeia continua viva com o corpus do próprio site
+  (`feed.json` + busca ao vivo via `/api/news`): para cada dia posterior
+  presente no corpus, `S = 20 × média do tom das manchetes relevantes`,
+  limitado a [-10, +10]; dias com menos de cinco matérias relevantes têm
+  `S = 0` e não movem o modelo. Matérias cujo assunto principal é
+  Flávio Bolsonaro ficam fora, e o engajamento estimado não é usado.
+  A automação diária das 12h mantém o bloco atualizado sem nova âncora;
+  reancorar em outra pesquisa só com pedido expresso.
 
-É um termômetro da cobertura jornalística acompanhada, não uma medição direta
-da opinião da população.
+É uma estimativa editorial ancorada numa única pesquisa e movida pela
+cobertura jornalística, não uma medição direta e contínua da opinião da
+população. Cenários eleitorais e rejeição não entram no site.
