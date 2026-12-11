@@ -130,17 +130,21 @@ export function ApprovalModel({
     { label: "Péssimo", value: current.evaluation.pessimo, color: "#be123c" },
     { label: "Regular", value: current.evaluation.regular, color: "#94a3b8" },
   ];
-  const lastSeven = model.series.slice(-7);
-  const minApproval = Math.min(...lastSeven.map((day) => day.approval));
-  const maxApproval = Math.max(...lastSeven.map((day) => day.approval));
-  const chartRange = Math.max(1, maxApproval - minApproval);
-  const points = lastSeven
-    .map((day, index) => {
-      const x = lastSeven.length === 1 ? 50 : (index / (lastSeven.length - 1)) * 100;
-      const y = 88 - ((day.approval - minApproval) / chartRange) * 72;
-      return `${x},${y}`;
-    })
+  const series = model.series;
+  const allValues = series.flatMap((day) => [day.approval, day.disapproval]);
+  const chartMin = Math.floor(Math.min(...allValues) - 1);
+  const chartMax = Math.ceil(Math.max(...allValues) + 1);
+  const chartRange = Math.max(1, chartMax - chartMin);
+  const xFor = (index: number) =>
+    series.length === 1 ? 50 : 4 + (index / (series.length - 1)) * 92;
+  const yFor = (value: number) => 88 - ((value - chartMin) / chartRange) * 76;
+  const approvalPoints = series
+    .map((day, index) => `${xFor(index)},${yFor(day.approval)}`)
     .join(" ");
+  const disapprovalPoints = series
+    .map((day, index) => `${xFor(index)},${yFor(day.disapproval)}`)
+    .join(" ");
+  const gridValues = [chartMin, Math.round((chartMin + chartMax) / 2), chartMax];
 
   return (
     <section
@@ -266,60 +270,44 @@ export function ApprovalModel({
         <div className="border-t border-slate-100 pt-5 dark:border-slate-800 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
           <div className="flex items-baseline justify-between gap-3">
             <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">
-              Evolução da aprovação
+              Série diária
             </h4>
-            <span className="text-[11px] text-slate-400">últimos 7 dias da série</span>
+            <span className="text-[11px] text-slate-400">aprovação x reprovação</span>
+          </div>
+          <div className="mt-2 flex gap-4 text-[11px] font-semibold">
+            <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400"><span className="h-0.5 w-4 rounded bg-emerald-600" /> Aprovação {pct(current.approval)}</span>
+            <span className="inline-flex items-center gap-1.5 text-rose-700 dark:text-rose-400"><span className="h-0.5 w-4 rounded bg-rose-500" /> Reprovação {pct(current.disapproval)}</span>
           </div>
 
           <svg
             viewBox="0 0 100 100"
             preserveAspectRatio="none"
-            className="mt-3 h-24 w-full overflow-visible"
+            className="mt-2 h-40 w-full overflow-visible"
             role="img"
-            aria-label={`Aprovação variou de ${pct(lastSeven[0].approval)} para ${pct(current.approval)} nos últimos sete dias da série`}
+            aria-label={`Série diária de ${series[0].label} a ${current.label}: aprovação em ${pct(current.approval)} e reprovação em ${pct(current.disapproval)}`}
           >
-            <line
-              x1="0"
-              x2="100"
-              y1="88"
-              y2="88"
-              stroke="currentColor"
-              strokeWidth="0.5"
-              className="text-slate-200 dark:text-slate-700"
-            />
-            <polyline
-              points={points}
-              fill="none"
-              stroke="#047857"
-              strokeWidth="1.8"
-              vectorEffect="non-scaling-stroke"
-              strokeLinejoin="round"
-              strokeLinecap="round"
-            />
-            {lastSeven.map((day, index) => {
-              const x =
-                lastSeven.length === 1 ? 50 : (index / (lastSeven.length - 1)) * 100;
-              const y = 88 - ((day.approval - minApproval) / chartRange) * 72;
-              return (
-                <circle
-                  key={day.date}
-                  cx={x}
-                  cy={y}
-                  r="1.7"
-                  fill="white"
-                  stroke="#047857"
-                  strokeWidth="1.2"
-                  vectorEffect="non-scaling-stroke"
-                >
-                  <title>
-                    {day.label}: {pct(day.approval)} · {day.articles} matérias
-                  </title>
+            {gridValues.map((value) => (
+              <g key={value}>
+                <line x1="4" x2="96" y1={yFor(value)} y2={yFor(value)} stroke="currentColor" strokeWidth="0.4" strokeDasharray="1.5 1.5" className="text-slate-200 dark:text-slate-700" vectorEffect="non-scaling-stroke" />
+                <text x="4" y={yFor(value) - 1.5} fontSize="3.2" fill="currentColor" className="text-slate-400">{value}%</text>
+              </g>
+            ))}
+            <polyline points={disapprovalPoints} fill="none" stroke="#f43f5e" strokeWidth="1.8" vectorEffect="non-scaling-stroke" strokeLinejoin="round" strokeLinecap="round" />
+            <polyline points={approvalPoints} fill="none" stroke="#047857" strokeWidth="1.8" vectorEffect="non-scaling-stroke" strokeLinejoin="round" strokeLinecap="round" />
+            {series.map((day, index) => (
+              <g key={day.date}>
+                <circle cx={xFor(index)} cy={yFor(day.approval)} r="1.4" fill="white" stroke="#047857" strokeWidth="1.1" vectorEffect="non-scaling-stroke">
+                  <title>{day.label}: aprovação {pct(day.approval)} · reprovação {pct(day.disapproval)} · saldo {signedBalance(day.balance)}</title>
                 </circle>
-              );
-            })}
+                <circle cx={xFor(index)} cy={yFor(day.disapproval)} r="1.4" fill="white" stroke="#f43f5e" strokeWidth="1.1" vectorEffect="non-scaling-stroke">
+                  <title>{day.label}: reprovação {pct(day.disapproval)} · aprovação {pct(day.approval)} · saldo {signedBalance(day.balance)}</title>
+                </circle>
+              </g>
+            ))}
           </svg>
           <div className="flex justify-between text-[10px] text-slate-400">
-            <span>{lastSeven[0].label}</span>
+            <span>{series[0].label}</span>
+            <span>{series[Math.floor(series.length / 2)].label}</span>
             <span>{current.label}</span>
           </div>
 
