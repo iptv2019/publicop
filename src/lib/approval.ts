@@ -181,7 +181,7 @@ function toDay(
  * - Histórico de 30/11 a 11/12/2026 travado: mesmas matérias classificadas
  *   e mesmos saldos diários S do levantamento do painel
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.
- *   O dia 11/12 é a parcial das 13h45 daquele levantamento.
+ *   O dia 11/12 é a parcial das 18h50 daquele levantamento.
  * - Depois de 11/12, a cadeia continua viva com o corpus do próprio site
  *   (feed.json + busca ao vivo): para cada dia posterior presente no corpus,
  *   S = 20 × média do tom das manchetes relevantes, limitado a [-10, +10];

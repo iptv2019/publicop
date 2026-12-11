@@ -370,7 +370,7 @@ export function ApprovalModel({
         <p className="mt-2">
           As mesmas matérias classificadas e os mesmos saldos diários do painel de
           aprovação, dia a dia, recolhidas por padrão. O dia 11/12 é a parcial das
-          13h45 desse levantamento. Expanda um dia para ver as matérias, com link
+          18h50 desse levantamento. Expanda um dia para ver as matérias, com link
           para a fonte original.
         </p>
         <div className="mt-3 space-y-2">
