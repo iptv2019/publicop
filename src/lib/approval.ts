@@ -25,7 +25,7 @@ export interface ApprovalDay {
   positive: number;
   negative: number;
   neutral: number;
-  /** "ancora" = nível AtlasIntel de 29/11; "painel" = levantamento histórico
+  /** "ancora" = nível pesquisa de referência de 29/11; "painel" = levantamento histórico
    *  travado (30/11 a 11/12); "site" = dia calculado do corpus do site. */
   source: "ancora" | "painel" | "site";
   /** Matérias vinculadas do dia (só no levantamento histórico do painel). */
@@ -108,7 +108,7 @@ interface ModelState {
 }
 
 /**
- * Nível-âncora sem arredondar, derivado da AtlasIntel/Bloomberg
+ * Nível-âncora sem arredondar, derivado da pesquisa de referência
  * (campo de 25 a 29/11/2026, divulgada em 02/12/2026):
  * - Aprovação 48% e desaprovação 49,2%, com 2,7% de "não sabe"
  *   redistribuído proporcionalmente: 48 / (48 + 49,2).
@@ -116,7 +116,7 @@ interface ModelState {
  *   na proporção 20:15; Regular 15,9% como publicado.
  * Exibido com uma casa decimal, o nível de 29/11 é Aprovação 49,4% /
  * Reprovação 50,6% e Ótimo 11,1%, Bom 27,6%, Ruim 25,9%, Péssimo 19,5%,
- * Regular 15,9%. Nenhuma outra pesquisa entra (a Ipsos-Ipec fica fora).
+ * Regular 15,9%. Nenhuma outra pesquisa entra.
  */
 function anchorState(): ModelState {
   const { poll } = APPROVAL_ANCHOR;
@@ -177,7 +177,7 @@ function toDay(
 /**
  * Modelo de aprovação/avaliação alinhado ao painel Muse.
  *
- * - Âncora única: AtlasIntel/Bloomberg de 25–29/11/2026 (nível de 29/11).
+ * - Âncora única: pesquisa de referência de 25–29/11/2026 (nível de 29/11).
  * - Histórico de 30/11 a 11/12/2026 travado: mesmas matérias classificadas
  *   e mesmos saldos diários S do levantamento do painel
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.

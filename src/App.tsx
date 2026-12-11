@@ -155,7 +155,7 @@ export default function App() {
           </p>
           <h2 className="mt-2 max-w-3xl font-serif text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl dark:text-white">O governo na cobertura da imprensa, medido todos os dias</h2>
           <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-400">
-            Executivo, Congresso, Judiciário, economia e segurança nas manchetes dos veículos de imprensa — com um modelo de aprovação e avaliação ancorado na AtlasIntel e movido dia a dia pelo saldo dessas notícias.
+            Executivo, Congresso, Judiciário, economia e segurança nas manchetes dos veículos de imprensa — com um modelo de aprovação e avaliação movido dia a dia pelo saldo dessas notícias.
           </p>
           <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-3 text-sm">
             <div><dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Matérias analisadas</dt><dd className="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-white">{fmtFull(counts.articles)}</dd></div>
@@ -198,7 +198,7 @@ export default function App() {
           <div className="grid gap-6 pb-8 md:grid-cols-3">
             <div>
               <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400"><BookOpenText className="h-3.5 w-3.5" /> Metodologia</p>
-              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação é ancorada somente na AtlasIntel/Bloomberg (25–29/11/2026) e movida pelo saldo diário das notícias. O histórico de 30/11 a 11/12/2026 e suas matérias estão vinculados no bloco de aprovação, recolhidos por padrão.</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação parte do nível de 29/11/2026 e é movida pelo saldo diário das notícias. O histórico de 30/11 a 11/12/2026 e suas matérias estão vinculados no bloco de aprovação, recolhidos por padrão.</p>
             </div>
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400">Fontes</p>

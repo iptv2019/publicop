@@ -72,9 +72,9 @@ levantamento histórico, vinculados ao site em 11/12/2026 a pedido de Antone.
 A decisão anterior de manter os dois modelos independentes foi substituída
 por esse alinhamento total.
 
-- Âncora única: AtlasIntel/Bloomberg, campo de 25 a 29/11/2026, divulgada em
+- Âncora única: pesquisa de referência, campo de 25 a 29/11/2026, divulgada em
   02/12/2026 — aprovação 48%, desaprovação 49,2%, não sabe 2,7%;
-  Ótimo/Bom 38,7%, Ruim/Péssimo 45,4%, Regular 15,9%. A Ipsos-Ipec não entra.
+  Ótimo/Bom 38,7%, Ruim/Péssimo 45,4%, Regular 15,9%. Nenhuma outra pesquisa entra.
   Redistribuindo o "não sabe", o nível de partida em 29/11 é
   Aprovação 49,4% / Reprovação 50,6% e Ótimo 11,1%, Bom 27,6%, Ruim 25,9%,
   Péssimo 19,5%, Regular 15,9% (a divisão interna de Ótimo/Bom segue a

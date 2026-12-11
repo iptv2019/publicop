@@ -3,7 +3,7 @@
  * Brasileiro), vinculado ao site em 11/12/2026 a pedido de Antone:
  * mesmas matérias classificadas e mesmos saldos diários S de 30/11 a
  * 11/12/2026 (o dia 11/12 é a parcial das 13h45). A âncora é somente a
- * AtlasIntel/Bloomberg; a Ipsos-Ipec não entra. Depois de 11/12, o saldo
+ * pesquisa de referência; nenhuma outra pesquisa entra. Depois de 11/12, o saldo
  * diário passa a ser calculado do corpus do próprio site
  * (ver src/lib/approval.ts).
  */
@@ -25,15 +25,13 @@ export interface HistoricalDay {
 }
 
 export const APPROVAL_ANCHOR = {
-  institute: "AtlasIntel/Bloomberg",
+  institute: "Pesquisa de referência",
   fieldworkStart: "2026-11-25",
   fieldworkEnd: "2026-11-29",
   publishedAt: "2026-12-02",
   anchorDate: "2026-11-29",
   sampleSize: 4657,
   marginOfError: 1,
-  sourceUrl:
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/pesquisa-mostra-492-de-desaprovacao-a-lula-antes-de-novo-mandato.ghtm",
   poll: {
     approval: 48,
     disapproval: 49.2,

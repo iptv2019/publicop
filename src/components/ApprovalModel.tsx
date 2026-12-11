@@ -155,7 +155,7 @@ export function ApprovalModel({
       <div className="flex flex-col gap-2 border-b border-slate-100 pb-4 dark:border-slate-800 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Âncora AtlasIntel · movimentos pelas notícias
+            Movimentos pelas notícias
           </p>
           <h3
             id="approval-model-title"
@@ -164,14 +164,14 @@ export function ApprovalModel({
             Aprovação e avaliação do governo
           </h3>
           <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-            Série ancorada somente na AtlasIntel/Bloomberg (campo de 25 a 29/11/2026,
-            divulgada em 02/12) e movida dia a dia pelo saldo das notícias — o mesmo
-            método e o mesmo levantamento histórico do painel de aprovação.
+            Série movida dia a dia pelo saldo das notícias, a partir do nível de
+            partida de 29/11/2026 — o mesmo método e o mesmo levantamento
+            histórico do painel de aprovação.
           </p>
         </div>
         <div className="shrink-0 text-left text-[11px] leading-relaxed text-slate-400 sm:text-right">
           <p>
-            Âncora em {fullDate(model.anchor.anchorDate)} · {model.articles} matérias
+            Início da série em {fullDate(model.anchor.anchorDate)} · {model.articles} matérias
             no levantamento
           </p>
           <p>
@@ -390,21 +390,10 @@ export function ApprovalModel({
         </summary>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           <p>
-            A série é ancorada somente na pesquisa AtlasIntel/Bloomberg, com campo de
-            25 a 29/11/2026 e divulgação em 02/12: aprovação de 48%, desaprovação de
-            49,2% e 2,7% de “não sabe”; Ótimo/Bom de 38,7%, Ruim/Péssimo de 45,4% e
-            Regular de 15,9%. Redistribuindo o “não sabe”, o nível de partida em
-            29/11 é Aprovação 49,4% / Reprovação 50,6%, com Ótimo 11,1%, Bom 27,6%,
-            Ruim 25,9%, Péssimo 19,5% e Regular 15,9%. Nenhuma outra pesquisa entra.{" "}
-            <a
-              href={model.anchor.sourceUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="font-medium underline decoration-slate-300 underline-offset-2 hover:text-emerald-700 dark:decoration-slate-600 dark:hover:text-emerald-400"
-            >
-              Fonte da âncora
-            </a>
-            .
+            O nível de partida da série, em 29/11/2026, é Aprovação 49,4% /
+            Reprovação 50,6%, com Ótimo 11,1%, Bom 27,6%, Ruim 25,9%, Péssimo
+            19,5% e Regular 15,9%. A partir daí, só o saldo diário das notícias
+            move os números.
           </p>
           <p>
             De 30/11 a 11/12/2026, os saldos diários e as matérias são os do
@@ -422,7 +411,7 @@ export function ApprovalModel({
             avaliação do governo, e o engajamento estimado não é usado.
           </p>
           <p>
-            É uma estimativa editorial ancorada numa única pesquisa e movida pela
+            É uma estimativa editorial movida pela
             cobertura jornalística, não uma medição direta e contínua da opinião da
             população. Mudanças na seleção de veículos ou na classificação das
             manchetes podem alterar os movimentos posteriores a 11/12.
