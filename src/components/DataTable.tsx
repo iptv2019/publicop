@@ -52,7 +52,7 @@ export function DataTable({ posts, search, setSearch, onExport, title = "Reporta
   );
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900">
       <div className="flex flex-col gap-3 border-b border-slate-100 p-5 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800">
         <div>
           <h3 className="flex items-center gap-2 text-sm font-bold tracking-tight text-slate-900 dark:text-white"><Newspaper className="h-4 w-4 text-emerald-600" /> {title}</h3>
@@ -98,7 +98,7 @@ export function DataTable({ posts, search, setSearch, onExport, title = "Reporta
                   </td>
                   <td className="px-4 py-3.5">
                     <div className="flex items-center gap-2">
-                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-[11px] font-black text-white" style={{ background: outlet?.color ?? "#64748b" }}>{p.author.slice(0, 2).toUpperCase()}</div>
+                      <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-[11px] font-bold text-white" style={{ background: outlet?.color ?? "#64748b" }}>{p.author.slice(0, 2).toUpperCase()}</div>
                       <div className="min-w-0">
                         <div className="flex items-center gap-1 text-xs font-bold text-slate-900 dark:text-white">{p.author} <BadgeCheck className="h-3.5 w-3.5 shrink-0 text-sky-500" /></div>
                         <div className="truncate text-[11px] text-slate-400">{p.handle} · {fmt(p.followers)} seguidores</div>
@@ -120,7 +120,7 @@ export function DataTable({ posts, search, setSearch, onExport, title = "Reporta
                     </span>
                   </td>
                   <td className="px-4 py-3.5">
-                    <div className="text-sm font-black text-slate-900 dark:text-white">{fmt(p.engagement)}</div>
+                    <div className="text-sm font-bold text-slate-900 dark:text-white">{fmt(p.engagement)}</div>
                     <div className="text-[11px] text-slate-400">{fmt(p.likes)} curtidas · {fmt(p.reposts)} reposts</div>
                   </td>
                   <td className="px-4 py-3.5 text-sm font-semibold text-slate-700 dark:text-slate-200">{fmt(p.views)}</td>

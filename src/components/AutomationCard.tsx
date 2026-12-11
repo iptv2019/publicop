@@ -44,7 +44,7 @@ export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessa
   const shownDate = lastSync ?? coverageThrough;
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <section className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900">
       <div className="flex flex-col gap-3 border-b border-slate-100 p-5 sm:flex-row sm:items-start sm:justify-between dark:border-slate-800">
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white"><CalendarClock className="h-5 w-5" /></div>
@@ -68,24 +68,24 @@ export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessa
       <div className="grid gap-px bg-slate-100 sm:grid-cols-2 lg:grid-cols-4 dark:bg-slate-800">
         <div className="bg-white p-4 dark:bg-slate-900">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Próxima execução</p>
-          <p className="mt-1 font-mono text-lg font-black text-slate-900 dark:text-white">{countdown(next, now)}</p>
+          <p className="mt-1 font-mono text-lg font-bold text-slate-900 dark:text-white">{countdown(next, now)}</p>
           <p className="text-[11px] text-slate-400">{next.toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })} · 12:00 BRT</p>
         </div>
         <div className="bg-white p-4 dark:bg-slate-900">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{showingSnapshot ? "Base de notícias até" : "Última atualização"}</p>
-          <p className="mt-1 text-lg font-black text-slate-900 dark:text-white">
+          <p className="mt-1 text-lg font-bold text-slate-900 dark:text-white">
             {shownDate !== null ? new Date(shownDate).toLocaleDateString("pt-BR", { timeZone: BRASILIA }) : "—"}
           </p>
           <p className="text-[11px] text-slate-400">{lastSync ? `${new Date(lastSync).toLocaleTimeString("pt-BR", { timeZone: BRASILIA, hour: "2-digit", minute: "2-digit" })} · Brasília` : "Base inicial do painel"}</p>
         </div>
         <div className="bg-white p-4 dark:bg-slate-900">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Novas hoje</p>
-          <p className="mt-1 text-lg font-black text-emerald-700 dark:text-emerald-400">+{addedToday}</p>
+          <p className="mt-1 text-lg font-bold text-emerald-700 dark:text-emerald-400">+{addedToday}</p>
           <p className="text-[11px] text-slate-400">{totalLive} matérias desde o primeiro sync</p>
         </div>
         <div className="bg-white p-4 dark:bg-slate-900">
           <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Fontes monitoradas</p>
-          <p className="mt-1 text-lg font-black text-slate-900 dark:text-white">{new Set(SOURCES.map(s => s.name)).size}</p>
+          <p className="mt-1 text-lg font-bold text-slate-900 dark:text-white">{new Set(SOURCES.map(s => s.name)).size}</p>
           <button onClick={() => setShowSources(s => !s)} className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 hover:underline dark:text-emerald-400">
             {SOURCES.length} feeds <ChevronDown className={`h-3 w-3 transition-transform ${showSources ? "rotate-180" : ""}`} />
           </button>
@@ -103,7 +103,7 @@ export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessa
         <div className="animate-fade-in grid gap-2 border-t border-slate-100 p-5 sm:grid-cols-2 lg:grid-cols-3 dark:border-slate-800">
           {SOURCES.map(s => (
             <a key={s.name + s.section} href={s.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-xl border border-slate-100 px-3 py-2 text-xs transition hover:border-emerald-300 hover:bg-emerald-50/50 dark:border-slate-800 dark:hover:border-emerald-800 dark:hover:bg-emerald-950/20">
-              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[9px] font-black text-white" style={{ background: s.color }}>{s.name.slice(0, 2).toUpperCase()}</span>
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[9px] font-bold text-white" style={{ background: s.color }}>{s.name.slice(0, 2).toUpperCase()}</span>
               <span className="min-w-0">
                 <span className="block truncate font-bold text-slate-800 dark:text-slate-200">{s.name}</span>
                 <span className="block text-[10px] text-slate-400">{s.section} · RSS</span>
@@ -123,7 +123,7 @@ export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessa
             {STEPS.map(s => (
               <div key={s.n} className="rounded-xl border border-slate-100 p-3.5 dark:border-slate-800">
                 <div className="flex items-center gap-2 text-emerald-600 dark:text-emerald-400">
-                  {s.icon}<span className="text-[10px] font-black">ETAPA {s.n}</span>
+                  {s.icon}<span className="text-[10px] font-bold">ETAPA {s.n}</span>
                 </div>
                 <p className="mt-1.5 text-xs font-bold text-slate-900 dark:text-white">{s.title}</p>
                 <p className="mt-1 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">{s.desc}</p>

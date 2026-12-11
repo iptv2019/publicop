@@ -37,11 +37,11 @@ function MultiSelect({ label, options, selected, onChange, renderDot }: {
     <div ref={ref} className="relative">
       <button onClick={() => setOpen(o => !o)} className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition ${selected.size ? "border-emerald-300 bg-emerald-50 text-emerald-700 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300" : "border-slate-200 bg-white text-slate-600 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"}`}>
         {label}
-        {selected.size > 0 && <span className="flex h-4 min-w-4 items-center justify-center rounded-full bg-emerald-600 px-1 text-[10px] font-black text-white">{selected.size}</span>}
+        {selected.size > 0 && <span className="flex h-4 min-w-4 items-center justify-center rounded-full bg-emerald-600 px-1 text-[10px] font-bold text-white">{selected.size}</span>}
         <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="animate-fade-in absolute left-0 z-40 mt-2 w-64 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+        <div className="animate-fade-in absolute left-0 z-40 mt-2 w-64 rounded-lg border border-slate-200 bg-white p-2 shadow-xl dark:border-slate-700 dark:bg-slate-900">
           <div className="flex items-center justify-between px-2 py-1.5">
             <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">{label}</span>
             {selected.size > 0 && <button onClick={() => onChange(new Set())} className="text-[11px] font-bold text-emerald-600 hover:underline">Limpar</button>}
@@ -76,7 +76,7 @@ export function FilterBar({ range, setRange, filters, setFilters, activeCount, o
       <div className="flex items-center rounded-xl border border-slate-200 bg-slate-50 p-1 dark:border-slate-700 dark:bg-slate-800">
         <CalendarRange className="ml-2 h-4 w-4 text-slate-400" />
         {(Object.keys(RANGE_LABELS) as RangeKey[]).map(k => (
-          <button key={k} onClick={() => setRange(k)} className={`rounded-lg px-3 py-1.5 text-xs font-bold transition ${range === k ? "bg-emerald-700 text-white shadow-sm" : "text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"}`}>{RANGE_LABELS[k]}</button>
+          <button key={k} onClick={() => setRange(k)} className={`rounded-lg px-3 py-1.5 text-xs font-bold transition ${range === k ? "bg-emerald-700 text-white shadow-[0_1px_2px_rgba(15,23,42,0.04)]" : "text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"}`}>{RANGE_LABELS[k]}</button>
         ))}
       </div>
       <MultiSelect label="Veículo" options={Object.values(OUTLETS).map(o => o.name)} selected={filters.outlets} onChange={s => setFilters({ ...filters, outlets: s })} renderDot={o => Object.values(OUTLETS).find(x => x.name === o)?.color} />
@@ -109,7 +109,7 @@ export function FilterBar({ range, setRange, filters, setFilters, activeCount, o
   );
 
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+    <div className="rounded-lg border border-slate-200 bg-white p-3 shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900">
       <div className="mb-2 flex items-center justify-between px-1">
         <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-slate-400"><SlidersHorizontal className="h-3.5 w-3.5" /> Filtros — atualizam todas as visões</span>
         <button onClick={() => setShowMobile(s => !s)} className="text-xs font-bold text-emerald-600 lg:hidden">{showMobile ? "Ocultar" : "Mostrar"}</button>

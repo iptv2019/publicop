@@ -77,7 +77,7 @@ function HistoryDay({ day }: { day: ApprovalDay }) {
             <p className="mt-0.5 text-[11px] text-slate-400">
               {story.source} · {story.theme}
             </p>
-            <p className="mt-0.5 text-slate-500 dark:text-slate-400">{story.summary}</p>
+            <p className="mt-0.5 line-clamp-1 text-slate-500 dark:text-slate-400">{story.summary}</p>
           </li>
         ))}
       </ul>
@@ -144,8 +144,9 @@ export function ApprovalModel({
 
   return (
     <section
+      id="aprovacao"
       aria-labelledby="approval-model-title"
-      className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+      className="scroll-mt-24 rounded-lg border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900 sm:p-6"
     >
       <div className="flex flex-col gap-2 border-b border-slate-100 pb-4 dark:border-slate-800 sm:flex-row sm:items-start sm:justify-between">
         <div>
@@ -183,7 +184,7 @@ export function ApprovalModel({
               <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 Aprovação
               </p>
-              <p className="mt-1 text-3xl font-black tracking-tight text-slate-900 dark:text-white">
+              <p className="mt-1 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
                 {pct(current.approval)}
               </p>
               <div className="mt-1">
@@ -194,7 +195,7 @@ export function ApprovalModel({
               <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 Reprovação
               </p>
-              <p className="mt-1 text-3xl font-black tracking-tight text-slate-900 dark:text-white">
+              <p className="mt-1 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
                 {pct(current.disapproval)}
               </p>
               <div className="mt-1">
@@ -375,13 +376,14 @@ export function ApprovalModel({
       </div>
 
       <details className="mt-5 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        <summary className="cursor-pointer font-semibold text-slate-600 marker:text-slate-400 dark:text-slate-300">
-          Levantamento histórico vinculado (30/11 a 11/12/2026)
+        <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400 marker:text-slate-300 hover:text-slate-600 dark:marker:text-slate-600 dark:hover:text-slate-200">
+          Levantamento histórico vinculado · 30/11 a 11/12/2026 · {model.articles} matérias recolhidas
         </summary>
         <p className="mt-2">
           As mesmas matérias classificadas e os mesmos saldos diários do painel de
-          aprovação, dia a dia. O dia 11/12 é a parcial das 13h45 desse levantamento.
-          Clique em um dia para ver as matérias, com link para a fonte original.
+          aprovação, dia a dia, recolhidas por padrão. O dia 11/12 é a parcial das
+          13h45 desse levantamento. Expanda um dia para ver as matérias, com link
+          para a fonte original.
         </p>
         <div className="mt-3 space-y-2">
           {model.series
@@ -395,7 +397,7 @@ export function ApprovalModel({
       </details>
 
       <details className="mt-3 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        <summary className="cursor-pointer font-semibold text-slate-600 marker:text-slate-400 dark:text-slate-300">
+        <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400 marker:text-slate-300 hover:text-slate-600 dark:marker:text-slate-600 dark:hover:text-slate-200">
           Como o modelo é calculado
         </summary>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">

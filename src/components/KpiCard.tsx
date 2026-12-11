@@ -42,11 +42,11 @@ export function KpiCard({ label, value, format = (n) => Math.round(n).toLocaleSt
   const negative = delta < -0.5;
   const sparkData = spark.map((v, i) => ({ i, v }));
   return (
-    <div className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all hover:shadow-md hover:-translate-y-0.5 dark:border-slate-800 dark:bg-slate-900">
+    <div className="group relative overflow-hidden rounded-lg border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition-all hover:shadow-md hover:-translate-y-0.5 dark:border-slate-800 dark:bg-slate-900">
       <div className="flex items-start justify-between">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400">{label}</p>
-          <p className="mt-2 text-[28px] font-black leading-none tracking-tight text-slate-900 dark:text-white">{format(animated)}</p>
+          <p className="mt-2 text-[28px] font-bold leading-none tracking-tight text-slate-900 dark:text-white">{format(animated)}</p>
         </div>
         <div className="flex h-10 w-10 items-center justify-center rounded-xl" style={{ background: color + "18", color }}>
           {icon}

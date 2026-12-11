@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
-  Moon, Sun, Landmark, Activity, Building2, Scale, Gavel, MapPin, ExternalLink,
-  ShieldCheck, Info, MessageSquare, Heart, Eye, Smile, TrendingUp, Sparkles, Radio,
-  RefreshCw,
+  Moon, Sun, Landmark, Activity, Building2, Scale, Gavel, ExternalLink,
+  ShieldCheck, MessageSquare, Heart, Eye, Smile, TrendingUp, Sparkles, Radio,
+  RefreshCw, ChevronDown, Database, BarChart3, BookOpenText,
 } from "lucide-react";
 import {
   ARTICLES, DATASET_NOW, DATASET_START, aggregateTimeSeries, fmt, fmtFull, pctChange, topicColor,
@@ -119,6 +119,11 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
 
   return (
     <div className="space-y-5">
+      <div id="cobertura" className="scroll-mt-24 border-b border-slate-200 pb-3 dark:border-slate-800">
+        <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-emerald-700 dark:text-emerald-400"><BarChart3 className="h-3.5 w-3.5" /> Cobertura da imprensa</p>
+        <h3 className="mt-1 font-serif text-xl font-bold tracking-tight text-slate-900 dark:text-white">Indicadores do recorte</h3>
+        <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Volume, tom e repercussão das manchetes. As matérias individuais ficam recolhidas na base de dados, ao final da página.</p>
+      </div>
       <FilterBar range={range} setRange={setRange} filters={filters} setFilters={setFilters} activeCount={activeFilterCount} onReset={() => { setFilters(emptyFilters()); setSearch(""); }} />
 
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
@@ -139,7 +144,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
         </ChartCard>
       </section>
 
-      <section className="rounded-2xl border border-emerald-100 bg-emerald-50/60 p-5 dark:border-emerald-950 dark:bg-emerald-950/20">
+      <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900">
         <div className="mb-3 flex items-center gap-2">
           <Sparkles className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
           <h3 className="text-sm font-bold tracking-tight">Leituras automáticas</h3>
@@ -147,7 +152,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
         </div>
         <div className="grid gap-3 md:grid-cols-3">
           {insights.map((ins, i) => (
-            <div key={i} className="rounded-xl border border-emerald-100 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+            <div key={i} className="border-l-2 border-emerald-700 bg-slate-50 p-4 dark:border-emerald-500 dark:bg-slate-800/50">
               <p className="text-xs font-bold text-slate-900 dark:text-white">{ins.title}</p>
               <p className="mt-1.5 text-xs leading-relaxed text-slate-500 dark:text-slate-400">{ins.body}</p>
             </div>
@@ -190,11 +195,20 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
             </div>
           </ChartCard>
 
+          <details className="group rounded-lg border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4 [&::-webkit-details-marker]:hidden">
+              <span>
+                <span className="block text-sm font-bold tracking-tight text-slate-900 dark:text-white">Manchetes em destaque</span>
+                <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">Recolhido por padrão · expanda para ver as matérias</span>
+              </span>
+              <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
+            </summary>
+            <div className="space-y-4 border-t border-slate-100 px-5 py-4 dark:border-slate-800">
           <ChartCard title="Manchetes com mais repercussão" subtitle="Engajamento estimado · link para a matéria original">
             <div className="space-y-3">
               {topStories.map((p, i) => (
                 <a key={p.id} href={p.url ?? Object.values(OUTLETS).find(o => o.name === p.author)?.url} target="_blank" rel="noopener noreferrer" className="group flex gap-3 border-b border-slate-100 pb-3 last:border-0 last:pb-0 dark:border-slate-800">
-                  <span className="w-4 pt-0.5 text-center text-xs font-black text-slate-300 dark:text-slate-600">{i + 1}</span>
+                  <span className="w-4 pt-0.5 text-center text-xs font-bold text-slate-300 dark:text-slate-600">{i + 1}</span>
                   <div className="min-w-0">
                     <p className="line-clamp-2 text-xs font-semibold leading-snug text-slate-800 group-hover:text-emerald-700 dark:text-slate-200 dark:group-hover:text-emerald-400">{p.text}</p>
                     <div className="mt-1 flex items-center gap-2 text-[10px] text-slate-400">
@@ -214,7 +228,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
             <div className="space-y-3">
               {latest.map(p => (
                 <a key={p.id} href={p.url ?? Object.values(OUTLETS).find(o => o.name === p.author)?.url} target="_blank" rel="noopener noreferrer" className="group flex gap-3 border-b border-slate-100 pb-3 last:border-0 last:pb-0 dark:border-slate-800">
-                  <div className="relative flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[9px] font-black text-white" style={{ background: topicColor(p.topic) }}>
+                  <div className="relative flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[9px] font-bold text-white" style={{ background: topicColor(p.topic) }}>
                     {p.author.slice(0, 2).toUpperCase()}
                     {newIds.has(p.id) && <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full border border-white bg-emerald-500 dark:border-slate-900" />}
                   </div>
@@ -223,7 +237,7 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
                       <span className="font-bold text-slate-900 dark:text-white">{p.author}</span>
                       <span className="text-slate-400">{new Date(p.timestamp).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short" })}</span>
                       <span className="rounded-full px-1.5 py-0.5 text-[9px] font-bold" style={{ background: TONE_COLORS[p.tone] + "1a", color: TONE_COLORS[p.tone] }}>{p.tone}</span>
-                      {newIds.has(p.id) && <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[9px] font-black text-white">NOVA</span>}
+                      {newIds.has(p.id) && <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[9px] font-bold text-white">NOVA</span>}
                     </div>
                     <p className="mt-0.5 line-clamp-2 text-xs leading-relaxed text-slate-500 group-hover:text-slate-700 dark:text-slate-400 dark:group-hover:text-slate-200">{p.text}</p>
                   </div>
@@ -231,21 +245,37 @@ function Dashboard({ articles, reference, dark, accent, newIds }: {
               ))}
             </div>
           </ChartCard>
+            </div>
+          </details>
         </div>
       </section>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+      <section className="rounded-lg border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900">
         <h3 className="mb-3 text-sm font-bold tracking-tight">Frentes do governo cobertas no recorte</h3>
         <div className="flex flex-wrap gap-2">
           {topicChips.map(([t, n]) => (
             <button key={t} onClick={() => setFilters({ ...filters, topics: new Set([t]) })} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:border-emerald-300 hover:bg-emerald-50 dark:border-slate-700 dark:text-slate-300 dark:hover:border-emerald-800 dark:hover:bg-emerald-950/30">
-              <span className="h-2 w-2 rounded-full" style={{ background: topicColor(t) }} />{t}<span className="rounded-full bg-slate-100 px-1.5 text-[10px] font-black text-slate-500 dark:bg-slate-800 dark:text-slate-400">{n}</span>
+              <span className="h-2 w-2 rounded-full" style={{ background: topicColor(t) }} />{t}<span className="rounded-full bg-slate-100 px-1.5 text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-400">{n}</span>
             </button>
           ))}
         </div>
       </section>
 
-      <DataTable posts={filtered} search={search} setSearch={setSearch} onExport={exportCsv} title="Reportagens sobre o Governo Brasileiro" />
+      <details id="base-de-dados" className="group scroll-mt-24">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white px-5 py-4 shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition hover:border-slate-300 [&::-webkit-details-marker]:hidden dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-700">
+          <span className="flex items-start gap-3">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900"><Database className="h-4 w-4" /></span>
+            <span>
+              <span className="block text-sm font-bold tracking-tight text-slate-900 dark:text-white">Base de matérias</span>
+              <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">{fmtFull(filtered.length)} reportagens no recorte atual · recolhida por padrão, expanda para consultar, buscar e exportar</span>
+            </span>
+          </span>
+          <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
+        </summary>
+        <div className="mt-3">
+          <DataTable posts={filtered} search={search} setSearch={setSearch} onExport={exportCsv} title="Reportagens sobre o Governo Brasileiro" />
+        </div>
+      </details>
     </div>
   );
 }
@@ -333,64 +363,71 @@ export default function App() {
   }), [corpus]);
 
   const powers = [
-    { icon: <Building2 className="h-4 w-4" />, name: "Executivo", who: "Presidência · ministérios", color: "#dc2626" },
-    { icon: <Landmark className="h-4 w-4" />, name: "Legislativo", who: "Senado · Câmara", color: "#4f46e5" },
-    { icon: <Scale className="h-4 w-4" />, name: "Judiciário", who: "STF · STJ · TSE", color: "#ea580c" },
-    { icon: <Gavel className="h-4 w-4" />, name: "Controle", who: "PF · PGR · TCU", color: "#059669" },
+    { icon: <Building2 className="h-4 w-4" />, name: "Executivo", who: "Presidência · ministérios", color: "#0f3d2e" },
+    { icon: <Landmark className="h-4 w-4" />, name: "Legislativo", who: "Senado · Câmara", color: "#1e3a5f" },
+    { icon: <Scale className="h-4 w-4" />, name: "Judiciário", who: "STF · STJ · TSE", color: "#475569" },
+    { icon: <Gavel className="h-4 w-4" />, name: "Controle", who: "PF · PGR · TCU", color: "#0f766e" },
   ];
 
   return (
-    <div className="min-h-screen bg-[#f4f5f7] text-slate-900 transition-colors dark:bg-[#0a0e14] dark:text-slate-100">
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-[#0a0e14]/85">
-        <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3 sm:px-6">
-          <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-700 text-white shadow-sm"><Landmark className="h-5 w-5" /></div>
-            <div className="leading-tight">
-              <h1 className="font-serif text-lg font-bold tracking-tight sm:text-xl">PolictsAnalysis <span className="text-emerald-700 dark:text-emerald-400">Brasil</span></h1>
-              <p className="hidden text-[11px] font-medium text-slate-400 sm:block">Governo Brasileiro · somente veículos de imprensa · atualização diária às 12h</p>
-            </div>
-          </div>
+    <div className="min-h-screen bg-[#f7f7f5] text-slate-900 transition-colors dark:bg-[#0b0f14] dark:text-slate-100">
+      <div className="h-1 bg-emerald-800 dark:bg-emerald-600" />
+      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-[#0b0f14]/95">
+        <div className="mx-auto flex max-w-[1280px] items-center gap-4 px-4 py-3 sm:px-6">
+          <a href="#" className="flex items-center gap-3">
+            <span className="flex h-10 w-10 items-center justify-center rounded-md bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900"><Landmark className="h-5 w-5" /></span>
+            <span className="leading-tight">
+              <span className="block font-serif text-lg font-bold tracking-tight sm:text-xl">PolictsAnalysis <span className="text-emerald-800 dark:text-emerald-400">Brasil</span></span>
+              <span className="hidden text-[11px] font-medium uppercase tracking-[0.14em] text-slate-400 sm:block">Análise da cobertura do Governo Brasileiro</span>
+            </span>
+          </a>
+          <nav className="ml-6 hidden items-center gap-5 text-[13px] font-semibold text-slate-500 lg:flex dark:text-slate-400" aria-label="Seções da página">
+            <a href="#aprovacao" className="transition hover:text-slate-900 dark:hover:text-white">Aprovação</a>
+            <a href="#cobertura" className="transition hover:text-slate-900 dark:hover:text-white">Cobertura</a>
+            <a href="#base-de-dados" className="transition hover:text-slate-900 dark:hover:text-white">Base de dados</a>
+            <a href="#metodologia" className="transition hover:text-slate-900 dark:hover:text-white">Metodologia</a>
+          </nav>
           <div className="ml-auto flex items-center gap-2">
-            <span className="hidden items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-xs font-bold text-emerald-700 md:inline-flex dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
-              <span className="live-dot h-2 w-2 rounded-full bg-emerald-500" /> Opção A · Governo
+            <span className="hidden items-center gap-2 rounded-full border border-slate-200 px-3 py-1.5 text-[11px] font-semibold text-slate-500 md:inline-flex dark:border-slate-700 dark:text-slate-400">
+              <span className="live-dot h-1.5 w-1.5 rounded-full bg-emerald-600" /> Atualização diária · 12h (Brasília)
             </span>
             <button
               onClick={() => void runSync(true)}
               disabled={syncState === "loading"}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 transition hover:bg-slate-50 disabled:opacity-60 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-50 disabled:opacity-60 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
             >
               <RefreshCw className={`h-3.5 w-3.5 ${syncState === "loading" ? "animate-spin" : ""}`} />
               <span className="hidden sm:inline">Atualizar</span>
             </button>
-            <button onClick={() => setDark(d => !d)} aria-label="Alternar modo escuro" className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 text-slate-600 transition hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800">
+            <button onClick={() => setDark(d => !d)} aria-label="Alternar modo escuro" className="flex h-9 w-9 items-center justify-center rounded-md border border-slate-300 text-slate-600 transition hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800">
               {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
           </div>
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1400px] space-y-5 px-4 py-6 sm:px-6">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-              <Activity className="h-3.5 w-3.5" /> Painel único · Governo Brasileiro
-            </div>
-            <h2 className="mt-1.5 font-serif text-2xl font-bold tracking-tight sm:text-3xl">O Governo Brasileiro na cobertura da imprensa</h2>
-            <p className="mt-1 max-w-2xl text-sm text-slate-500 dark:text-slate-400">
-              Executivo, Congresso, STF, economia, segurança e Amazônia nas manchetes dos veículos, com um modelo discreto de aprovação e avaliação ancorado na AtlasIntel e movido dia a dia por essas matérias. <b className="text-slate-700 dark:text-slate-200">{fmtFull(counts.articles)} matérias reais</b> de {counts.outlets} veículos.
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300"><ShieldCheck className="h-3.5 w-3.5" /> Sem políticos ou influenciadores</span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-500 dark:border-slate-700 dark:bg-slate-900"><MapPin className="h-3.5 w-3.5" /> {new Set(corpus.map(a => a.region)).size} regiões</span>
-          </div>
-        </div>
+      <main className="mx-auto max-w-[1280px] space-y-8 px-4 py-8 sm:px-6 sm:py-10">
+        <section className="border-b-2 border-slate-900 pb-6 dark:border-slate-100">
+          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-emerald-800 dark:text-emerald-400">
+            <Activity className="h-3.5 w-3.5" /> Painel de cobertura · Governo Brasileiro
+          </p>
+          <h2 className="mt-2 max-w-3xl font-serif text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl dark:text-white">O governo na cobertura da imprensa, medido todos os dias</h2>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600 dark:text-slate-400">
+            Executivo, Congresso, Judiciário, economia e segurança nas manchetes dos veículos de imprensa — com um modelo de aprovação e avaliação ancorado na AtlasIntel e movido dia a dia pelo saldo dessas notícias.
+          </p>
+          <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-3 text-sm">
+            <div><dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Matérias analisadas</dt><dd className="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-white">{fmtFull(counts.articles)}</dd></div>
+            <div><dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Veículos de imprensa</dt><dd className="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-white">{counts.outlets}</dd></div>
+            <div><dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Cobertura até</dt><dd className="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-white">{new Date(counts.latest).toLocaleDateString("pt-BR", { timeZone: BRASILIA, day: "2-digit", month: "short", year: "numeric" })}</dd></div>
+            <div><dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">Fontes</dt><dd className="mt-0.5 inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 dark:text-slate-200"><ShieldCheck className="h-4 w-4 text-emerald-700 dark:text-emerald-400" /> Somente imprensa</dd></div>
+          </dl>
+        </section>
 
         <ApprovalModel articles={corpus} reference={reference} />
 
         <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {powers.map(p => (
-            <div key={p.name} className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-white px-3 py-2.5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <div key={p.name} className="flex items-center gap-2.5 rounded-lg border border-slate-200 bg-white px-3 py-2.5 dark:border-slate-800 dark:bg-slate-900">
               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg" style={{ background: p.color + "18", color: p.color }}>{p.icon}</div>
               <div className="min-w-0">
                 <p className="truncate text-xs font-bold">{p.name}</p>
@@ -410,21 +447,32 @@ export default function App() {
           onRefresh={() => void runSync(true)}
         />
 
-        <div className="flex flex-col gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 sm:flex-row sm:items-center sm:justify-between dark:border-emerald-900 dark:bg-emerald-950/30">
-          <p className="flex items-start gap-2 text-xs font-semibold text-emerald-900 dark:text-emerald-200">
-            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" />
-            Fontes exclusivamente jornalísticas: {counts.outlets} veículos. Contas de políticos, influenciadores, cidadãos e páginas pessoais estão fora do corpus.
-          </p>
-          <span className="inline-flex shrink-0 items-center gap-1.5 text-[10px] font-semibold text-emerald-700/80 dark:text-emerald-300/80">
-            <Info className="h-3 w-3" /> Manchetes/links reais · engajamento estimado
-          </span>
-        </div>
+        <p className="flex items-start gap-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+          <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
+          <span>Fontes exclusivamente jornalísticas ({counts.outlets} veículos): contas de políticos, influenciadores e páginas pessoais estão fora do corpus. Manchetes e links são reais; engajamento e alcance são estimativas modeladas.</span>
+        </p>
 
         <Dashboard articles={corpus} reference={reference} dark={dark} accent="#047857" newIds={newIds} />
 
-        <footer className="flex flex-col items-center justify-between gap-2 pb-6 pt-2 text-center text-[11px] text-slate-400 sm:flex-row sm:text-left dark:text-slate-500">
-          <p>PolictsAnalysis Brasil · Opção A · {counts.articles} matérias de {counts.outlets} veículos, entre {new Date(DATASET_START).toLocaleDateString("pt-BR", { timeZone: BRASILIA })} e {new Date(counts.latest).toLocaleDateString("pt-BR", { timeZone: BRASILIA })}. Atualização automática diária às 12h (Brasília).</p>
-          <p className="inline-flex items-center gap-1.5"><TrendingUp className="h-3.5 w-3.5" /> Engajamento e alcance estimados · tom classificado por palavras-chave</p>
+        <footer id="metodologia" className="scroll-mt-24 border-t-2 border-slate-900 pt-6 dark:border-slate-100">
+          <div className="grid gap-6 pb-8 md:grid-cols-3">
+            <div>
+              <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400"><BookOpenText className="h-3.5 w-3.5" /> Metodologia</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação é ancorada somente na AtlasIntel/Bloomberg (25–29/11/2026) e movida pelo saldo diário das notícias. O histórico de 30/11 a 11/12/2026 e suas matérias estão vinculados no bloco de aprovação, recolhidos por padrão.</p>
+            </div>
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400">Fontes</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">{counts.articles} matérias de {counts.outlets} veículos de imprensa, entre {new Date(DATASET_START).toLocaleDateString("pt-BR", { timeZone: BRASILIA })} e {new Date(counts.latest).toLocaleDateString("pt-BR", { timeZone: BRASILIA })}. Coleta automática diária às 12h (Brasília) via RSS.</p>
+            </div>
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400">Limitações</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">Tom classificado por palavras-chave da manchete; engajamento e alcance estimados, não métricas oficiais. O modelo é uma estimativa editorial, não uma medição contínua da opinião pública.</p>
+            </div>
+          </div>
+          <div className="flex flex-col items-center justify-between gap-2 border-t border-slate-200 py-4 text-[11px] text-slate-400 sm:flex-row dark:border-slate-800">
+            <p className="font-serif text-sm font-bold text-slate-700 dark:text-slate-200">PolictsAnalysis Brasil</p>
+            <p className="inline-flex items-center gap-1.5"><TrendingUp className="h-3.5 w-3.5" /> Análise de cobertura jornalística do Governo Brasileiro</p>
+          </div>
         </footer>
       </main>
     </div>
