@@ -1,1 +1,137 @@
-{"days":[],"updatedAt":null}
+{
+  "days": [
+    {
+      "date": "2026-12-12",
+      "balance": 1,
+      "stories": [
+        {
+          "title": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
+          "url": "https://www.orbsignal.com/article/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trav-2733645",
+          "source": "www.orbsignal.com",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 2,
+          "summary": "O Congresso aprovou o imposto sobre big techs, promulgou a PEC que limita gastos e a Câmara liberou o financiamento empresarial de campanhas, consolidando o pacote fiscal do governo."
+        },
+        {
+          "title": "Lula deve anunciar cerca de 10 ministros em live com André Janones",
+          "url": "https://oportavoz.com.br/noticia/lula-deve-anunciar-cerca-de-10-ministros-em-live-com-andre-janones-76ddeb7b",
+          "source": "oportavoz.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula deve anunciar cerca de dez ministros de seu quarto governo em uma live neste sábado com André Janones."
+        },
+        {
+          "title": "Lula Accelerates Cabinet Picks, Invites PSD Leaders as Party Fights Over Environment Seat",
+          "url": "https://particle.news/story/lula-accelerates-cabinet-picks-invites-psd-leaders-as-party-fights-over-environment-seat",
+          "source": "particle.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula acelerou a montagem do ministério ao nomear Luiz Carlos Trabuco Cappi para a Fazenda e convidar líderes do PSD, em meio à disputa pela pasta do Meio Ambiente."
+        },
+        {
+          "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
+          "url": "https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom",
+          "source": "montegre.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula nomeou um líder do MDB para as Relações Institucionais e o deputado petista Reginaldo Lopes para a Secom, trazendo o MDB de volta ao núcleo do governo."
+        },
+        {
+          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+          "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+          "source": "pindoramafm.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O PT deve manter o comando dos ministérios da Saúde e da Educação, pastas de grandes orçamentos e promessas de campanha, com Alexandre Padilha permanecendo na Saúde."
+        },
+        {
+          "title": "Fiscal package moves forward, but with smaller impact",
+          "url": "https://murray.adv.br/en/fiscal-package-moves-forward-but-with-smaller-impact/",
+          "source": "murray.adv.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Concessões do governo a parlamentares reduziram o impacto estimado do pacote fiscal em 2027 de R$ 100,9 bilhões para cerca de R$ 92 bilhões."
+        },
+        {
+          "title": "CRISE NA ECONOMIA DO BRASIL: Produtores rurais ricos, bancos e Big Techs, quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+          "url": "https://srpnews.com.br/agronegocio/crise-na-economia-do-brasil-produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula/",
+          "source": "srpnews.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "A matéria questiona quem pagará mais imposto com o novo ajuste de Lula, entre produtores rurais ricos, bancos e big techs, em tom de crise econômica."
+        },
+        {
+          "title": "Brazil Court Head Presses Lula on Empty Seat",
+          "url": "https://503k.datafold.top/brazil-court-head-presses-lula-empty-seat/",
+          "source": "503k.datafold.top",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O presidente do STF pressionou Lula pela vaga vazia na Corte, que funciona com dez dos onze ministros há quase 14 meses."
+        },
+        {
+          "title": "Andrade Assis - Advogado",
+          "url": "https://andradeassis.jur.adv.br/detalhe_noticia/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula",
+          "source": "andradeassis.jur.adv.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O ministro Flávio Dino deu cinco dias para o governo federal explicar as regras do decreto de Lula sobre a escala 6x1."
+        },
+        {
+          "title": "Justiça e Segurança Pública destinam R$ 552 milhões adicionais aos estados e ao Distrito Federal",
+          "url": "https://agroenoticias.com.br/noticias/justica-e-seguranca-publica-destinam-r-552-milhoes-adicionais-aos-estados-e-ao-distrito-federal-6c74b2",
+          "source": "agroenoticias.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Os ministérios da Justiça e da Segurança Pública destinaram R$ 552 milhões adicionais aos estados e ao Distrito Federal."
+        },
+        {
+          "title": "Orçamento 2027: R$ 26,7 Bi para Desenrola 3.0, Pix MEI e Pé-de-Meia",
+          "url": "https://ecarts.com.br/financas/orcamento-2027-r-267-bi-para-desenrola-3-0-pix-mei-e-pe-de-meia/",
+          "source": "ecarts.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O Orçamento de 2027 prevê R$ 26,7 bilhões para o Desenrola 3.0, o Pix MEI e o Pé-de-Meia."
+        },
+        {
+          "title": "&#128176; Bolsa Família: Governo antecipa pagamento de dezembro e libera benefício para todas as famílias no dia 10.",
+          "url": "https://www.radioavante.com/noticias/brasil/1725409",
+          "source": "www.radioavante.com",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo antecipou o pagamento de dezembro do Bolsa Família, liberando o benefício para todas as famílias no dia 10."
+        },
+        {
+          "title": "BOAS NOVAS: ‘LULA CONVIDA BENEDITA DA SILVA PARA CHEFIAR FUTURO MINISTÉRIO DOS IDOSOS EM SUA QUARTA GESTÃO’; CONFIRA",
+          "url": "http://nevesalvaro.blogspot.com/2026/12/boas-novas-lula-convida-benedita-da.html",
+          "source": "nevesalvaro.blogspot.com",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "Lula convidou Benedita da Silva para chefiar o futuro Ministério dos Idosos em sua quarta gestão."
+        },
+        {
+          "title": "Concurso PRF 2027, o que já está pronto e o próximo passo",
+          "url": "https://www.irmaospolicia.com.br/blog/prf/prf-concurso-2027-quatro-passos-prontos-o-que-falta",
+          "source": "www.irmaospolicia.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O concurso da PRF para 2027 chegou ao segundo sábado de dezembro com quatro etapas já definidas."
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-12T15:01:24.780272Z"
+}
