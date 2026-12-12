@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import {
-  RefreshCw, Clock, CheckCircle2, AlertCircle, ChevronDown, Server, ListChecks,
+  Clock, CheckCircle2, AlertCircle, ChevronDown, Server, ListChecks,
   GitBranch, Database, Calculator, LayoutDashboard, CalendarClock, Zap,
 } from "lucide-react";
 import { BRASILIA, SOURCES, nextNoon, startOfBrasiliaDay, REFRESH_CRON_UTC } from "../lib/live";
@@ -20,13 +20,12 @@ const STEPS = [
   { icon: <Database className="h-4 w-4" />, n: "4", title: "Publicação", desc: "Grava src/data/feed.json e recompila o painel estático. O painel recalcula KPIs, gráficos e tabela." },
 ];
 
-export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessage, addedToday, onRefresh, totalLive }: {
+export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessage, addedToday, totalLive }: {
   lastSync: number | null;
   coverageThrough: number | null;
   syncState: "idle" | "loading" | "success" | "error";
   syncMessage: string;
   addedToday: number;
-  onRefresh: () => void;
   totalLive: number;
 }) {
   const [now, setNow] = useState(Date.now());
@@ -58,10 +57,6 @@ export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessa
             {doneToday ? <CheckCircle2 className="h-3.5 w-3.5" /> : <Clock className="h-3.5 w-3.5" />}
             {doneToday ? "Atualizado hoje" : "Aguardando atualização"}
           </span>
-          <button onClick={onRefresh} disabled={syncState === "loading"} className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-emerald-800 disabled:cursor-wait disabled:opacity-60">
-            <RefreshCw className={`h-3.5 w-3.5 ${syncState === "loading" ? "animate-spin" : ""}`} />
-            {syncState === "loading" ? "Buscando…" : "Buscar agora"}
-          </button>
         </div>
       </div>
 
@@ -136,7 +131,7 @@ export function AutomationCard({ lastSync, coverageThrough, syncState, syncMessa
                 <span className="inline-flex items-center gap-1.5"><LayoutDashboard className="h-3.5 w-3.5 text-slate-400" /> Saída: <code className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] dark:bg-slate-800">src/data/feed.json</code></span>
               </div>
               <p className="mt-2 text-[10px] leading-relaxed text-slate-400">
-                Use “Buscar agora” para consultar os feeds diretamente. Fora do dia reservado para o teste manual, o painel também tenta atualizar uma vez por dia após as 12h. Engajamento e alcance são estimados; manchetes, datas e links são da publicação original.
+                A coleta é automática, uma vez por dia às 12h (Brasília); não há busca manual de notícias nesta página. Engajamento e alcance são estimados; manchetes, datas e links são da publicação original.
               </p>
             </div>
           </div>

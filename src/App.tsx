@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Moon, Sun, Landmark, Activity, Building2, Scale, Gavel,
-  ShieldCheck, TrendingUp, RefreshCw, BookOpenText,
+  ShieldCheck, TrendingUp, BookOpenText,
 } from "lucide-react";
 import {
   ARTICLES, DATASET_START, fmtFull, type Article,
@@ -65,7 +65,7 @@ export default function App() {
     } catch (err) {
       const msg = (err as Error).message;
       setSyncState("error");
-      setSyncMessage(`Não foi possível buscar agora: ${msg} As matérias anteriores foram mantidas. Tente novamente mais tarde.`);
+      setSyncMessage(`Não foi possível atualizar as notícias: ${msg} As matérias anteriores foram mantidas. Tente novamente mais tarde.`);
     } finally {
       syncing.current = false;
     }
@@ -128,14 +128,6 @@ export default function App() {
             <span className="hidden items-center gap-2 rounded-full border border-slate-200 px-3 py-1.5 text-[11px] font-semibold text-slate-500 md:inline-flex dark:border-slate-700 dark:text-slate-400">
               <span className="live-dot h-1.5 w-1.5 rounded-full bg-emerald-600" /> Atualização diária · 12h (Brasília)
             </span>
-            <button
-              onClick={() => void runSync(true)}
-              disabled={syncState === "loading"}
-              className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-50 disabled:opacity-60 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-            >
-              <RefreshCw className={`h-3.5 w-3.5 ${syncState === "loading" ? "animate-spin" : ""}`} />
-              <span className="hidden sm:inline">Atualizar</span>
-            </button>
             <button onClick={() => setDark(d => !d)} aria-label="Alternar modo escuro" className="flex h-9 w-9 items-center justify-center rounded-md border border-slate-300 text-slate-600 transition hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800">
               {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
@@ -181,7 +173,6 @@ export default function App() {
           syncMessage={syncMessage}
           addedToday={addedToday}
           totalLive={Math.max(0, counts.articles - ARTICLES.length)}
-          onRefresh={() => void runSync(true)}
         />
 
         <p className="flex items-start gap-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
@@ -193,7 +184,7 @@ export default function App() {
           <div className="grid gap-6 pb-8 md:grid-cols-3">
             <div>
               <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400"><BookOpenText className="h-3.5 w-3.5" /> Metodologia</p>
-              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação parte do nível de 29/11/2026 e é movida pelo saldo diário das notícias, com coleta e classificação próprias do site três vezes ao dia (08h, 12h e 23h59, Brasília). O levantamento de matérias está no bloco de aprovação, recolhido por padrão.</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação parte do nível de 29/11/2026 e é movida pelo saldo diário das notícias, sincronizada três vezes ao dia (08h, 12h e 23h59, Brasília) com o mesmo método e os mesmos números do painel de aprovação. O levantamento de matérias está no bloco de aprovação, recolhido por padrão.</p>
             </div>
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400">Fontes</p>

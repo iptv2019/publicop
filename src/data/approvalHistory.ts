@@ -4,9 +4,9 @@
  * mesmas matérias classificadas e mesmos saldos diários S de 30/11 a
  * 11/12/2026 (o dia 11/12 é a parcial das 22h44). A âncora é somente a
  * pesquisa de referência; nenhuma outra pesquisa entra. Este histórico é
- * travado: depois dele, o site atualiza o modelo por conta própria, com o
- * mesmo método, gravando os dias novos em src/data/approvalLive.json
- * (ver scripts/update-approval.mjs, src/lib/approval.ts e AUTOMACAO.md).
+ * travado: depois dele, os dias novos entram pela sincronização com o
+ * painel três vezes ao dia (08h, 12h e 23h59), gravados em
+ * src/data/approvalLive.json (ver src/lib/approval.ts e AUTOMACAO.md).
  */
 
 export interface HistoricalStory {

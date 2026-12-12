@@ -6,7 +6,7 @@ import {
 } from "../data/approvalHistory";
 import approvalLiveJson from "../data/approvalLive.json";
 
-/** Dias coletados pela atualização própria do site (approvalLive.json). */
+/** Dias sincronizados após o histórico travado (approvalLive.json). */
 interface LiveDay {
   date: string;
   balance: number;
@@ -39,7 +39,7 @@ export interface ApprovalDay {
   neutral: number;
   /** "ancora" = nível da pesquisa de referência de 29/11; "painel" = dia do
    *  levantamento histórico travado (30/11 a 11/12/2026); "site" = dia
-   *  coletado e classificado pela atualização própria do site. */
+   *  posterior entrado pela sincronização três vezes ao dia. */
   source: "ancora" | "painel" | "site";
   /** Matérias vinculadas do dia, com link para a fonte original. */
   stories: HistoricalStory[];
@@ -57,7 +57,7 @@ export interface ApprovalModelResult {
   series: ApprovalDay[];
   anchor: typeof APPROVAL_ANCHOR;
   historyEnd: string;
-  /** Última atualização própria do site (ISO) ou null se ainda não houve. */
+  /** Última sincronização dos dias novos (ISO) ou null se ainda não houve. */
   liveUpdatedAt: string | null;
   articles: number;
   positive: number;
@@ -180,13 +180,12 @@ function toDay(
  *   e mesmos saldos diários S do levantamento do painel
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.
  *   O dia 11/12 é a parcial das 22h44 daquele levantamento.
- * - Depois do histórico travado, o site atualiza o modelo por conta
- *   própria, com o mesmo método: scripts/update-approval.mjs coleta os
- *   feeds RSS dos veículos três vezes ao dia (08h, 12h e 23h59,
- *   America/Sao_Paulo, via GitHub Actions), classifica as matérias do
- *   dia (sentimento -1/0/+1, peso 0,5 a 2, tema) e grava
- *   src/data/approvalLive.json, encadeado aqui dia a dia.
- *   Saldo S = 10 × média ponderada do sentimento, limitado a [-10, +10].
+ * - Depois do histórico travado, os dias novos entram pela
+ *   sincronização com o painel três vezes ao dia (08h, 12h e 23h59,
+ *   America/Sao_Paulo), gravados em src/data/approvalLive.json e
+ *   encadeados aqui dia a dia: mesmo método e mesmos números do painel
+ *   (matérias classificadas com sentimento -1/0/+1, peso 0,5 a 2 e tema;
+ *   saldo S = 10 × média ponderada do sentimento, limitado a [-10, +10]).
  * - Movimentos diários: Aprovação +0,35×S; Ótimo +0,08×S; Bom +0,20×S;
  *   Ruim −0,14×S; Péssimo −0,10×S; Regular −0,04×S, sempre fechando 100,0%.
  */

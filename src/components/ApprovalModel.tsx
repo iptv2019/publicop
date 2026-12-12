@@ -186,8 +186,9 @@ export function ApprovalModel() {
           </h3>
           <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-500 dark:text-slate-400">
             Série movida dia a dia pelo saldo das notícias, a partir do nível de
-            partida de 29/11/2026, atualizada pelo próprio site três vezes ao
-            dia (08h, 12h e 23h59, horário de Brasília).
+            partida de 29/11/2026, sincronizada três vezes ao dia (08h, 12h e
+            23h59, horário de Brasília) com o mesmo método e os mesmos números
+            do painel de aprovação.
           </p>
         </div>
         <div className="shrink-0 text-left text-[11px] leading-relaxed text-slate-400 sm:text-right">
@@ -196,8 +197,8 @@ export function ApprovalModel() {
             no levantamento
           </p>
           <p>
-            Leitura atual de {fullDate(current.date)} · atualização própria do
-            site às 08h, 12h e 23h59
+            Leitura atual de {fullDate(current.date)} · sincronização às 08h,
+            12h e 23h59
           </p>
         </div>
       </div>
@@ -471,8 +472,8 @@ export function ApprovalModel() {
         <p className="mt-2">
           As matérias classificadas e os saldos diários da série, dia a dia,
           recolhidos por padrão. De 30/11 a 11/12/2026 é o levantamento
-          histórico vinculado; depois disso, a coleta e a classificação são do
-          próprio site. Expanda um dia para ver as matérias, com link para a
+          histórico vinculado; os dias seguintes entram pela sincronização
+          três vezes ao dia. Expanda um dia para ver as matérias, com link para a
           fonte original.
         </p>
         <div className="mt-3 space-y-2">
@@ -505,11 +506,12 @@ export function ApprovalModel() {
             −0,04 ponto por unidade, sempre fechando 100,0%.
           </p>
           <p>
-            A partir de 12/12/2026, o próprio site coleta os feeds dos veículos
-            três vezes ao dia (08h, 12h e 23h59, horário de Brasília), classifica
-            as matérias do dia sobre o governo (positiva, neutra ou negativa, com
-            peso de 0,5 a 2) e calcula o saldo como 10 vezes a média ponderada
-            do sentimento — o mesmo método do levantamento histórico.
+            A partir de 12/12/2026, os dias novos entram pela sincronização
+            três vezes ao dia (08h, 12h e 23h59, horário de Brasília), com as
+            matérias do dia sobre o governo classificadas (positiva, neutra ou
+            negativa, com peso de 0,5 a 2) e o saldo calculado como 10 vezes a
+            média ponderada do sentimento — o mesmo método e os mesmos números
+            do painel de aprovação.
           </p>
           <p>
             É uma estimativa editorial movida pela

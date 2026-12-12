@@ -9,7 +9,7 @@ no corpus.
 - **Todos os dias às 12:00 de Brasília** (UTC−3, sem horário de verão) = **15:00 UTC**.
 - Cron do GitHub Actions: `0 15 * * *` em `.github/workflows/update-news.yml`.
 - O GitHub pode atrasar alguns minutos em horários de pico; há também o disparo manual
-  (`workflow_dispatch`) e o botão **“Buscar agora”** no painel.
+  (`workflow_dispatch`). Não há busca manual de notícias na página.
 
 ## Pipeline
 
@@ -26,17 +26,12 @@ no corpus.
 4. **Publicação** — grava `src/data/feed.json` (até 400 matérias), faz commit e rebuild.
    O painel importa o JSON no build; KPIs, gráficos, insights e tabela recalculam.
 
-## Busca no painel
+## Atualização da página
 
-O botão **Buscar agora** consulta `/api/news`, que lê os mesmos feeds diretamente na
-Netlify. O painel combina o resultado com o snapshot e mantém um cache no navegador.
-Se a coleta falhar, as matérias anteriores continuam disponíveis.
-
-O snapshot de teste cobre publicações até **05/12/2026**, no horário de Brasília. Em
-**06/12/2026**, a busca automática ao abrir o painel fica suspensa para que o clique
-seja o primeiro a trazer as matérias do dia. Para repetir o teste, abra uma nova
-janela anônima. Fora desse intervalo, o painel tenta atualizar ao abrir depois das
-12h, uma vez por dia.
+A página não oferece busca manual de notícias:
+o corpus exibido é o snapshot `src/data/feed.json` publicado pela coleta
+automática diária das 12h. Se a coleta falhar, as matérias anteriores
+continuam disponíveis.
 
 ## Comandos
 
@@ -69,7 +64,7 @@ A página inicial exibe, logo após a apresentação, o modelo de
 aprovação/reprovação e avaliação (Ótimo, Bom, Ruim, Péssimo e Regular)
 com o mesmo método do painel Muse de aprovação: mesma âncora e mesmo
 levantamento histórico até 11/12/2026, vinculados ao site a pedido de
-Antone; depois disso, atualização própria do site (abaixo).
+Antone; depois disso, sincronização com o painel três vezes ao dia (abaixo).
 
 - Âncora única: pesquisa de referência, campo de 25 a 29/11/2026, divulgada em
   02/12/2026 — aprovação 48%, desaprovação 49,2%, não sabe 2,7%;
@@ -91,43 +86,23 @@ Antone; depois disso, atualização própria do site (abaixo).
   Bom `+0,20 × S`; Ruim `−0,14 × S`; Péssimo `−0,10 × S`;
   Regular `−0,04 × S` ponto percentual. Percentuais com uma casa decimal,
   fechando exatamente 100,0% (ajuste da diferença na maior categoria).
-- **Atualização própria do site** (decisão de Antone em 11/12/2026 à noite,
-  substituindo a sincronização com o painel): a partir de 12/12/2026, o
-  próprio site coleta e classifica as matérias, com **exatamente o mesmo
-  método** do levantamento histórico, sem depender de sincronização externa.
-  - Workflow `.github/workflows/update-approval.yml`: cron às **08h, 12h e
-    23h59 de Brasília** (11:00, 15:00 e 02:59 UTC) + disparo manual; roda
-    `scripts/update-approval.mjs` e faz commit só se
-    `src/data/approvalLive.json` mudar. Compartilha o grupo de concorrência
-    com o workflow de notícias das 12h, sem corrida de push. O cron do
-    GitHub pode atrasar alguns minutos em horários de pico.
-  - Coleta: os mesmos 12 feeds RSS de 11 veículos de `scripts/feeds.mjs`;
-    matérias do dia (America/Sao_Paulo) relevantes ao governo — assunto
-    principal oposição/família Bolsonaro, governos estaduais e pesquisas
-    eleitorais ficam fora — deduplicadas por URL/título, até 20 por dia
-    (máx. 3 por veículo na primeira seleção, por relevância).
-  - Classificação: sentimento para o governo −1/0/+1 por léxico de frases
-    sobre manchete + descrição (avanço/aprovação/acordo/recorde/melhora =
-    positivo; crise/queda/derrota/denúncia/diluição/alerta = negativo;
-    factual sem valência = neutro), peso 0,5–2 por alcance do veículo e
-    centralidade do governo na matéria, tema no padrão do histórico
-    (Economia, Política e instituições, Segurança pública, Programas
-    sociais, Infraestrutura e energia, Relações exteriores, Saúde,
-    Educação, Meio ambiente e clima, Outros).
-  - Saldo diário `S = 10 × média ponderada do sentimento`
-    (Σ sentimento×peso / Σ peso), arredondado a 1 casa, limitado a
-    [−10, +10] — a mesma fórmula do levantamento histórico.
-  - Entre as execuções do mesmo dia as matérias acumulam por merge sem
-    duplicar; só o dia corrente é recalculado e dias passados ficam
-    travados. Um dia inteiro sem coleta é registrado com saldo 0 e nenhuma
-    matéria (`note: "sem-coleta"`), sem mover o modelo.
-  - `src/lib/approval.ts` encadeia âncora + histórico travado + dias de
-    `approvalLive.json` com a mesma matemática e o gráfico de três linhas
-    (aprovação, reprovação e Regular).
-  - Teste manual: `node scripts/update-approval.mjs --dry-run [--date=YYYY-MM-DD]`.
-- A coleta RSS das 12h para o restante da página (`feed.json`, `/api/news`,
-  "Buscar agora") continua como descrito acima. Reancorar em outra pesquisa
-  só com pedido expresso.
+- **Sincronização com o painel** (decisão final de Antone em 11/12/2026 à
+  noite): o modelo do site é atualizado/sincronizado **três vezes ao dia
+  (08h, 12h e 23h59, America/Sao_Paulo)** com o painel Muse de aprovação —
+  mesmo método e mesmos números. Os dias após 11/12/2026 entram em
+  `src/data/approvalLive.json` por essa sincronização (matérias
+  classificadas com sentimento −1/0/+1, peso 0,5–2 e tema; saldo diário
+  `S = 10 × média ponderada do sentimento`, arredondado a 1 casa, limitado
+  a [−10, +10]), e `src/lib/approval.ts` encadeia âncora + histórico
+  travado + dias sincronizados com a mesma matemática e o gráfico de três
+  linhas (aprovação, reprovação e Regular).
+  - `scripts/update-approval.mjs` permanece no repositório apenas como
+    ferramenta manual de coleta/classificação (ex.: teste com
+    `--dry-run [--date=YYYY-MM-DD]`); ele **não** é a automação vigente do
+    modelo — a atualização vigente é a sincronização 3x/dia acima.
+- A coleta RSS das 12h para o restante da página (`feed.json`) continua
+  como descrito acima, sem busca manual na página. Reancorar em outra
+  pesquisa só com pedido expresso.
 
 É uma estimativa editorial ancorada numa única pesquisa e movida pela
 cobertura jornalística, não uma medição direta e contínua da opinião da
