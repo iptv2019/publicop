@@ -39,7 +39,7 @@ export interface ApprovalDay {
   neutral: number;
   /** "ancora" = nível da pesquisa de referência de 29/11; "painel" = dia do
    *  levantamento histórico travado (30/11 a 11/12/2026); "site" = dia
-   *  posterior entrado pela sincronização três vezes ao dia. */
+   *  posterior entrado pela sincronização duas vezes ao dia. */
   source: "ancora" | "painel" | "site";
   /** Matérias vinculadas do dia, com link para a fonte original. */
   stories: HistoricalStory[];
@@ -181,7 +181,8 @@ function toDay(
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.
  *   O dia 11/12 é o fechamento das 23h59 daquele levantamento.
  * - Depois do histórico travado, os dias novos entram pela
- *   sincronização com o painel três vezes ao dia (08h, 12h e 23h59,
+ *   sincronização com o painel duas vezes ao dia (parcial às 12h e
+ *   fechamento às 23h59,
  *   America/Sao_Paulo), gravados em src/data/approvalLive.json e
  *   encadeados aqui dia a dia: mesmo método e mesmos números do painel
  *   (matérias classificadas com sentimento -1/0/+1, peso 0,5 a 2 e tema;

@@ -35,7 +35,7 @@ export default function App() {
         <ApprovalModel />
 
         <footer className="flex flex-col gap-1 pt-10 text-xs text-slate-400 dark:text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>Estimativa diária a partir da cobertura da imprensa. Atualizado três vezes ao dia.</p>
+          <p>Estimativa diária a partir da cobertura da imprensa. Atualizado duas vezes ao dia: parcial às 12h e fechamento às 23h59.</p>
           <p className="font-semibold text-slate-500 dark:text-slate-400">Pesquisômetro</p>
         </footer>
       </main>

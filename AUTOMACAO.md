@@ -64,7 +64,7 @@ A página inicial exibe, logo após a apresentação, o modelo de
 aprovação/reprovação e avaliação (Ótimo, Bom, Ruim, Péssimo e Regular)
 com o mesmo método do painel Muse de aprovação: mesma âncora e mesmo
 levantamento histórico até 11/12/2026, vinculados ao site a pedido de
-Antone; depois disso, sincronização com o painel três vezes ao dia (abaixo).
+Antone; depois disso, sincronização com o painel duas vezes ao dia (abaixo).
 
 - Âncora única: pesquisa de referência, campo de 25 a 29/11/2026, divulgada em
   02/12/2026 — aprovação 48%, desaprovação 49,2%, não sabe 2,7%;
@@ -87,8 +87,9 @@ Antone; depois disso, sincronização com o painel três vezes ao dia (abaixo).
   Regular `−0,04 × S` ponto percentual. Percentuais com uma casa decimal,
   fechando exatamente 100,0% (ajuste da diferença na maior categoria).
 - **Sincronização com o painel** (decisão final de Antone em 11/12/2026 à
-  noite): o modelo do site é atualizado/sincronizado **três vezes ao dia
-  (08h, 12h e 23h59, America/Sao_Paulo)** com o painel Muse de aprovação —
+  noite): o modelo do site é atualizado/sincronizado **duas vezes ao dia
+  (parcial às 12h e fechamento às 23h59, America/Sao_Paulo; a atualização
+  das 8h foi cancelada por Antone em 12/12/2026)** com o painel Muse de aprovação —
   mesmo método e mesmos números. Os dias após 11/12/2026 entram em
   `src/data/approvalLive.json` por essa sincronização (matérias
   classificadas com sentimento −1/0/+1, peso 0,5–2 e tema; saldo diário

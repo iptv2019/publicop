@@ -5,7 +5,7 @@
  * 11/12/2026 (o dia 11/12 é o fechamento das 23h59). A âncora é somente a
  * pesquisa de referência; nenhuma outra pesquisa entra. Este histórico é
  * travado: depois dele, os dias novos entram pela sincronização com o
- * painel três vezes ao dia (08h, 12h e 23h59), gravados em
+ * painel duas vezes ao dia (parcial às 12h e fechamento às 23h59), gravados em
  * src/data/approvalLive.json (ver src/lib/approval.ts e AUTOMACAO.md).
  */
 
