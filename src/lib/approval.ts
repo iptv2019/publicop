@@ -4,6 +4,19 @@ import {
   APPROVAL_HISTORY_END,
   type HistoricalStory,
 } from "../data/approvalHistory";
+import approvalLiveJson from "../data/approvalLive.json";
+
+/** Dias coletados pela atualização própria do site (approvalLive.json). */
+interface LiveDay {
+  date: string;
+  balance: number;
+  stories: HistoricalStory[];
+  note?: string;
+}
+const approvalLive = approvalLiveJson as {
+  updatedAt: string | null;
+  days: LiveDay[];
+};
 
 export type { HistoricalStory };
 
@@ -25,9 +38,10 @@ export interface ApprovalDay {
   negative: number;
   neutral: number;
   /** "ancora" = nível da pesquisa de referência de 29/11; "painel" = dia do
-   *  levantamento histórico sincronizado com o painel Muse. */
-  source: "ancora" | "painel";
-  /** Matérias vinculadas do dia (só no levantamento histórico do painel). */
+   *  levantamento histórico travado (30/11 a 11/12/2026); "site" = dia
+   *  coletado e classificado pela atualização própria do site. */
+  source: "ancora" | "painel" | "site";
+  /** Matérias vinculadas do dia, com link para a fonte original. */
   stories: HistoricalStory[];
 }
 
@@ -43,6 +57,8 @@ export interface ApprovalModelResult {
   series: ApprovalDay[];
   anchor: typeof APPROVAL_ANCHOR;
   historyEnd: string;
+  /** Última atualização própria do site (ISO) ou null se ainda não houve. */
+  liveUpdatedAt: string | null;
   articles: number;
   positive: number;
   negative: number;
@@ -164,11 +180,13 @@ function toDay(
  *   e mesmos saldos diários S do levantamento do painel
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.
  *   O dia 11/12 é a parcial das 22h44 daquele levantamento.
- * - A série termina exatamente no histórico sincronizado
- *   (APPROVAL_HISTORY_END) e só avança quando esse histórico é atualizado
- *   pela sincronização com o painel nas três atualizações diárias
- *   (08h, 12h e 23h59, America/Sao_Paulo). A coleta RSS do site
- *   (feed.json, /api/news, botão "Buscar agora") não alimenta este modelo.
+ * - Depois do histórico travado, o site atualiza o modelo por conta
+ *   própria, com o mesmo método: scripts/update-approval.mjs coleta os
+ *   feeds RSS dos veículos três vezes ao dia (08h, 12h e 23h59,
+ *   America/Sao_Paulo, via GitHub Actions), classifica as matérias do
+ *   dia (sentimento -1/0/+1, peso 0,5 a 2, tema) e grava
+ *   src/data/approvalLive.json, encadeado aqui dia a dia.
+ *   Saldo S = 10 × média ponderada do sentimento, limitado a [-10, +10].
  * - Movimentos diários: Aprovação +0,35×S; Ótimo +0,08×S; Bom +0,20×S;
  *   Ruim −0,14×S; Péssimo −0,10×S; Regular −0,04×S, sempre fechando 100,0%.
  */
@@ -208,6 +226,39 @@ export function buildApprovalModel(): ApprovalModelResult {
     );
   }
 
+  const liveDays = [...approvalLive.days]
+    .filter((day) => day.date > APPROVAL_HISTORY_END)
+    .sort((a, b) => a.date.localeCompare(b.date));
+  for (const day of liveDays) {
+    state = applyBalance(state, day.balance);
+    const stories = day.stories.map((story) => ({
+      title: story.title,
+      url: story.url,
+      source: story.source,
+      theme: story.theme,
+      sentiment: story.sentiment as -1 | 0 | 1,
+      weight: story.weight,
+      summary: story.summary,
+    }));
+    const positive = stories.filter((story) => story.sentiment > 0).length;
+    const negative = stories.filter((story) => story.sentiment < 0).length;
+    series.push(
+      toDay(
+        day.date,
+        state,
+        day.balance,
+        {
+          articles: stories.length,
+          positive,
+          negative,
+          neutral: stories.length - positive - negative,
+        },
+        "site",
+        stories,
+      ),
+    );
+  }
+
   const counted = series.filter((day) => day.source !== "ancora");
   const lastSeven = series.slice(-7);
   const topicMap = new Map<string, { articles: number; tone: number }>();
@@ -236,6 +287,7 @@ export function buildApprovalModel(): ApprovalModelResult {
     series,
     anchor: APPROVAL_ANCHOR,
     historyEnd: APPROVAL_HISTORY_END,
+    liveUpdatedAt: approvalLive.updatedAt,
     articles: counted.reduce((sum, day) => sum + day.articles, 0),
     positive: counted.reduce((sum, day) => sum + day.positive, 0),
     negative: counted.reduce((sum, day) => sum + day.negative, 0),

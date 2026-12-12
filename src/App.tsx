@@ -193,7 +193,7 @@ export default function App() {
           <div className="grid gap-6 pb-8 md:grid-cols-3">
             <div>
               <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400"><BookOpenText className="h-3.5 w-3.5" /> Metodologia</p>
-              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação parte do nível de 29/11/2026 e é movida pelo saldo diário das notícias. O histórico de 30/11 a 11/12/2026 e suas matérias estão vinculados no bloco de aprovação, recolhidos por padrão.</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">A aprovação parte do nível de 29/11/2026 e é movida pelo saldo diário das notícias, com coleta e classificação próprias do site três vezes ao dia (08h, 12h e 23h59, Brasília). O levantamento de matérias está no bloco de aprovação, recolhido por padrão.</p>
             </div>
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400">Fontes</p>

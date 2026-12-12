@@ -186,8 +186,8 @@ export function ApprovalModel() {
           </h3>
           <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-500 dark:text-slate-400">
             Série movida dia a dia pelo saldo das notícias, a partir do nível de
-            partida de 29/11/2026 — o mesmo método e o mesmo levantamento
-            histórico do painel de aprovação.
+            partida de 29/11/2026, atualizada pelo próprio site três vezes ao
+            dia (08h, 12h e 23h59, horário de Brasília).
           </p>
         </div>
         <div className="shrink-0 text-left text-[11px] leading-relaxed text-slate-400 sm:text-right">
@@ -196,8 +196,8 @@ export function ApprovalModel() {
             no levantamento
           </p>
           <p>
-            Histórico vinculado até {fullDate(model.historyEnd)} · leitura atual de{" "}
-            {current.label}
+            Leitura atual de {fullDate(current.date)} · atualização própria do
+            site às 08h, 12h e 23h59
           </p>
         </div>
       </div>
@@ -466,17 +466,18 @@ export function ApprovalModel() {
 
       <details className="mt-5 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
         <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400 marker:text-slate-300 hover:text-slate-600 dark:marker:text-slate-600 dark:hover:text-slate-200">
-          Levantamento histórico vinculado · 30/11 a 11/12/2026 · {model.articles} matérias recolhidas
+          Levantamento de matérias · 30/11/2026 a {fullDate(current.date)} · {model.articles} matérias recolhidas
         </summary>
         <p className="mt-2">
-          As mesmas matérias classificadas e os mesmos saldos diários do painel de
-          aprovação, dia a dia, recolhidas por padrão. O dia 11/12 é a parcial das
-          22h44 desse levantamento. Expanda um dia para ver as matérias, com link
-          para a fonte original.
+          As matérias classificadas e os saldos diários da série, dia a dia,
+          recolhidos por padrão. De 30/11 a 11/12/2026 é o levantamento
+          histórico vinculado; depois disso, a coleta e a classificação são do
+          próprio site. Expanda um dia para ver as matérias, com link para a
+          fonte original.
         </p>
         <div className="mt-3 space-y-2">
           {model.series
-            .filter((day) => day.source === "painel")
+            .filter((day) => day.source !== "ancora")
             .slice()
             .reverse()
             .map((day) => (
@@ -498,17 +499,17 @@ export function ApprovalModel() {
           </p>
           <p>
             De 30/11 a 11/12/2026, os saldos diários e as matérias são os do
-            levantamento histórico vinculado acima — idênticos aos do painel de
-            aprovação. A aprovação se move 0,35 ponto por unidade do saldo do dia;
+            levantamento histórico vinculado acima. A aprovação se move 0,35
+            ponto por unidade do saldo do dia;
             Ótimo, Bom, Ruim, Péssimo e Regular se movem 0,08, 0,20, −0,14, −0,10 e
             −0,04 ponto por unidade, sempre fechando 100,0%.
           </p>
           <p>
-            A série termina no levantamento sincronizado acima e só avança nas
-            três atualizações diárias do painel de aprovação (08h, 12h e 23h59,
-            horário de Brasília), quando novos dias e matérias classificadas são
-            vinculados aqui. A coleta automática de notícias do site não alimenta
-            este modelo.
+            A partir de 12/12/2026, o próprio site coleta os feeds dos veículos
+            três vezes ao dia (08h, 12h e 23h59, horário de Brasília), classifica
+            as matérias do dia sobre o governo (positiva, neutra ou negativa, com
+            peso de 0,5 a 2) e calcula o saldo como 10 vezes a média ponderada
+            do sentimento — o mesmo método do levantamento histórico.
           </p>
           <p>
             É uma estimativa editorial movida pela
