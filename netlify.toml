@@ -3,6 +3,13 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # Sem deploy (nem crédito) para commit só de dados: se o commit altera
+  # apenas src/data/approvalLive.json (sincronização do modelo, lido em
+  # runtime do repositório) e/ou src/data/feed.json (robô de notícias,
+  # corpus não exibido na página), o diff fora desses arquivos é vazio,
+  # o comando sai 0 e a Netlify pula o build. Mudança de código/texto
+  # gera diff, sai 1 e builda normalmente. Sem HEAD^, builda.
+  ignore = "git diff --quiet HEAD^ HEAD -- . ':(exclude)src/data/approvalLive.json' ':(exclude)src/data/feed.json' 2>/dev/null; test $? -eq 0"
 
 [build.environment]
   NODE_VERSION = "24"

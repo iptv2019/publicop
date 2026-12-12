@@ -13,10 +13,77 @@ interface LiveDay {
   stories: HistoricalStory[];
   note?: string;
 }
-const approvalLive = approvalLiveJson as {
+export interface ApprovalLiveData {
   updatedAt: string | null;
   days: LiveDay[];
-};
+}
+
+/**
+ * Cópia empacotada no build: primeira pintura imediata e fallback
+ * offline. Em runtime, o site busca a versão mais recente do mesmo
+ * arquivo no repositório público (ver fetchApprovalLive), para as
+ * sincronizações do modelo não exigirem novo deploy na Netlify.
+ */
+export const bundledApprovalLive = approvalLiveJson as ApprovalLiveData;
+
+const APPROVAL_LIVE_URLS = [
+  "https://raw.githubusercontent.com/iptv2019/publicop/main/src/data/approvalLive.json",
+  "https://cdn.jsdelivr.net/gh/iptv2019/publicop@main/src/data/approvalLive.json",
+];
+
+function isApprovalLiveData(value: unknown): value is ApprovalLiveData {
+  if (!value || typeof value !== "object") return false;
+  const data = value as { updatedAt?: unknown; days?: unknown };
+  if (data.updatedAt !== null && typeof data.updatedAt !== "string") return false;
+  if (!Array.isArray(data.days)) return false;
+  return data.days.every((day) => {
+    if (!day || typeof day !== "object") return false;
+    const d = day as { date?: unknown; balance?: unknown; stories?: unknown };
+    return (
+      typeof d.date === "string" &&
+      /^\d{4}-\d{2}-\d{2}$/.test(d.date) &&
+      typeof d.balance === "number" &&
+      Number.isFinite(d.balance) &&
+      Array.isArray(d.stories) &&
+      d.stories.every((story) => {
+        if (!story || typeof story !== "object") return false;
+        const s = story as Record<string, unknown>;
+        return (
+          typeof s.title === "string" &&
+          typeof s.url === "string" &&
+          typeof s.source === "string" &&
+          typeof s.theme === "string" &&
+          (s.sentiment === -1 || s.sentiment === 0 || s.sentiment === 1) &&
+          typeof s.weight === "number" &&
+          typeof s.summary === "string"
+        );
+      })
+    );
+  });
+}
+
+/**
+ * Busca os dias sincronizados mais recentes direto do repositório
+ * público, sem passar por deploy: a sincronização commita só
+ * src/data/approvalLive.json e a Netlify ignora o build desse commit
+ * (ver [build] ignore em netlify.toml). Retorna null se nenhuma fonte
+ * responder com dados válidos — nesse caso vale o fallback empacotado.
+ */
+export async function fetchApprovalLive(): Promise<ApprovalLiveData | null> {
+  for (const url of APPROVAL_LIVE_URLS) {
+    try {
+      const response = await fetch(`${url}?t=${Date.now()}`, {
+        cache: "no-store",
+      });
+      if (!response.ok) continue;
+      const data: unknown = await response.json();
+      if (isApprovalLiveData(data)) return data;
+    } catch {
+      // Tenta a próxima fonte; se todas falharem, fica o fallback.
+    }
+  }
+  return null;
+}
 
 export type { HistoricalStory };
 
@@ -182,15 +249,19 @@ function toDay(
  *   O dia 11/12 é o fechamento das 23h59 daquele levantamento.
  * - Depois do histórico travado, os dias novos entram pela
  *   sincronização com o painel duas vezes ao dia (parcial às 12h e
- *   fechamento às 23h59,
- *   America/Sao_Paulo), gravados em src/data/approvalLive.json e
- *   encadeados aqui dia a dia: mesmo método e mesmos números do painel
- *   (matérias classificadas com sentimento -1/0/+1, peso 0,5 a 2 e tema;
- *   saldo S = 10 × média ponderada do sentimento, limitado a [-10, +10]).
+ *   fechamento às 23h59, America/Sao_Paulo), gravados em
+ *   src/data/approvalLive.json e encadeados aqui dia a dia: mesmo método
+ *   e mesmos números do painel (matérias classificadas com sentimento
+ *   -1/0/+1, peso 0,5 a 2 e tema; saldo S = 10 × média ponderada do
+ *   sentimento, limitado a [-10, +10]). O site lê esse arquivo em
+ *   runtime do repositório público (fetchApprovalLive), com a cópia
+ *   empacotada no build como fallback — sincronizar não gera deploy.
  * - Movimentos diários: Aprovação +0,35×S; Ótimo +0,08×S; Bom +0,20×S;
  *   Ruim −0,14×S; Péssimo −0,10×S; Regular −0,04×S, sempre fechando 100,0%.
  */
-export function buildApprovalModel(): ApprovalModelResult {
+export function buildApprovalModel(
+  approvalLive: ApprovalLiveData = bundledApprovalLive,
+): ApprovalModelResult {
   const series: ApprovalDay[] = [];
   let state = anchorState();
 

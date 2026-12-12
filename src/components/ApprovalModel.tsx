@@ -1,6 +1,11 @@
-import { useMemo } from "react";
+import { useEffect, useState } from "react";
 import { ArrowDownRight, ArrowUpRight, Minus } from "lucide-react";
-import { buildApprovalModel, type ApprovalDay } from "../lib/approval";
+import {
+  buildApprovalModel,
+  bundledApprovalLive,
+  fetchApprovalLive,
+  type ApprovalDay,
+} from "../lib/approval";
 
 const pct = (value: number) =>
   `${value.toLocaleString("pt-BR", {
@@ -104,7 +109,24 @@ function Delta({ value, inverse = false }: { value: number; inverse?: boolean })
 }
 
 export function ApprovalModel() {
-  const model = useMemo(() => buildApprovalModel(), []);
+  // Primeira pintura com os dados empacotados no build; em seguida busca
+  // os dias sincronizados mais recentes no repositório público e troca
+  // os números sem novo deploy. Se a busca falhar, fica o fallback.
+  const [model, setModel] = useState(() => buildApprovalModel());
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchApprovalLive().then((live) => {
+      if (cancelled || !live) return;
+      const bundled = JSON.stringify(bundledApprovalLive.days);
+      if (JSON.stringify(live.days) !== bundled) {
+        setModel(buildApprovalModel(live));
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const { current, previous } = model;
   const approvalDelta = previous ? current.approval - previous.approval : 0;

@@ -97,10 +97,21 @@ Antone; depois disso, sincronização com o painel duas vezes ao dia (abaixo).
   a [−10, +10]), e `src/lib/approval.ts` encadeia âncora + histórico
   travado + dias sincronizados com a mesma matemática e o gráfico de três
   linhas (Ótimo + Bom, Ruim + Péssimo e Regular).
+  - **Sem deploy a cada sincronização** (decisão de Antone em 12/12/2026,
+    para não gastar crédito da Netlify): sincronizar é commitar **só**
+    `src/data/approvalLive.json`. O site busca esse arquivo em runtime do
+    repositório público (`raw.githubusercontent.com`, com
+    `cdn.jsdelivr.net` de reserva e cache-buster) e recalcula o modelo no
+    navegador; a cópia empacotada no build é só primeira pintura/fallback
+    offline. E o `[build] ignore` do `netlify.toml` pula o build quando o
+    commit altera somente arquivos de dados (`approvalLive.json` e/ou
+    `feed.json`, do robô de notícias): commit de dado não gera deploy nem
+    gasta crédito; mudança de código/texto builda normalmente.
   - `scripts/update-approval.mjs` permanece no repositório apenas como
     ferramenta manual de coleta/classificação (ex.: teste com
     `--dry-run [--date=YYYY-MM-DD]`); ele **não** é a automação vigente do
-    modelo — a atualização vigente é a sincronização 3x/dia acima.
+    modelo — a atualização vigente é a sincronização duas vezes ao dia
+    acima.
 - A coleta RSS das 12h para o restante da página (`feed.json`) continua
   como descrito acima, sem busca manual na página. Reancorar em outra
   pesquisa só com pedido expresso.
