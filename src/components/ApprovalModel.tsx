@@ -131,20 +131,51 @@ export function ApprovalModel({
     { label: "Regular", value: current.evaluation.regular, color: "#94a3b8" },
   ];
   const series = model.series;
-  const allValues = series.flatMap((day) => [day.approval, day.disapproval]);
-  const chartMin = Math.floor(Math.min(...allValues) - 1);
-  const chartMax = Math.ceil(Math.max(...allValues) + 1);
-  const chartRange = Math.max(1, chartMax - chartMin);
+  const chartSeries = [
+    {
+      key: "approval",
+      label: "Aprovação",
+      color: "#047857",
+      value: (day: ApprovalDay) => day.approval,
+      current: current.approval,
+    },
+    {
+      key: "disapproval",
+      label: "Reprovação",
+      color: "#f43f5e",
+      value: (day: ApprovalDay) => day.disapproval,
+      current: current.disapproval,
+    },
+    {
+      key: "regular",
+      label: "Regular",
+      color: "#d97706",
+      value: (day: ApprovalDay) => day.evaluation.regular,
+      current: current.evaluation.regular,
+    },
+  ];
+  const allValues = series.flatMap((day) =>
+    chartSeries.map((line) => line.value(day)),
+  );
+  const chartMin = Math.max(0, Math.floor((Math.min(...allValues) - 2) / 10) * 10);
+  const chartMax = Math.min(100, Math.ceil((Math.max(...allValues) + 2) / 10) * 10);
+  const chartRange = Math.max(10, chartMax - chartMin);
+  const gridValues = Array.from(
+    { length: Math.floor(chartRange / 10) + 1 },
+    (_, index) => chartMin + index * 10,
+  );
+  const plot = { left: 40, right: 496, top: 16, bottom: 252 };
   const xFor = (index: number) =>
-    series.length === 1 ? 50 : 4 + (index / (series.length - 1)) * 92;
-  const yFor = (value: number) => 88 - ((value - chartMin) / chartRange) * 76;
-  const approvalPoints = series
-    .map((day, index) => `${xFor(index)},${yFor(day.approval)}`)
-    .join(" ");
-  const disapprovalPoints = series
-    .map((day, index) => `${xFor(index)},${yFor(day.disapproval)}`)
-    .join(" ");
-  const gridValues = [chartMin, Math.round((chartMin + chartMax) / 2), chartMax];
+    series.length === 1
+      ? (plot.left + plot.right) / 2
+      : plot.left + (index / (series.length - 1)) * (plot.right - plot.left);
+  const yFor = (value: number) =>
+    plot.bottom - ((value - chartMin) / chartRange) * (plot.bottom - plot.top);
+  const pointsFor = (line: (typeof chartSeries)[number]) =>
+    series
+      .map((day, index) => `${xFor(index).toFixed(1)},${yFor(line.value(day)).toFixed(1)}`)
+      .join(" ");
+  const xLabelStep = series.length > 14 ? 3 : series.length > 8 ? 2 : 1;
 
   return (
     <section
@@ -272,44 +303,124 @@ export function ApprovalModel({
             <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">
               Série diária
             </h4>
-            <span className="text-[11px] text-slate-400">aprovação x reprovação</span>
+            <span className="text-[11px] text-slate-400">
+              aprovação, reprovação e regular
+            </span>
           </div>
-          <div className="mt-2 flex gap-4 text-[11px] font-semibold">
-            <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400"><span className="h-0.5 w-4 rounded bg-emerald-600" /> Aprovação {pct(current.approval)}</span>
-            <span className="inline-flex items-center gap-1.5 text-rose-700 dark:text-rose-400"><span className="h-0.5 w-4 rounded bg-rose-500" /> Reprovação {pct(current.disapproval)}</span>
+          <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-semibold">
+            <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400">
+              <span className="h-0.5 w-4 rounded bg-emerald-600" /> Aprovação{" "}
+              {pct(current.approval)}
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-rose-700 dark:text-rose-400">
+              <span className="h-0.5 w-4 rounded bg-rose-500" /> Reprovação{" "}
+              {pct(current.disapproval)}
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-amber-700 dark:text-amber-400">
+              <span className="h-0.5 w-4 rounded bg-amber-600" /> Regular{" "}
+              {pct(current.evaluation.regular)}
+            </span>
           </div>
 
           <svg
-            viewBox="0 0 100 100"
-            preserveAspectRatio="none"
-            className="mt-2 h-40 w-full overflow-visible"
+            viewBox="0 0 560 288"
+            className="mt-2 h-auto w-full"
             role="img"
-            aria-label={`Série diária de ${series[0].label} a ${current.label}: aprovação em ${pct(current.approval)} e reprovação em ${pct(current.disapproval)}`}
+            aria-label={`Série diária de ${series[0].label} a ${current.label}: aprovação em ${pct(current.approval)}, reprovação em ${pct(current.disapproval)} e regular em ${pct(current.evaluation.regular)}`}
           >
             {gridValues.map((value) => (
               <g key={value}>
-                <line x1="4" x2="96" y1={yFor(value)} y2={yFor(value)} stroke="currentColor" strokeWidth="0.4" strokeDasharray="1.5 1.5" className="text-slate-200 dark:text-slate-700" vectorEffect="non-scaling-stroke" />
-                <text x="4" y={yFor(value) - 1.5} fontSize="3.2" fill="currentColor" className="text-slate-400">{value}%</text>
+                <line
+                  x1={plot.left}
+                  x2={plot.right}
+                  y1={yFor(value)}
+                  y2={yFor(value)}
+                  stroke="currentColor"
+                  strokeWidth="1"
+                  strokeDasharray={value === chartMin ? undefined : "3 4"}
+                  className="text-slate-200 dark:text-slate-700"
+                />
+                <text
+                  x={plot.left - 7}
+                  y={yFor(value) + 4}
+                  textAnchor="end"
+                  fontSize="11"
+                  fill="currentColor"
+                  className="text-slate-400 dark:text-slate-500"
+                >
+                  {value}%
+                </text>
               </g>
             ))}
-            <polyline points={disapprovalPoints} fill="none" stroke="#f43f5e" strokeWidth="1.8" vectorEffect="non-scaling-stroke" strokeLinejoin="round" strokeLinecap="round" />
-            <polyline points={approvalPoints} fill="none" stroke="#047857" strokeWidth="1.8" vectorEffect="non-scaling-stroke" strokeLinejoin="round" strokeLinecap="round" />
-            {series.map((day, index) => (
-              <g key={day.date}>
-                <circle cx={xFor(index)} cy={yFor(day.approval)} r="1.4" fill="white" stroke="#047857" strokeWidth="1.1" vectorEffect="non-scaling-stroke">
-                  <title>{day.label}: aprovação {pct(day.approval)} · reprovação {pct(day.disapproval)} · saldo {signedBalance(day.balance)}</title>
-                </circle>
-                <circle cx={xFor(index)} cy={yFor(day.disapproval)} r="1.4" fill="white" stroke="#f43f5e" strokeWidth="1.1" vectorEffect="non-scaling-stroke">
-                  <title>{day.label}: reprovação {pct(day.disapproval)} · aprovação {pct(day.approval)} · saldo {signedBalance(day.balance)}</title>
-                </circle>
-              </g>
+            {series.map((day, index) =>
+              index % xLabelStep === 0 || index === series.length - 1 ? (
+                <text
+                  key={day.date}
+                  x={xFor(index)}
+                  y={plot.bottom + 22}
+                  textAnchor={
+                    index === 0
+                      ? "start"
+                      : index === series.length - 1
+                        ? "end"
+                        : "middle"
+                  }
+                  fontSize="11"
+                  fill="currentColor"
+                  className="text-slate-400 dark:text-slate-500"
+                >
+                  {day.label}
+                </text>
+              ) : null,
+            )}
+            {chartSeries.map((line) => (
+              <polyline
+                key={line.key}
+                points={pointsFor(line)}
+                fill="none"
+                stroke={line.color}
+                strokeWidth="2.2"
+                strokeLinejoin="round"
+                strokeLinecap="round"
+              />
+            ))}
+            {chartSeries.map((line) =>
+              series.map((day, index) => {
+                const isLast = index === series.length - 1;
+                return (
+                  <circle
+                    key={`${line.key}-${day.date}`}
+                    cx={xFor(index)}
+                    cy={yFor(line.value(day))}
+                    r={isLast ? 5 : 3}
+                    fill={line.color}
+                    stroke="white"
+                    strokeWidth={isLast ? 2 : 1.4}
+                    className="dark:[stroke:#0f172a]"
+                  >
+                    <title>
+                      {day.label}: aprovação {pct(day.approval)} · reprovação{" "}
+                      {pct(day.disapproval)} · regular{" "}
+                      {pct(day.evaluation.regular)} · saldo{" "}
+                      {signedBalance(day.balance)}
+                    </title>
+                  </circle>
+                );
+              }),
+            )}
+            {chartSeries.map((line) => (
+              <text
+                key={`${line.key}-current`}
+                x={plot.right + 10}
+                y={yFor(line.current) + 4}
+                fontSize="12"
+                fontWeight="700"
+                fill={line.color}
+              >
+                {pct(line.current)}
+              </text>
             ))}
           </svg>
-          <div className="flex justify-between text-[10px] text-slate-400">
-            <span>{series[0].label}</span>
-            <span>{series[Math.floor(series.length / 2)].label}</span>
-            <span>{current.label}</span>
-          </div>
 
           <dl className="mt-5 grid grid-cols-3 gap-3 text-center">
             <div className="rounded-xl bg-slate-50 px-2 py-3 dark:bg-slate-800/60">
