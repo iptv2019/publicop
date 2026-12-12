@@ -4,7 +4,7 @@ import {
   ShieldCheck, TrendingUp, RefreshCw, BookOpenText,
 } from "lucide-react";
 import {
-  ARTICLES, DATASET_NOW, DATASET_START, fmtFull, type Article,
+  ARTICLES, DATASET_START, fmtFull, type Article,
 } from "./lib/data";
 import { AutomationCard } from "./components/AutomationCard";
 import { ApprovalModel } from "./components/ApprovalModel";
@@ -89,11 +89,6 @@ export default function App() {
     }
   }, [lastSync, runSync]);
 
-  const reference = useMemo(() => {
-    const latestLive = liveItems.reduce((m, a) => Math.max(m, a.timestamp), 0);
-    return Math.max(DATASET_NOW, latestLive);
-  }, [liveItems]);
-
   const corpus = useMemo(() => mergeArticles(ARTICLES, liveItems), [liveItems]);
 
   const today = startOfBrasiliaDay();
@@ -165,7 +160,7 @@ export default function App() {
           </dl>
         </section>
 
-        <ApprovalModel articles={corpus} reference={reference} />
+        <ApprovalModel />
 
         <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
           {powers.map(p => (

@@ -92,14 +92,18 @@ por esse alinhamento total.
   Bom `+0,20 × S`; Ruim `−0,14 × S`; Péssimo `−0,10 × S`;
   Regular `−0,04 × S` ponto percentual. Percentuais com uma casa decimal,
   fechando exatamente 100,0% (ajuste da diferença na maior categoria).
-- Depois de 11/12, a cadeia continua viva com o corpus do próprio site
-  (`feed.json` + busca ao vivo via `/api/news`): para cada dia posterior
-  presente no corpus, `S = 20 × média do tom das manchetes relevantes`,
-  limitado a [-10, +10]; dias com menos de cinco matérias relevantes têm
-  `S = 0` e não movem o modelo. Matérias cujo assunto principal é
-  Flávio Bolsonaro ficam fora, e o engajamento estimado não é usado.
-  A automação diária das 12h mantém o bloco atualizado sem nova âncora;
-  reancorar em outra pesquisa só com pedido expresso.
+- Depois do histórico vinculado, o modelo só avança pela sincronização com
+  o painel Muse nas três atualizações diárias (08h, 12h e 23h59,
+  America/Sao_Paulo): cada atualização grava em
+  `src/data/approvalHistory.ts` as mesmas matérias classificadas e os mesmos
+  saldos do painel, de modo que site e painel exibam números idênticos.
+  Entre sincronizações, a série termina exatamente no último dia
+  sincronizado (`APPROVAL_HISTORY_END`).
+- A coleta RSS automática do site continua existindo para o restante da
+  página — GitHub Actions diária às 12h gravando `src/data/feed.json`,
+  busca ao vivo via `/api/news` e o botão "Buscar agora" — mas **não
+  alimenta mais o modelo de aprovação**: nenhum dia é calculado do corpus
+  do site. Reancorar em outra pesquisa só com pedido expresso.
 
 É uma estimativa editorial ancorada numa única pesquisa e movida pela
 cobertura jornalística, não uma medição direta e contínua da opinião da

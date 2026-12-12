@@ -1,6 +1,5 @@
 import { useMemo } from "react";
 import { ArrowDownRight, ArrowUpRight, Minus } from "lucide-react";
-import type { Article } from "../lib/data";
 import { buildApprovalModel, type ApprovalDay } from "../lib/approval";
 
 const pct = (value: number) =>
@@ -104,17 +103,8 @@ function Delta({ value, inverse = false }: { value: number; inverse?: boolean })
   );
 }
 
-export function ApprovalModel({
-  articles,
-  reference,
-}: {
-  articles: Article[];
-  reference: number;
-}) {
-  const model = useMemo(
-    () => buildApprovalModel(articles, reference),
-    [articles, reference],
-  );
+export function ApprovalModel() {
+  const model = useMemo(() => buildApprovalModel(), []);
 
   const { current, previous } = model;
   const approvalDelta = previous ? current.approval - previous.approval : 0;
@@ -514,18 +504,17 @@ export function ApprovalModel({
             −0,04 ponto por unidade, sempre fechando 100,0%.
           </p>
           <p>
-            Depois de 11/12, a cadeia continua com as matérias do próprio site
-            (snapshot diário e busca ao vivo): o saldo do dia é 20 vezes a média do
-            tom das manchetes relevantes, limitado entre −10 e +10, e dias com menos
-            de cinco matérias relevantes não movem o modelo. Matérias centradas em
-            Flávio Bolsonaro ficam fora para não confundir desgaste da oposição com
-            avaliação do governo, e o engajamento estimado não é usado.
+            A série termina no levantamento sincronizado acima e só avança nas
+            três atualizações diárias do painel de aprovação (08h, 12h e 23h59,
+            horário de Brasília), quando novos dias e matérias classificadas são
+            vinculados aqui. A coleta automática de notícias do site não alimenta
+            este modelo.
           </p>
           <p>
             É uma estimativa editorial movida pela
             cobertura jornalística, não uma medição direta e contínua da opinião da
             população. Mudanças na seleção de veículos ou na classificação das
-            manchetes podem alterar os movimentos posteriores a 11/12.
+            manchetes do levantamento podem alterar os movimentos da série.
           </p>
         </div>
       </details>

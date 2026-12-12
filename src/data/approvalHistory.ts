@@ -3,9 +3,10 @@
  * Brasileiro), vinculado ao site em 11/12/2026 a pedido de Antone:
  * mesmas matérias classificadas e mesmos saldos diários S de 30/11 a
  * 11/12/2026 (o dia 11/12 é a parcial das 22h44). A âncora é somente a
- * pesquisa de referência; nenhuma outra pesquisa entra. Depois de 11/12, o saldo
- * diário passa a ser calculado do corpus do próprio site
- * (ver src/lib/approval.ts).
+ * pesquisa de referência; nenhuma outra pesquisa entra. Depois do histórico
+ * vinculado, novos dias só entram pela sincronização com o painel nas três
+ * atualizações diárias (08h, 12h e 23h59); a coleta RSS do site não alimenta
+ * o modelo (ver src/lib/approval.ts e AUTOMACAO.md).
  */
 
 export interface HistoricalStory {

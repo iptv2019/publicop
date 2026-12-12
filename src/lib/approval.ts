@@ -1,4 +1,3 @@
-import type { Article } from "./data";
 import {
   APPROVAL_ANCHOR,
   APPROVAL_HISTORY,
@@ -25,9 +24,9 @@ export interface ApprovalDay {
   positive: number;
   negative: number;
   neutral: number;
-  /** "ancora" = nível pesquisa de referência de 29/11; "painel" = levantamento histórico
-   *  travado (30/11 a 11/12); "site" = dia calculado do corpus do site. */
-  source: "ancora" | "painel" | "site";
+  /** "ancora" = nível da pesquisa de referência de 29/11; "painel" = dia do
+   *  levantamento histórico sincronizado com o painel Muse. */
+  source: "ancora" | "painel";
   /** Matérias vinculadas do dia (só no levantamento histórico do painel). */
   stories: HistoricalStory[];
 }
@@ -50,23 +49,6 @@ export interface ApprovalModelResult {
   neutral: number;
   drivers: ApprovalDriver[];
 }
-
-const MIN_ARTICLES_PER_DAY = 5;
-const BRASILIA = "America/Sao_Paulo";
-
-const dateKey = (timestamp: number) =>
-  new Intl.DateTimeFormat("en-CA", {
-    timeZone: BRASILIA,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).format(new Date(timestamp));
-
-const addDays = (key: string, days: number) => {
-  const date = new Date(`${key}T12:00:00Z`);
-  date.setUTCDate(date.getUTCDate() + days);
-  return date.toISOString().slice(0, 10);
-};
 
 const dayLabel = (key: string) =>
   new Intl.DateTimeFormat("pt-BR", {
@@ -182,19 +164,15 @@ function toDay(
  *   e mesmos saldos diários S do levantamento do painel
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.
  *   O dia 11/12 é a parcial das 22h44 daquele levantamento.
- * - Depois de 11/12, a cadeia continua viva com o corpus do próprio site
- *   (feed.json + busca ao vivo): para cada dia posterior presente no corpus,
- *   S = 20 × média do tom das manchetes relevantes, limitado a [-10, +10];
- *   dias com menos de cinco matérias relevantes não movem o modelo.
- *   Matérias cujo assunto principal é Flávio Bolsonaro ficam fora, para não
- *   transformar desgaste da oposição em reprovação do governo.
+ * - A série termina exatamente no histórico sincronizado
+ *   (APPROVAL_HISTORY_END) e só avança quando esse histórico é atualizado
+ *   pela sincronização com o painel nas três atualizações diárias
+ *   (08h, 12h e 23h59, America/Sao_Paulo). A coleta RSS do site
+ *   (feed.json, /api/news, botão "Buscar agora") não alimenta este modelo.
  * - Movimentos diários: Aprovação +0,35×S; Ótimo +0,08×S; Bom +0,20×S;
  *   Ruim −0,14×S; Péssimo −0,10×S; Regular −0,04×S, sempre fechando 100,0%.
  */
-export function buildApprovalModel(
-  articles: Article[],
-  reference: number,
-): ApprovalModelResult {
+export function buildApprovalModel(): ApprovalModelResult {
   const series: ApprovalDay[] = [];
   let state = anchorState();
 
@@ -230,64 +208,8 @@ export function buildApprovalModel(
     );
   }
 
-  // Continuação viva: dias posteriores ao histórico travado, do corpus do site.
-  const relevant = articles.filter(
-    (article) =>
-      article.subject !== "Flávio Bolsonaro" && article.timestamp <= reference,
-  );
-  const byDay = new Map<string, Article[]>();
-  for (const article of relevant) {
-    const key = dateKey(article.timestamp);
-    if (key <= APPROVAL_HISTORY_END) continue;
-    const dayArticles = byDay.get(key) ?? [];
-    dayArticles.push(article);
-    byDay.set(key, dayArticles);
-  }
-
-  if (byDay.size) {
-    const lastKey = [...byDay.keys()].sort().at(-1)!;
-    for (
-      let key = addDays(APPROVAL_HISTORY_END, 1);
-      key <= lastKey;
-      key = addDays(key, 1)
-    ) {
-      const dayArticles = byDay.get(key) ?? [];
-      const positive = dayArticles.filter(
-        (article) => article.toneScore > 0.05,
-      ).length;
-      const negative = dayArticles.filter(
-        (article) => article.toneScore < -0.05,
-      ).length;
-      const averageTone = dayArticles.length
-        ? dayArticles.reduce((sum, article) => sum + article.toneScore, 0) /
-          dayArticles.length
-        : 0;
-      const balance =
-        dayArticles.length >= MIN_ARTICLES_PER_DAY
-          ? clamp(averageTone * 20, -10, 10)
-          : 0;
-      state = applyBalance(state, balance);
-      series.push(
-        toDay(
-          key,
-          state,
-          balance,
-          {
-            articles: dayArticles.length,
-            positive,
-            negative,
-            neutral: dayArticles.length - positive - negative,
-          },
-          "site",
-          [],
-        ),
-      );
-    }
-  }
-
   const counted = series.filter((day) => day.source !== "ancora");
   const lastSeven = series.slice(-7);
-  const lastSevenKeys = new Set(lastSeven.map((day) => day.date));
   const topicMap = new Map<string, { articles: number; tone: number }>();
   const addTopic = (topic: string, tone: number) => {
     const current = topicMap.get(topic) ?? { articles: 0, tone: 0 };
@@ -297,10 +219,6 @@ export function buildApprovalModel(
   };
   for (const day of lastSeven) {
     for (const story of day.stories) addTopic(story.theme, story.sentiment);
-  }
-  for (const [key, dayArticles] of byDay) {
-    if (!lastSevenKeys.has(key)) continue;
-    for (const article of dayArticles) addTopic(article.topic, article.toneScore);
   }
   const drivers = [...topicMap.entries()]
     .filter(([, value]) => value.articles >= 3)
