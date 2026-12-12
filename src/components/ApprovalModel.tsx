@@ -171,36 +171,18 @@ export function ApprovalModel() {
     <section
       id="aprovacao"
       aria-labelledby="approval-model-title"
-      className="scroll-mt-24 rounded-lg border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+      className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-[0_1px_3px_rgba(15,23,42,0.05)] dark:border-slate-800 dark:bg-[#101815] sm:p-8"
     >
-      <div className="flex flex-col gap-2 border-b border-slate-100 pb-4 dark:border-slate-800 sm:flex-row sm:items-start sm:justify-between">
-        <div>
-          <p className="text-[11px] font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">
-            Movimentos pelas notícias
-          </p>
-          <h3
-            id="approval-model-title"
-            className="mt-1 font-serif text-xl font-bold tracking-tight text-slate-900 dark:text-white"
-          >
-            Aprovação e avaliação do governo
-          </h3>
-          <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-            Série movida dia a dia pelo saldo das notícias, a partir do nível de
-            partida de 29/11/2026, sincronizada três vezes ao dia (08h, 12h e
-            23h59, horário de Brasília) com o mesmo método e os mesmos números
-            do painel de aprovação.
-          </p>
-        </div>
-        <div className="shrink-0 text-left text-[11px] leading-relaxed text-slate-400 sm:text-right">
-          <p>
-            Início da série em {fullDate(model.anchor.anchorDate)} · {model.articles} matérias
-            no levantamento
-          </p>
-          <p>
-            Leitura atual de {fullDate(current.date)} · sincronização às 08h,
-            12h e 23h59
-          </p>
-        </div>
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2
+          id="approval-model-title"
+          className="text-lg font-bold tracking-tight text-slate-900 dark:text-white"
+        >
+          Aprovação e avaliação do governo
+        </h2>
+        <p className="text-xs text-slate-400 dark:text-slate-500">
+          Leitura de {fullDate(current.date)}
+        </p>
       </div>
 
       <div className="grid gap-6 pt-5 lg:grid-cols-[1.15fr_0.85fr]">
@@ -210,7 +192,7 @@ export function ApprovalModel() {
               <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 Aprovação
               </p>
-              <p className="mt-1 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              <p className="mt-1 text-5xl font-extrabold tracking-tight tabular-nums text-slate-900 dark:text-white">
                 {pct(current.approval)}
               </p>
               <div className="mt-1">
@@ -221,7 +203,7 @@ export function ApprovalModel() {
               <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 Reprovação
               </p>
-              <p className="mt-1 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              <p className="mt-1 text-5xl font-extrabold tracking-tight tabular-nums text-slate-900 dark:text-white">
                 {pct(current.disapproval)}
               </p>
               <div className="mt-1">
@@ -442,42 +424,13 @@ export function ApprovalModel() {
             </div>
           </dl>
 
-          {model.drivers.length > 0 && (
-            <div className="mt-5">
-              <h4 className="text-xs font-bold text-slate-700 dark:text-slate-200">
-                Temas que mais pesaram nos últimos 7 dias
-              </h4>
-              <ul className="mt-2 space-y-1.5 text-xs text-slate-500 dark:text-slate-400">
-                {model.drivers.map((driver) => (
-                  <li key={driver.topic} className="flex items-baseline justify-between gap-3">
-                    <span className="truncate">{driver.topic}</span>
-                    <span className="shrink-0 font-mono text-[11px]">
-                      {driver.averageTone > 0 ? "+" : ""}
-                      {driver.averageTone.toLocaleString("pt-BR", {
-                        minimumFractionDigits: 2,
-                        maximumFractionDigits: 2,
-                      })}{" "}
-                      · {driver.articles} matérias
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </div>
       </div>
 
       <details className="mt-5 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
         <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400 marker:text-slate-300 hover:text-slate-600 dark:marker:text-slate-600 dark:hover:text-slate-200">
-          Levantamento de matérias · 30/11/2026 a {fullDate(current.date)} · {model.articles} matérias recolhidas
+          Matérias do levantamento · {model.articles}
         </summary>
-        <p className="mt-2">
-          As matérias classificadas e os saldos diários da série, dia a dia,
-          recolhidos por padrão. De 30/11 a 11/12/2026 é o levantamento
-          histórico vinculado; os dias seguintes entram pela sincronização
-          três vezes ao dia. Expanda um dia para ver as matérias, com link para a
-          fonte original.
-        </p>
         <div className="mt-3 space-y-2">
           {model.series
             .filter((day) => day.source !== "ancora")
@@ -489,40 +442,6 @@ export function ApprovalModel() {
         </div>
       </details>
 
-      <details className="mt-3 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        <summary className="cursor-pointer text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400 marker:text-slate-300 hover:text-slate-600 dark:marker:text-slate-600 dark:hover:text-slate-200">
-          Como o modelo é calculado
-        </summary>
-        <div className="mt-2 grid gap-2 sm:grid-cols-2">
-          <p>
-            O nível de partida da série, em 29/11/2026, é Aprovação 49,4% /
-            Reprovação 50,6%, com Ótimo 11,1%, Bom 27,6%, Ruim 25,9%, Péssimo
-            19,5% e Regular 15,9%. A partir daí, só o saldo diário das notícias
-            move os números.
-          </p>
-          <p>
-            De 30/11 a 11/12/2026, os saldos diários e as matérias são os do
-            levantamento histórico vinculado acima. A aprovação se move 0,35
-            ponto por unidade do saldo do dia;
-            Ótimo, Bom, Ruim, Péssimo e Regular se movem 0,08, 0,20, −0,14, −0,10 e
-            −0,04 ponto por unidade, sempre fechando 100,0%.
-          </p>
-          <p>
-            A partir de 12/12/2026, os dias novos entram pela sincronização
-            três vezes ao dia (08h, 12h e 23h59, horário de Brasília), com as
-            matérias do dia sobre o governo classificadas (positiva, neutra ou
-            negativa, com peso de 0,5 a 2) e o saldo calculado como 10 vezes a
-            média ponderada do sentimento — o mesmo método e os mesmos números
-            do painel de aprovação.
-          </p>
-          <p>
-            É uma estimativa editorial movida pela
-            cobertura jornalística, não uma medição direta e contínua da opinião da
-            população. Mudanças na seleção de veículos ou na classificação das
-            manchetes do levantamento podem alterar os movimentos da série.
-          </p>
-        </div>
-      </details>
     </section>
   );
 }
