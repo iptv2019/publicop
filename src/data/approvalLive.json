@@ -2,70 +2,43 @@
   "days": [
     {
       "date": "2026-12-12",
-      "balance": 0.6,
+      "balance": -0.4,
       "stories": [
         {
-          "title": "Congresso promulga PEC do ajuste fiscal enviada pelo governo federal",
-          "url": "https://www.ovalorcapital.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-enviada-pelo-go-0927a50e/",
-          "source": "www.ovalorcapital.com.br",
+          "title": "Lula adia anúncio de ministros, explica motivo e manda recado aos partidos que querem espaço no governo: “Se não entregar voto, não participa”",
+          "url": "https://ncnews.com.br/2026/12/12/lula-adia-anuncio/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 2,
+          "summary": "Lula adiou o anúncio dos ministros para depois da viagem ao G20 e avisou aos partidos que só participará do governo quem entregar votos."
+        },
+        {
+          "title": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
+          "url": "https://portaldasradios.com.br/noticias/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas-1797034994182-403",
+          "source": "portaldasradios.com.br",
           "theme": "Economia",
           "sentiment": 1,
           "weight": 2,
-          "summary": "O Congresso promulgou a PEC do ajuste fiscal enviada pelo governo federal, dando força constitucional ao pacote de contenção de gastos."
+          "summary": "O Congresso aprovou o imposto sobre big techs, promulgou a PEC que trava os gastos públicos e a Câmara liberou o financiamento de campanhas por empresas."
         },
         {
-          "title": "Lula deve anunciar cerca de 10 ministros em live com André Janones",
-          "url": "https://oportavoz.com.br/noticia/lula-deve-anunciar-cerca-de-10-ministros-em-live-com-andre-janones-76ddeb7b",
-          "source": "oportavoz.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula deve anunciar cerca de dez ministros de seu quarto governo em live com André Janones marcada para as 11h de sábado."
-        },
-        {
-          "title": "Lula articula ministério com PT e Centrão e planeja anunciar novos nomes neste sábado",
-          "url": "https://www.alagoasemtemporeal.com.br/article/lula-articula-ministerio-com-pt-e-centrao-e-planeja-anunciar-novos-nomes-neste-sabado",
-          "source": "www.alagoasemtemporeal.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula articula a composição do ministério com o PT e o Centrão antes de anunciar novos nomes neste sábado."
-        },
-        {
-          "title": "Lula Accelerates Cabinet Picks, Invites PSD Leaders as Party Fights Over Environment Seat",
-          "url": "https://particle.news/story/lula-accelerates-cabinet-picks-invites-psd-leaders-as-party-fights-over-environment-seat",
+          "title": "Lula Moves to Fill Record 40‑Ministry Cabinet with PSD Picks",
+          "url": "https://particle.news/story/lula-moves-to-fill-record-40ministry-cabinet-with-psd-picks",
           "source": "particle.news",
           "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula acelerou as indicações para o ministério, convidou líderes do PSD e enfrenta disputa partidária pela pasta do Meio Ambiente."
-        },
-        {
-          "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
-          "url": "https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom",
-          "source": "montegre.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula nomeou um líder do MDB para as Relações Institucionais e o deputado petista Reginaldo Lopes para chefiar a Secom."
-        },
-        {
-          "title": "Brazil Caps Spending, Lets Firms Fund Votes",
-          "url": "https://503k.datafold.top/brazil-caps-spending-lets-companies-fund-campaigns/",
-          "source": "503k.datafold.top",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O Congresso aprovou o limite de gastos e flexibilizou as regras para doações de empresas a campanhas eleitorais."
-        },
-        {
-          "title": "Fiscal package moves forward, but with smaller impact",
-          "url": "https://murray.adv.br/en/fiscal-package-moves-forward-but-with-smaller-impact/",
-          "source": "murray.adv.br",
-          "theme": "Economia",
           "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Lula avançou na montagem de um gabinete recorde de até 40 ministérios, com convites a nomes do PSD após reunião com lideranças do partido."
+        },
+        {
+          "title": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+          "url": "https://www.lavinews.com.br/materia/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios/",
+          "source": "www.lavinews.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
           "weight": 1,
-          "summary": "Concessões do governo aos parlamentares reduziram o impacto estimado do pacote fiscal em 2027 de R$ 100,9 bilhões para cerca de R$ 92 bilhões."
+          "summary": "Em live com André Janones, Lula defendeu a aprovação do ajuste fiscal e afirmou que não haverá redução de benefícios."
         },
         {
           "title": "CRISE NA ECONOMIA DO BRASIL: Produtores rurais ricos, bancos e Big Techs, quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
@@ -74,73 +47,73 @@
           "theme": "Economia",
           "sentiment": -1,
           "weight": 1,
-          "summary": "Matéria questiona quem pagará mais imposto com o novo pacote de ajuste de Lula, citando produtores rurais ricos, bancos e big techs."
+          "summary": "Matéria questiona quem pagará mais imposto com o novo pacote de ajuste de Lula, citando produtores rurais ricos, bancos e big techs em meio à crise econômica."
         },
         {
-          "title": "Brazil Court Head Presses Lula on Empty Seat",
-          "url": "https://503k.datafold.top/brazil-court-head-presses-lula-empty-seat/",
-          "source": "503k.datafold.top",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O presidente do STF pressionou Lula a preencher a vaga aberta na Corte, que funciona com dez dos onze ministros há quase 14 meses."
-        },
-        {
-          "title": "Andrade Assis - Advogado",
-          "url": "https://andradeassis.jur.adv.br/detalhe_noticia/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula",
-          "source": "andradeassis.jur.adv.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O ministro Flávio Dino deu cinco dias para o governo federal explicar as regras do decreto de Lula sobre a escala 6x1."
-        },
-        {
-          "title": "Justiça e Segurança Pública destinam R$ 552 milhões adicionais aos estados e ao Distrito Federal",
-          "url": "https://agroenoticias.com.br/noticias/justica-e-seguranca-publica-destinam-r-552-milhoes-adicionais-aos-estados-e-ao-distrito-federal-6c74b2",
-          "source": "agroenoticias.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Os ministérios da Justiça e da Segurança Pública destinaram R$ 552 milhões adicionais aos estados e ao Distrito Federal."
-        },
-        {
-          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
-          "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
-          "source": "pindoramafm.com.br",
+          "title": "Presidente deve manter Saúde e Educação com o PT, que terá maior fatia do Orçamento",
+          "url": "https://blinknews.org/pt/news/presidente-deve-manter-saude-e-educacao-com-o-pt-que-tera-maior-fatia-do-orcamento",
+          "source": "blinknews.org",
           "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 1,
-          "summary": "O PT deve continuar no comando dos ministérios da Saúde e da Educação, pastas com os maiores orçamentos e promessas de campanha."
+          "summary": "Lula deve manter os ministérios da Saúde e da Educação com o PT, que ficará com a maior fatia do Orçamento."
         },
         {
-          "title": "Orçamento 2027: R$ 26,7 Bi para Desenrola 3.0, Pix MEI e Pé-de-Meia",
-          "url": "https://ecarts.com.br/financas/orcamento-2027-r-267-bi-para-desenrola-3-0-pix-mei-e-pe-de-meia/",
-          "source": "ecarts.com.br",
-          "theme": "Programas sociais",
+          "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
+          "url": "https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom",
+          "source": "montegre.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula nomeou um líder do MDB para as Relações Institucionais e um deputado do PT para a Secom, trazendo o MDB de volta ao núcleo do governo."
+        },
+        {
+          "title": "Supersalários: Lula envia projeto ao Congresso na segunda",
+          "url": "https://cgemfoco.com.br/poder/lula-projeto-supersalarios-segunda-feira-2026",
+          "source": "cgemfoco.com.br",
+          "theme": "Política e instituições",
           "sentiment": 1,
           "weight": 1,
-          "summary": "O Orçamento de 2027 prevê R$ 26,7 bilhões para Desenrola 3.0, Pix MEI e Pé-de-Meia."
+          "summary": "Lula anunciou que enviará ao Congresso, na segunda-feira, um projeto contra os supersalários."
         },
         {
-          "title": "BOAS NOVAS: ‘LULA CONVIDA BENEDITA DA SILVA PARA CHEFIAR FUTURO MINISTÉRIO DOS IDOSOS EM SUA QUARTA GESTÃO’; CONFIRA",
-          "url": "http://nevesalvaro.blogspot.com/2026/12/boas-novas-lula-convida-benedita-da.html",
-          "source": "nevesalvaro.blogspot.com",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "Lula convidou Benedita da Silva para chefiar o futuro Ministério dos Idosos em sua quarta gestão."
+          "title": "Governo solicita ao STF rejeição de ações sobre jornada 5×2",
+          "url": "https://folha1ms.com.br/2026/12/12/governo-solicita-ao-stf-rejeicao-de-acoes-sobre-jornada-5x2/",
+          "source": "folha1ms.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A AGU pediu ao STF, neste sábado, a rejeição das ações contra as regras da jornada de trabalho 5×2."
         },
         {
-          "title": "&#128176; Bolsa Família: Governo antecipa pagamento de dezembro e libera benefício para todas as famílias no dia 10.",
-          "url": "https://www.radioavante.com/noticias/brasil/1725409",
-          "source": "www.radioavante.com",
-          "theme": "Programas sociais",
+          "title": "Lula says there is no need to delay the start of the 5×2 schedule",
+          "url": "https://veramundi.com/historia/4e92f9ea07396eaf?lang=en",
+          "source": "veramundi.com",
+          "theme": "Economia",
           "sentiment": 1,
           "weight": 0.5,
-          "summary": "O governo antecipou o pagamento de dezembro do Bolsa Família, liberando o benefício para todas as famílias no dia 10."
+          "summary": "Lula afirmou que não há necessidade de atrasar o início da jornada de trabalho 5×2."
+        },
+        {
+          "title": "Lula critica STF e sugere que tribunal tenha depósito para rejeitar pedidos absurdos",
+          "url": "https://eneille.com/politica/lula-critica-stf-e-sugere-que-tribunal-tenha-deposito-para-rejeitar-pedidos-absurdos/",
+          "source": "eneille.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 0.5,
+          "summary": "Lula criticou o STF e sugeriu que o tribunal exija depósito para rejeitar pedidos que considera absurdos."
+        },
+        {
+          "title": "Concurso PRF 2027, o que já está pronto e o próximo passo",
+          "url": "https://www.irmaospolicia.com.br/blog/prf/prf-concurso-2027-quatro-passos-prontos-o-que-falta",
+          "source": "www.irmaospolicia.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O concurso da PRF previsto para 2027 já tem quatro etapas definidas e aguarda o próximo passo de preparação."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-12T15:13:03.393Z"
+  "updatedAt": "2026-12-12T17:58:46.002Z"
 }
