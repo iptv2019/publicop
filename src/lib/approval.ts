@@ -179,7 +179,7 @@ function toDay(
  * - Histórico de 30/11 a 11/12/2026 travado: mesmas matérias classificadas
  *   e mesmos saldos diários S do levantamento do painel
  *   (src/data/approvalHistory.ts), com as matérias vinculadas por dia.
- *   O dia 11/12 é a parcial das 22h44 daquele levantamento.
+ *   O dia 11/12 é o fechamento das 23h59 daquele levantamento.
  * - Depois do histórico travado, os dias novos entram pela
  *   sincronização com o painel três vezes ao dia (08h, 12h e 23h59,
  *   America/Sao_Paulo), gravados em src/data/approvalLive.json e

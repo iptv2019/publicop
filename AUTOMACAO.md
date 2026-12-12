@@ -74,14 +74,14 @@ Antone; depois disso, sincronização com o painel três vezes ao dia (abaixo).
   Péssimo 19,5%, Regular 15,9% (a divisão interna de Ótimo/Bom segue a
   proporção 10:25 e a de Ruim/Péssimo, 20:15).
 - Histórico travado de 30/11 a 11/12/2026 em `src/data/approvalHistory.ts`:
-  as mesmas 158 matérias classificadas do painel (título com link para a
+  as mesmas 156 matérias classificadas do painel (título com link para a
   fonte, veículo, tema, sentimento, peso e resumo), agrupadas por dia na
   seção expansível "Levantamento de matérias", e os mesmos saldos
   diários S: 30/11 −2,5; 01/12 +1,5; 02/12 −4,5; 03/12 −1,0; 04/12 +0,5;
   05/12 −2,0; 06/12 −1,0; 07/12 +1,1; 08/12 −2,6; 09/12 −1,1; 10/12 +3,5;
-  11/12 +3,8 (parcial das 22h44). Resultado conferido: 10/12 fecha em
-  46,5%/53,5% e 11/12 em 47,9%/52,1%, com Ótimo 10,7%, Bom 26,8%,
-  Ruim 26,5%, Péssimo 19,9% e Regular 16,1%.
+  11/12 +3,0 (fechamento das 23h59). Resultado conferido: 10/12 fecha em
+  46,5%/53,5% e 11/12 em 47,6%/52,4%, com Ótimo 10,6%, Bom 26,6%,
+  Ruim 26,7%, Péssimo 20,0% e Regular 16,1%.
 - Movimentos diários: aprovação `+0,35 × S`; Ótimo `+0,08 × S`;
   Bom `+0,20 × S`; Ruim `−0,14 × S`; Péssimo `−0,10 × S`;
   Regular `−0,04 × S` ponto percentual. Percentuais com uma casa decimal,
