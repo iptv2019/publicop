@@ -95,7 +95,7 @@ Antone; depois disso, sincronização com o painel três vezes ao dia (abaixo).
   `S = 10 × média ponderada do sentimento`, arredondado a 1 casa, limitado
   a [−10, +10]), e `src/lib/approval.ts` encadeia âncora + histórico
   travado + dias sincronizados com a mesma matemática e o gráfico de três
-  linhas (aprovação, reprovação e Regular).
+  linhas (Ótimo + Bom, Ruim + Péssimo e Regular).
   - `scripts/update-approval.mjs` permanece no repositório apenas como
     ferramenta manual de coleta/classificação (ex.: teste com
     `--dry-run [--date=YYYY-MM-DD]`); ele **não** é a automação vigente do

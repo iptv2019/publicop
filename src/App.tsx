@@ -6,7 +6,6 @@ import {
 import {
   ARTICLES, DATASET_START, fmtFull, type Article,
 } from "./lib/data";
-import { AutomationCard } from "./components/AutomationCard";
 import { ApprovalModel } from "./components/ApprovalModel";
 import { BRASILIA, mergeArticles, refreshFromFeeds, loadCache, saveCache, lastNoon, startOfBrasiliaDay } from "./lib/live";
 import feedSnapshot from "./data/feed.json";
@@ -31,8 +30,6 @@ export default function App() {
     const cached = loadCache();
     return cached && cached.at > (COVERAGE_THROUGH ?? 0) ? mergeArticles(BUILD_ITEMS, cached.items) : BUILD_ITEMS;
   });
-  const [syncState, setSyncState] = useState<"idle" | "loading" | "success" | "error">("idle");
-  const [syncMessage, setSyncMessage] = useState("");
   const [lastSync, setLastSync] = useState<number | null>(() => {
     const cached = loadCache();
     if (cached && cached.at > Math.max(COVERAGE_THROUGH ?? 0, BUILD_SYNC ?? 0)) return cached.at;
@@ -42,30 +39,17 @@ export default function App() {
 
   useEffect(() => { document.documentElement.classList.toggle("dark", dark); }, [dark]);
 
-  const runSync = useCallback(async (manual = false) => {
+  const runSync = useCallback(async () => {
     if (syncing.current) return;
     syncing.current = true;
-    setSyncState("loading");
-    setSyncMessage(manual ? "Consultando feeds dos veículos…" : "Atualização automática das 12h em andamento…");
     try {
       const rec = await refreshFromFeeds();
       const merged = mergeArticles(liveItems, rec.items);
       saveCache({ ...rec, items: merged.slice(0, 400) });
       setLiveItems(merged);
       setLastSync(rec.at);
-      const previous = new Set(liveItems.map(article => article.id));
-      const added = merged.filter(article => !previous.has(article.id));
-      const addedToday = added.filter(article => article.timestamp >= startOfBrasiliaDay(rec.at)).length;
-      const date = new Date(rec.at).toLocaleDateString("pt-BR", { timeZone: BRASILIA });
-      setSyncState("success");
-      setSyncMessage(
-        `${rec.sources} feeds consultados. ${added.length} novas matérias; ${addedToday} publicadas em ${date}.` +
-        (rec.errors.length ? ` ${rec.errors.length} feed(s) indisponível(is): ${rec.errors.slice(0, 3).join(" · ")}` : "")
-      );
-    } catch (err) {
-      const msg = (err as Error).message;
-      setSyncState("error");
-      setSyncMessage(`Não foi possível atualizar as notícias: ${msg} As matérias anteriores foram mantidas. Tente novamente mais tarde.`);
+    } catch {
+      // Mantém as matérias anteriores se a coleta falhar.
     } finally {
       syncing.current = false;
     }
@@ -83,17 +67,13 @@ export default function App() {
       const t = setTimeout(() => {
         if (syncing.current) return;
         localStorage.setItem(key, String(Date.now()));
-        void runSync(false);
+        void runSync();
       }, 2500);
       return () => clearTimeout(t);
     }
   }, [lastSync, runSync]);
 
   const corpus = useMemo(() => mergeArticles(ARTICLES, liveItems), [liveItems]);
-
-  const today = startOfBrasiliaDay();
-  const newIds = useMemo(() => new Set(liveItems.filter(article => article.timestamp >= today).map(article => article.id)), [liveItems, today]);
-  const addedToday = newIds.size;
 
   const counts = useMemo(() => ({
     articles: corpus.length,
@@ -166,14 +146,6 @@ export default function App() {
           ))}
         </div>
 
-        <AutomationCard
-          lastSync={lastSync}
-          coverageThrough={COVERAGE_THROUGH}
-          syncState={syncState}
-          syncMessage={syncMessage}
-          addedToday={addedToday}
-          totalLive={Math.max(0, counts.articles - ARTICLES.length)}
-        />
 
         <p className="flex items-start gap-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
           <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" />

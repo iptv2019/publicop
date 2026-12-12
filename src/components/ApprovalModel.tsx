@@ -123,18 +123,18 @@ export function ApprovalModel() {
   const series = model.series;
   const chartSeries = [
     {
-      key: "approval",
-      label: "Aprovação",
+      key: "positive",
+      label: "Ótimo + Bom",
       color: "#047857",
-      value: (day: ApprovalDay) => day.approval,
-      current: current.approval,
+      value: (day: ApprovalDay) => day.evaluation.otimo + day.evaluation.bom,
+      current: positiveEvaluation,
     },
     {
-      key: "disapproval",
-      label: "Reprovação",
+      key: "negative",
+      label: "Ruim + Péssimo",
       color: "#f43f5e",
-      value: (day: ApprovalDay) => day.disapproval,
-      current: current.disapproval,
+      value: (day: ApprovalDay) => day.evaluation.ruim + day.evaluation.pessimo,
+      current: negativeEvaluation,
     },
     {
       key: "regular",
@@ -147,8 +147,8 @@ export function ApprovalModel() {
   const allValues = series.flatMap((day) =>
     chartSeries.map((line) => line.value(day)),
   );
-  const chartMin = Math.max(0, Math.floor((Math.min(...allValues) - 2) / 10) * 10);
-  const chartMax = Math.min(100, Math.ceil((Math.max(...allValues) + 2) / 10) * 10);
+  const chartMin = Math.max(0, Math.floor((Math.min(...allValues) - 1) / 10) * 10);
+  const chartMax = Math.min(100, Math.ceil((Math.max(...allValues) + 1) / 10) * 10);
   const chartRange = Math.max(10, chartMax - chartMin);
   const gridValues = Array.from(
     { length: Math.floor(chartRange / 10) + 1 },
@@ -295,17 +295,17 @@ export function ApprovalModel() {
               Série diária
             </h4>
             <span className="text-[11px] text-slate-400">
-              aprovação, reprovação e regular
+              ótimo + bom, ruim + péssimo e regular
             </span>
           </div>
           <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-semibold">
             <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400">
-              <span className="h-0.5 w-4 rounded bg-emerald-600" /> Aprovação{" "}
-              {pct(current.approval)}
+              <span className="h-0.5 w-4 rounded bg-emerald-600" /> Ótimo + Bom{" "}
+              {pct(positiveEvaluation)}
             </span>
             <span className="inline-flex items-center gap-1.5 text-rose-700 dark:text-rose-400">
-              <span className="h-0.5 w-4 rounded bg-rose-500" /> Reprovação{" "}
-              {pct(current.disapproval)}
+              <span className="h-0.5 w-4 rounded bg-rose-500" /> Ruim + Péssimo{" "}
+              {pct(negativeEvaluation)}
             </span>
             <span className="inline-flex items-center gap-1.5 text-amber-700 dark:text-amber-400">
               <span className="h-0.5 w-4 rounded bg-amber-600" /> Regular{" "}
@@ -317,7 +317,7 @@ export function ApprovalModel() {
             viewBox="0 0 560 288"
             className="mt-2 h-auto w-full"
             role="img"
-            aria-label={`Série diária de ${series[0].label} a ${current.label}: aprovação em ${pct(current.approval)}, reprovação em ${pct(current.disapproval)} e regular em ${pct(current.evaluation.regular)}`}
+            aria-label={`Série diária de ${series[0].label} a ${current.label}: ótimo mais bom em ${pct(positiveEvaluation)}, ruim mais péssimo em ${pct(negativeEvaluation)} e regular em ${pct(current.evaluation.regular)}`}
           >
             {gridValues.map((value) => (
               <g key={value}>
@@ -390,8 +390,10 @@ export function ApprovalModel() {
                     className="dark:[stroke:#0f172a]"
                   >
                     <title>
-                      {day.label}: aprovação {pct(day.approval)} · reprovação{" "}
-                      {pct(day.disapproval)} · regular{" "}
+                      {day.label}: ótimo + bom{" "}
+                      {pct(day.evaluation.otimo + day.evaluation.bom)} · ruim +
+                      péssimo {pct(day.evaluation.ruim + day.evaluation.pessimo)}{" "}
+                      · regular{" "}
                       {pct(day.evaluation.regular)} · saldo{" "}
                       {signedBalance(day.balance)}
                     </title>
