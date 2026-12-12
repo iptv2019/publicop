@@ -2,17 +2,8 @@
   "days": [
     {
       "date": "2026-12-12",
-      "balance": -0.4,
+      "balance": 2.1,
       "stories": [
-        {
-          "title": "Lula adia anúncio de ministros, explica motivo e manda recado aos partidos que querem espaço no governo: “Se não entregar voto, não participa”",
-          "url": "https://ncnews.com.br/2026/12/12/lula-adia-anuncio/",
-          "source": "ncnews.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "Lula adiou o anúncio dos ministros para depois da viagem ao G20 e avisou aos partidos que só participará do governo quem entregar votos."
-        },
         {
           "title": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
           "url": "https://portaldasradios.com.br/noticias/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas-1797034994182-403",
@@ -20,25 +11,25 @@
           "theme": "Economia",
           "sentiment": 1,
           "weight": 2,
-          "summary": "O Congresso aprovou o imposto sobre big techs, promulgou a PEC que trava os gastos públicos e a Câmara liberou o financiamento de campanhas por empresas."
+          "summary": "O Congresso aprovou o imposto para big techs, promulgou a PEC que limita gastos e a Câmara liberou o financiamento de empresas a campanhas eleitorais."
         },
         {
-          "title": "Lula Moves to Fill Record 40‑Ministry Cabinet with PSD Picks",
-          "url": "https://particle.news/story/lula-moves-to-fill-record-40ministry-cabinet-with-psd-picks",
-          "source": "particle.news",
+          "title": "Lula adia anúncio de ministros, explica motivo e manda recado aos partidos que querem espaço no governo: “Se não entregar voto, não participa”",
+          "url": "https://ncnews.com.br/2026/12/12/lula-adia-anuncio/",
+          "source": "ncnews.com.br",
           "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Lula avançou na montagem de um gabinete recorde de até 40 ministérios, com convites a nomes do PSD após reunião com lideranças do partido."
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula adiou o anúncio de ministros e avisou aos partidos interessados em espaço no governo que só participará quem entregar votos."
         },
         {
-          "title": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-          "url": "https://www.lavinews.com.br/materia/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios/",
-          "source": "www.lavinews.com.br",
+          "title": "Lula defende PEC do ajuste fiscal e descarta corte em programas",
+          "url": "https://radioeldoradoam.com.br/2026/12/12/lula-defende-pec-do-ajuste-fiscal-e-descarta-corte-em-programas/",
+          "source": "radioeldoradoam.com.br",
           "theme": "Economia",
           "sentiment": 1,
-          "weight": 1,
-          "summary": "Em live com André Janones, Lula defendeu a aprovação do ajuste fiscal e afirmou que não haverá redução de benefícios."
+          "weight": 1.5,
+          "summary": "Lula defendeu a PEC do ajuste fiscal e descartou cortes em programas sociais."
         },
         {
           "title": "CRISE NA ECONOMIA DO BRASIL: Produtores rurais ricos, bancos e Big Techs, quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
@@ -46,8 +37,44 @@
           "source": "srpnews.com.br",
           "theme": "Economia",
           "sentiment": -1,
+          "weight": 1.5,
+          "summary": "A matéria questiona quem pagará mais impostos com o novo pacote de ajuste, entre produtores rurais ricos, bancos e big techs, em meio à crise econômica."
+        },
+        {
+          "title": "Lula Moves to Fill Record 40‑Ministry Cabinet with PSD Picks",
+          "url": "https://particle.news/story/lula-moves-to-fill-record-40ministry-cabinet-with-psd-picks",
+          "source": "particle.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula avança na formação de um gabinete recorde de até 40 ministérios, com convites a nomes do PSD."
+        },
+        {
+          "title": "Governo solicita ao STF rejeição de ações sobre jornada 5×2",
+          "url": "https://folha1ms.com.br/2026/12/12/governo-solicita-ao-stf-rejeicao-de-acoes-sobre-jornada-5x2/",
+          "source": "folha1ms.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O governo solicitou ao STF a rejeição das ações contra a jornada de trabalho 5x2."
+        },
+        {
+          "title": "Urnas, fundos eleitorais e elogios a Motta e Alcolumbre marcam discurso de Lula no TSE",
+          "url": "https://sbpcpe.org/comunidade/20261211-10",
+          "source": "sbpcpe.org",
+          "theme": "Política e instituições",
+          "sentiment": 0,
           "weight": 1,
-          "summary": "Matéria questiona quem pagará mais imposto com o novo pacote de ajuste de Lula, citando produtores rurais ricos, bancos e big techs em meio à crise econômica."
+          "summary": "No discurso de diplomação no TSE, Lula tratou de urnas e fundos eleitorais e elogiou Hugo Motta e Davi Alcolumbre."
+        },
+        {
+          "title": "Lula says he will send bill to Congress against super-salaries on Monday",
+          "url": "https://veramundi.com/historia/9dc66acf7db76278?lang=en",
+          "source": "veramundi.com",
+          "theme": "Política e instituições",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula anunciou que enviará ao Congresso, na segunda-feira, um projeto contra os supersalários."
         },
         {
           "title": "Presidente deve manter Saúde e Educação com o PT, que terá maior fatia do Orçamento",
@@ -56,7 +83,7 @@
           "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 1,
-          "summary": "Lula deve manter os ministérios da Saúde e da Educação com o PT, que ficará com a maior fatia do Orçamento."
+          "summary": "Lula deve manter Saúde e Educação com o PT, partido que ficará com a maior fatia do Orçamento."
         },
         {
           "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
@@ -65,55 +92,10 @@
           "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 1,
-          "summary": "Lula nomeou um líder do MDB para as Relações Institucionais e um deputado do PT para a Secom, trazendo o MDB de volta ao núcleo do governo."
-        },
-        {
-          "title": "Supersalários: Lula envia projeto ao Congresso na segunda",
-          "url": "https://cgemfoco.com.br/poder/lula-projeto-supersalarios-segunda-feira-2026",
-          "source": "cgemfoco.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula anunciou que enviará ao Congresso, na segunda-feira, um projeto contra os supersalários."
-        },
-        {
-          "title": "Governo solicita ao STF rejeição de ações sobre jornada 5×2",
-          "url": "https://folha1ms.com.br/2026/12/12/governo-solicita-ao-stf-rejeicao-de-acoes-sobre-jornada-5x2/",
-          "source": "folha1ms.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "A AGU pediu ao STF, neste sábado, a rejeição das ações contra as regras da jornada de trabalho 5×2."
-        },
-        {
-          "title": "Lula says there is no need to delay the start of the 5×2 schedule",
-          "url": "https://veramundi.com/historia/4e92f9ea07396eaf?lang=en",
-          "source": "veramundi.com",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "Lula afirmou que não há necessidade de atrasar o início da jornada de trabalho 5×2."
-        },
-        {
-          "title": "Lula critica STF e sugere que tribunal tenha depósito para rejeitar pedidos absurdos",
-          "url": "https://eneille.com/politica/lula-critica-stf-e-sugere-que-tribunal-tenha-deposito-para-rejeitar-pedidos-absurdos/",
-          "source": "eneille.com",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 0.5,
-          "summary": "Lula criticou o STF e sugeriu que o tribunal exija depósito para rejeitar pedidos que considera absurdos."
-        },
-        {
-          "title": "Concurso PRF 2027, o que já está pronto e o próximo passo",
-          "url": "https://www.irmaospolicia.com.br/blog/prf/prf-concurso-2027-quatro-passos-prontos-o-que-falta",
-          "source": "www.irmaospolicia.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O concurso da PRF previsto para 2027 já tem quatro etapas definidas e aguarda o próximo passo de preparação."
+          "summary": "Lula nomeou um líder do MDB para as Relações Institucionais e um deputado do PT para a Secom."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-12T17:58:46.002Z"
+  "updatedAt": "2026-12-12T19:21:41.718Z"
 }
