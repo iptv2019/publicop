@@ -1,1 +1,233 @@
-{"days":[{"balance":0.3,"date":"2026-12-12","stories":[{"sentiment":0,"source":"politicadiaria.com.br","summary":"Lula adiou o anúncio dos ministros do quarto mandato para depois da viagem aos Estados Unidos para o G20 em Miami.","theme":"Política e instituições","title":"Lula deixa anúncio de ministros para depois do G20 em Miami","url":"https://politicadiaria.com.br/noticias/lula-deixa-ministros-para-depois-do-g20","weight":2},{"sentiment":-1,"source":"informeon.com.br","summary":"O Congresso promulgou a PEC do ajuste fiscal após desidratar o texto e em meio a polêmicas sobre o pacote.","theme":"Economia","title":"Ajuste fiscal: Congresso desidrata e aprova projeto com polêmicas e promulga nova PEC","url":"https://informeon.com.br/2026/12/12/ajuste-fiscal-congresso-desidrata-e-aprova-projeto-com-polemicas-e-promulga-nova-pec/","weight":2},{"sentiment":1,"source":"redept.com.br","summary":"Lula anunciou projeto contra supersalários, defendeu o fim da escala 6×1 e a matéria destaca economistas que reconhecem avanços do ajuste fiscal.","theme":"Economia","title":"Lula anuncia projeto contra supersalários, defende fim da escala 6×1 e economistas reconhecem avanços do ajuste fisca","url":"https://redept.com.br/noticias/notas-do-pt/lula-anuncia-projeto-contra-supersalarios-defende-fim-da-escala-61-e-economistas-reconhecem-avancos-do-ajuste-fisca","weight":1.5},{"sentiment":0,"source":"radioeldoradoam.com.br","summary":"Lula defendeu publicamente a PEC do ajuste fiscal e descartou cortes em programas e benefícios.","theme":"Economia","title":"Lula defende PEC do ajuste fiscal e descarta corte em programas","url":"https://radioeldoradoam.com.br/2026/12/12/lula-defende-pec-do-ajuste-fiscal-e-descarta-corte-em-programas/","weight":1.5},{"sentiment":0,"source":"noticias.uol.com.br","summary":"Lula defendeu a formação de alianças para o quarto mandato e afirmou que, se as coisas derem errado, todo mundo perde.","theme":"Política e instituições","title":"Lula defende aliança e diz que se as coisas derem errado \"todo mundo perde\"","url":"https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/natal-no-alvorada.ghtm","weight":1.5},{"sentiment":0,"source":"aloalobahia.com","summary":"A AGU defendeu no STF a manutenção do cronograma da jornada 5×2 e criticou o pedido de adiamento a poucos dias da mudança.","theme":"Economia","title":"Escala 5x2: Governo defende cronograma no STF e critica pedido de adiamento a quatro dias da mudança","url":"https://aloalobahia.com/noticias/2026/12/12/escala-5x2-governo-defende-cronograma-no-stf-e-critica-pedido-de-adiamento-a-quatro-dias-da-mudanca/","weight":1.5},{"sentiment":1,"source":"blogmarcusaragao.com.br","summary":"Análise aponta o corte de 20% nos benefícios tributários como potencialmente a medida mais potente do ajuste fiscal.","theme":"Economia","title":"Corte de 20% em benefícios tributários pode ser a medida mais potente do ajuste fiscal - Blog do Aragão","url":"https://blogmarcusaragao.com.br/corte-de-20-em-beneficios-tributarios-pode-ser-a-medida-mais-potente-do-ajuste-fiscal/","weight":1},{"sentiment":0,"source":"particle.news","summary":"Lula acelerou as escolhas para o gabinete, convidou lideranças do PSD e partidos disputam a pasta do Meio Ambiente.","theme":"Política e instituições","title":"Lula Accelerates Cabinet Picks, Invites PSD Leaders as Party Fights Over Environment Seat","url":"https://particle.news/story/lula-accelerates-cabinet-picks-invites-psd-leaders-as-party-fights-over-environment-seat","weight":1},{"sentiment":0,"source":"pindoramafm.com.br","summary":"O PT deve continuar no comando da Saúde e da Educação, pastas de grandes orçamentos, com Alexandre Padilha cotado para permanecer.","theme":"Política e instituições","title":"PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha","url":"https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha","weight":1},{"sentiment":0,"source":"503k.datafold.top","summary":"Lula teria oferecido cargos no gabinete a pelo menos dois partidos de centro para compor o quarto mandato.","theme":"Política e instituições","title":"Lula Reportedly Offers Brazil's Centre Parties Posts","url":"https://503k.datafold.top/lula-reportedly-offers-brazil-cabinet-posts/","weight":1},{"sentiment":0,"source":"montegre.com","summary":"Lula nomeou uma liderança do MDB para as Relações Institucionais e Reginaldo Lopes para a Secom.","theme":"Política e instituições","title":"Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom","url":"https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom","weight":1},{"sentiment":0,"source":"oacre.com.br","summary":"O governo federal prorrogou a atuação da Força Nacional de Segurança Pública na Amazônia Legal.","theme":"Segurança pública","title":"Governo Federal prorroga atuação da Força Nacional de Segurança Pública na Amazônia Legal","url":"https://oacre.com.br/governo-federal-prorroga-atuacao-da-forca-nacional-de-seguranca-publica-na-amazonia-legal/","weight":0.5}]}],"updatedAt":"2026-12-13T03:02:08.421Z"}
+{
+  "days": [
+    {
+      "date": "2026-12-12",
+      "balance": 0.3,
+      "stories": [
+        {
+          "title": "Lula deixa anúncio de ministros para depois do G20 em Miami",
+          "url": "https://politicadiaria.com.br/noticias/lula-deixa-ministros-para-depois-do-g20",
+          "source": "politicadiaria.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula adiou o anúncio dos ministros do quarto mandato para depois da viagem aos Estados Unidos para o G20 em Miami."
+        },
+        {
+          "title": "Ajuste fiscal: Congresso desidrata e aprova projeto com polêmicas e promulga nova PEC",
+          "url": "https://informeon.com.br/2026/12/12/ajuste-fiscal-congresso-desidrata-e-aprova-projeto-com-polemicas-e-promulga-nova-pec/",
+          "source": "informeon.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 2,
+          "summary": "O Congresso promulgou a PEC do ajuste fiscal após desidratar o texto e em meio a polêmicas sobre o pacote."
+        },
+        {
+          "title": "Lula anuncia projeto contra supersalários, defende fim da escala 6×1 e economistas reconhecem avanços do ajuste fisca",
+          "url": "https://redept.com.br/noticias/notas-do-pt/lula-anuncia-projeto-contra-supersalarios-defende-fim-da-escala-61-e-economistas-reconhecem-avancos-do-ajuste-fisca",
+          "source": "redept.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Lula anunciou projeto contra supersalários, defendeu o fim da escala 6×1 e a matéria destaca economistas que reconhecem avanços do ajuste fiscal."
+        },
+        {
+          "title": "Lula defende PEC do ajuste fiscal e descarta corte em programas",
+          "url": "https://radioeldoradoam.com.br/2026/12/12/lula-defende-pec-do-ajuste-fiscal-e-descarta-corte-em-programas/",
+          "source": "radioeldoradoam.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula defendeu publicamente a PEC do ajuste fiscal e descartou cortes em programas e benefícios."
+        },
+        {
+          "title": "Lula defende aliança e diz que se as coisas derem errado \"todo mundo perde\"",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/natal-no-alvorada.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula defendeu a formação de alianças para o quarto mandato e afirmou que, se as coisas derem errado, todo mundo perde."
+        },
+        {
+          "title": "Escala 5x2: Governo defende cronograma no STF e critica pedido de adiamento a quatro dias da mudança",
+          "url": "https://aloalobahia.com/noticias/2026/12/12/escala-5x2-governo-defende-cronograma-no-stf-e-critica-pedido-de-adiamento-a-quatro-dias-da-mudanca/",
+          "source": "aloalobahia.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "A AGU defendeu no STF a manutenção do cronograma da jornada 5×2 e criticou o pedido de adiamento a poucos dias da mudança."
+        },
+        {
+          "title": "Corte de 20% em benefícios tributários pode ser a medida mais potente do ajuste fiscal - Blog do Aragão",
+          "url": "https://blogmarcusaragao.com.br/corte-de-20-em-beneficios-tributarios-pode-ser-a-medida-mais-potente-do-ajuste-fiscal/",
+          "source": "blogmarcusaragao.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Análise aponta o corte de 20% nos benefícios tributários como potencialmente a medida mais potente do ajuste fiscal."
+        },
+        {
+          "title": "Lula Accelerates Cabinet Picks, Invites PSD Leaders as Party Fights Over Environment Seat",
+          "url": "https://particle.news/story/lula-accelerates-cabinet-picks-invites-psd-leaders-as-party-fights-over-environment-seat",
+          "source": "particle.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula acelerou as escolhas para o gabinete, convidou lideranças do PSD e partidos disputam a pasta do Meio Ambiente."
+        },
+        {
+          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+          "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+          "source": "pindoramafm.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O PT deve continuar no comando da Saúde e da Educação, pastas de grandes orçamentos, com Alexandre Padilha cotado para permanecer."
+        },
+        {
+          "title": "Lula Reportedly Offers Brazil's Centre Parties Posts",
+          "url": "https://503k.datafold.top/lula-reportedly-offers-brazil-cabinet-posts/",
+          "source": "503k.datafold.top",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula teria oferecido cargos no gabinete a pelo menos dois partidos de centro para compor o quarto mandato."
+        },
+        {
+          "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
+          "url": "https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom",
+          "source": "montegre.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula nomeou uma liderança do MDB para as Relações Institucionais e Reginaldo Lopes para a Secom."
+        },
+        {
+          "title": "Governo Federal prorroga atuação da Força Nacional de Segurança Pública na Amazônia Legal",
+          "url": "https://oacre.com.br/governo-federal-prorroga-atuacao-da-forca-nacional-de-seguranca-publica-na-amazonia-legal/",
+          "source": "oacre.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O governo federal prorrogou a atuação da Força Nacional de Segurança Pública na Amazônia Legal."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "balance": 0.7,
+      "stories": [
+        {
+          "title": "Lula segura anúncio de ministros, embarca para o G20 e cobra fidelidade total do centrão",
+          "url": "https://osegundonoticias.com.br/2026/12/13/lula-segura-anuncio-de-ministros-embarca-para-o-g20-e-cobra-fidelidade-total-do-centrao/",
+          "source": "osegundonoticias.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula adiou o anúncio dos ministros do quarto mandato para depois do G20, embarcou para os Estados Unidos e cobrou fidelidade total do centrão."
+        },
+        {
+          "title": "Congresso promulga PEC do ajuste fiscal e estabelece novas regras para os gastos públicos",
+          "url": "https://www.projetospy.com/2026/12/congresso-promulga-pec-do-ajuste-fiscal.html",
+          "source": "www.projetospy.com",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O Congresso promulgou a PEC do ajuste fiscal do governo, com novas regras para os gastos públicos e para o financiamento eleitoral."
+        },
+        {
+          "title": "\"No G20 de Trump, o Brasil ameaça não assinar a declaração final. O que Lula leva — e o que recusa\"",
+          "url": "https://apuracao26.com/artigos/lula-g20-miami-declaracao-final",
+          "source": "apuracao26.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Às vésperas da cúpula do G20 em Miami, o Brasil ameaçou não assinar a declaração final e acusou os Estados Unidos de encolher a pauta do encontro."
+        },
+        {
+          "title": "Governo pede ao STF que rejeite ação contra a jornada 5x2 a quatro dias da mudança - Rede SE",
+          "url": "https://redese.com.br/2026/12/13/governo-pede-ao-stf-que-rejeite-acao-contra-a-jornada-5x2-a-quatro-dias-da-mudanca/",
+          "source": "redese.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "A AGU pediu ao STF que rejeite a ação contra a jornada de trabalho 5x2, a quatro dias da entrada em vigor da mudança."
+        },
+        {
+          "title": "Brazil Passes Lula's Second Fiscal Package Amid Market Skepticism",
+          "url": "https://dosyahaber.com/post/brazil-passes-lula-s-second-fiscal-package-amid-market-skepticism-17537384603872",
+          "source": "dosyahaber.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "A aprovação do segundo pacote fiscal de Lula, com tetos de gastos e novos impostos sobre bancos e big techs, foi recebida com ceticismo por analistas preocupados com a dívida."
+        },
+        {
+          "title": "Lula vai para o G20 nos EUA e deve levar o mesmo tom duro usado no Mercosul",
+          "url": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/13/lula-vai-para-o-g20-nos-eua-e-deve-levar-o-mesmo-tom-duro-usado-no-mercosul.htm",
+          "source": "noticias.uol.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula viajou ao G20 nos Estados Unidos disposto a manter o tom duro adotado no Mercosul em sua fala aos líderes."
+        },
+        {
+          "title": "Lula embarca para cúpula do G20 nos EUA e terá reunião com Xi Jinping",
+          "url": "https://www.gynnoticias.com.br/politica/lula-embarca-para-cupula-do-g20-nos-eua-e-tera-reuniao-com-xi-jinping/6441",
+          "source": "www.gynnoticias.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula embarcou para a cúpula do G20 nos Estados Unidos, onde terá reunião com o presidente chinês Xi Jinping."
+        },
+        {
+          "title": "Alckmin vai comandar novo ministério em meio à reforma da segurança",
+          "url": "https://portaletcetera.com.br/alckmin-vai-comandar-novo-ministerio-em-meio-a-reforma-da-seguranca",
+          "source": "portaletcetera.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Alckmin comandará um novo ministério da reforma da segurança, reunindo três polícias federais e coordenando ações nacionais contra a criminalidade."
+        },
+        {
+          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+          "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+          "source": "pindoramafm.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O PT deve continuar no comando dos ministérios da Saúde e da Educação, pastas que concentram os maiores orçamentos e promessas de campanha."
+        },
+        {
+          "title": "Lula Reportedly Offers Brazil's Centre Parties Posts",
+          "url": "https://503k.datafold.top/lula-reportedly-offers-brazil-cabinet-posts/",
+          "source": "503k.datafold.top",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula ofereceu cargos no novo governo a pelo menos dois partidos de centro, segundo aliados, após reuniões de articulação para o quarto mandato."
+        },
+        {
+          "title": "Governo Federal prorroga atuação da Força Nacional de Segurança Pública na Amazônia Legal",
+          "url": "https://oacre.com.br/governo-federal-prorroga-atuacao-da-forca-nacional-de-seguranca-publica-na-amazonia-legal/",
+          "source": "oacre.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O governo federal prorrogou a atuação da Força Nacional de Segurança Pública na Amazônia Legal."
+        },
+        {
+          "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
+          "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
+          "source": "www.theinsider.com.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "Reeleito, Lula planeja para o quarto mandato a jornada de 40 horas, a ampliação de programas sociais e investimentos em inteligência artificial."
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-13T14:59:26.498Z"
+}
