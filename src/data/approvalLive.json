@@ -116,118 +116,127 @@
     },
     {
       "date": "2026-12-13",
-      "balance": 0.7,
+      "balance": 0.9,
       "stories": [
+        {
+          "title": "Lula prevê reuniões com China, México e Canadá no G20",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/13/g20.ghtm",
+          "source": "economia.uol.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula embarca para Miami para a cúpula do G20, nos dias 14 e 15, com reuniões previstas com os líderes da China, do México e do Canadá."
+        },
         {
           "title": "Lula segura anúncio de ministros, embarca para o G20 e cobra fidelidade total do centrão",
           "url": "https://osegundonoticias.com.br/2026/12/13/lula-segura-anuncio-de-ministros-embarca-para-o-g20-e-cobra-fidelidade-total-do-centrao/",
           "source": "osegundonoticias.com.br",
           "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula adiou o anúncio dos ministros do quarto mandato para depois do G20, embarcou para os Estados Unidos e cobrou fidelidade total do centrão."
+          "weight": 1.5,
+          "summary": "Lula adia o anúncio dos ministros do quarto mandato para depois do G20 e cobra fidelidade do centrão nas negociações de formação do governo."
         },
         {
-          "title": "Congresso promulga PEC do ajuste fiscal e estabelece novas regras para os gastos públicos",
-          "url": "https://www.projetospy.com/2026/12/congresso-promulga-pec-do-ajuste-fiscal.html",
-          "source": "www.projetospy.com",
+          "title": "Lula rejeita adiamento da escala 5×2, anuncia projeto contra supersalários e revisão de benefícios tributários poderá gerar economia de R$ 48 bilhões",
+          "url": "https://redept.com.br/noticias/notas-do-pt/lula-rejeita-adiamento-da-escala-52-anuncia-projeto-contra-supersalarios-e-revisao-de-beneficios-tributarios-podera-gerar-economia-de-r-48-bilhoes",
+          "source": "redept.com.br",
           "theme": "Economia",
           "sentiment": 1,
           "weight": 1.5,
-          "summary": "O Congresso promulgou a PEC do ajuste fiscal do governo, com novas regras para os gastos públicos e para o financiamento eleitoral."
+          "summary": "Lula anuncia projeto contra supersalários e revisão de benefícios tributários com economia estimada de R$ 48 bilhões."
         },
         {
-          "title": "\"No G20 de Trump, o Brasil ameaça não assinar a declaração final. O que Lula leva — e o que recusa\"",
-          "url": "https://apuracao26.com/artigos/lula-g20-miami-declaracao-final",
-          "source": "apuracao26.com",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Às vésperas da cúpula do G20 em Miami, o Brasil ameaçou não assinar a declaração final e acusou os Estados Unidos de encolher a pauta do encontro."
-        },
-        {
-          "title": "Governo pede ao STF que rejeite ação contra a jornada 5x2 a quatro dias da mudança - Rede SE",
-          "url": "https://redese.com.br/2026/12/13/governo-pede-ao-stf-que-rejeite-acao-contra-a-jornada-5x2-a-quatro-dias-da-mudanca/",
-          "source": "redese.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "A AGU pediu ao STF que rejeite a ação contra a jornada de trabalho 5x2, a quatro dias da entrada em vigor da mudança."
-        },
-        {
-          "title": "Brazil Passes Lula's Second Fiscal Package Amid Market Skepticism",
-          "url": "https://dosyahaber.com/post/brazil-passes-lula-s-second-fiscal-package-amid-market-skepticism-17537384603872",
-          "source": "dosyahaber.com",
+          "title": "Ajuste fiscal passa pelo Congresso, cortando recursos de serviços públicos",
+          "url": "https://movimentorevista.com.br/2026/12/ajuste-fiscal-passa-pelo-congresso-mas-lobbies-preservam-privilegios/",
+          "source": "movimentorevista.com.br",
           "theme": "Economia",
           "sentiment": -1,
-          "weight": 1,
-          "summary": "A aprovação do segundo pacote fiscal de Lula, com tetos de gastos e novos impostos sobre bancos e big techs, foi recebida com ceticismo por analistas preocupados com a dívida."
+          "weight": 1.5,
+          "summary": "Matéria critica o ajuste fiscal aprovado pelo Congresso por manter cortes de recursos dos serviços públicos."
         },
         {
-          "title": "Lula vai para o G20 nos EUA e deve levar o mesmo tom duro usado no Mercosul",
-          "url": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/13/lula-vai-para-o-g20-nos-eua-e-deve-levar-o-mesmo-tom-duro-usado-no-mercosul.htm",
-          "source": "noticias.uol.com.br",
-          "theme": "Relações exteriores",
+          "title": "Brazil's Congress passes a 5% levy on Big Tech revenue and a higher tax on bank profits",
+          "url": "https://wisewallet.eu/news/brazil-congress-passes-5-percent-big-tech-levy-bank-tax-25-percent-dec-2026",
+          "source": "wisewallet.eu",
+          "theme": "Economia",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula viajou ao G20 nos Estados Unidos disposto a manter o tom duro adotado no Mercosul em sua fala aos líderes."
+          "weight": 1.5,
+          "summary": "O Congresso aprova taxa de 5% sobre a receita das big techs e imposto maior sobre os lucros dos bancos no âmbito do pacote fiscal."
         },
         {
-          "title": "Lula embarca para cúpula do G20 nos EUA e terá reunião com Xi Jinping",
-          "url": "https://www.gynnoticias.com.br/politica/lula-embarca-para-cupula-do-g20-nos-eua-e-tera-reuniao-com-xi-jinping/6441",
-          "source": "www.gynnoticias.com.br",
-          "theme": "Relações exteriores",
+          "title": "Governo pede ao STF que rejeite ações contra início da escala 5x2",
+          "url": "https://www.n3news.com.br/2026/12/stf-vai-julgar-acoes-contra-fim-da-escala-6x1",
+          "source": "www.n3news.com.br",
+          "theme": "Economia",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula embarcou para a cúpula do G20 nos Estados Unidos, onde terá reunião com o presidente chinês Xi Jinping."
+          "weight": 1.5,
+          "summary": "O governo federal pede ao STF que rejeite as ações da CNI e da Confenen contra o início da escala 5x2, previsto para quarta-feira, dia 16."
         },
         {
-          "title": "Alckmin vai comandar novo ministério em meio à reforma da segurança",
-          "url": "https://portaletcetera.com.br/alckmin-vai-comandar-novo-ministerio-em-meio-a-reforma-da-seguranca",
-          "source": "portaletcetera.com.br",
+          "title": "Congresso promulga Emenda Constitucional da Segurança Pública e governo federal cria novo ministério para a área",
+          "url": "https://democracias.com.br/congresso-promulga-emenda-constitucional-da-seguranca-publica-e-governo-federal-cria-novo-ministerio-para-a-area/",
+          "source": "democracias.com.br",
           "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O Congresso promulga a Emenda Constitucional da Segurança Pública e o governo federal cria um novo ministério para a área."
+        },
+        {
+          "title": "Lula cabinet: coalition talks with centrão begin | VDD",
+          "url": "https://vddbrazil.com/en/lula-cabinet-centrao-coalition-talks/",
+          "source": "vddbrazil.com",
+          "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 1,
-          "summary": "Alckmin comandará um novo ministério da reforma da segurança, reunindo três polícias federais e coordenando ações nacionais contra a criminalidade."
+          "summary": "Lula inicia conversas de coalizão com o centrão sobre a distribuição de ministérios, prometendo convivência harmoniosa."
         },
         {
           "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
-          "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
-          "source": "pindoramafm.com.br",
+          "url": "https://agregador.com.br/noticias/ver.php?slug=pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+          "source": "agregador.com.br",
           "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 1,
-          "summary": "O PT deve continuar no comando dos ministérios da Saúde e da Educação, pastas que concentram os maiores orçamentos e promessas de campanha."
-        },
-        {
-          "title": "Lula Reportedly Offers Brazil's Centre Parties Posts",
-          "url": "https://503k.datafold.top/lula-reportedly-offers-brazil-cabinet-posts/",
-          "source": "503k.datafold.top",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula ofereceu cargos no novo governo a pelo menos dois partidos de centro, segundo aliados, após reuniões de articulação para o quarto mandato."
-        },
-        {
-          "title": "Governo Federal prorroga atuação da Força Nacional de Segurança Pública na Amazônia Legal",
-          "url": "https://oacre.com.br/governo-federal-prorroga-atuacao-da-forca-nacional-de-seguranca-publica-na-amazonia-legal/",
-          "source": "oacre.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O governo federal prorrogou a atuação da Força Nacional de Segurança Pública na Amazônia Legal."
+          "summary": "O PT deve continuar no comando dos ministérios da Saúde e da Educação em 2027, pastas que concentram os maiores orçamentos e promessas de campanha."
         },
         {
           "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
           "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
           "source": "www.theinsider.com.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Para o quarto mandato, Lula planeja jornada de 40 horas, ampliação dos programas sociais e investimentos em inteligência artificial."
+        },
+        {
+          "title": "Brazil’s Lula Brings Tariff Fight to Miami",
+          "url": "https://503k.datafold.top/lula-g20-miami-trump-tariffs/",
+          "source": "503k.datafold.top",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula leva a disputa tarifária brasileira para a cúpula do G20 em Miami."
+        },
+        {
+          "title": "Lula anuncia que Geraldo Alckmin assumirá a Presidência do Brasil",
+          "url": "https://jpnews.informacaododia.com.br/lula-anuncia-que-geraldo-alckmin-assumira-a-presidencia-do-brasil/",
+          "source": "jpnews.informacaododia.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
           "weight": 0.5,
-          "summary": "Reeleito, Lula planeja para o quarto mandato a jornada de 40 horas, a ampliação de programas sociais e investimentos em inteligência artificial."
+          "summary": "Lula anuncia que o vice-presidente Geraldo Alckmin assumirá a Presidência do Brasil."
+        },
+        {
+          "title": "Força Nacional na Amazônia Legal em 2027, Portaria 13/2026",
+          "url": "https://www.irmaospolicia.com.br/blog/geral/forca-nacional-amazonia-legal-ibama-2027-portaria-13",
+          "source": "www.irmaospolicia.com.br",
+          "theme": "Meio ambiente e clima",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Portaria mantém a Força Nacional atuando com o Ibama na Amazônia Legal até o fim de 2027."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-13T14:59:26.498Z"
+  "updatedAt": "2026-12-14T03:03:07.711Z"
 }
