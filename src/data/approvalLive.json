@@ -236,7 +236,139 @@
           "summary": "Portaria mantém a Força Nacional atuando com o Ibama na Amazônia Legal até o fim de 2027."
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "balance": -0.3,
+      "stories": [
+        {
+          "title": "Governo envia hoje ao Congresso projeto contra supersalários, diz Durigan",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/14/ministro-preve-envio-de-projeto-contra-supersalarios-nesta-segunda.ghtm",
+          "source": "economia.uol.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 1,
+          "weight": 2,
+          "summary": "O governo federal deve enviar nesta segunda-feira ao Congresso um projeto para limitar os supersalários no serviço público, segundo Durigan."
+        },
+        {
+          "title": "Lula defende ajuste fiscal promulgado e nega corte em benefícios sociais",
+          "url": "https://sbpcpe.org/evento/20261213-10",
+          "source": "sbpcpe.org",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula defendeu a emenda constitucional do ajuste fiscal promulgada e negou que haverá corte em benefícios sociais."
+        },
+        {
+          "title": "Economistas veem o pacote fiscal na direção certa, mas insuficiente, e o adiamento das medidas estruturais desperdiça parte do crédito trazido por Trabuco",
+          "url": "https://timesbrasil.com.br/colunas/guilherme-carter/economistas-veem-o-pacote-fiscal-na-direcao-certa-mas-insuficiente-e-o-adiamento-das-medidas-estruturais-desperdica-parte-do-credito-trazido-por-trabuco/",
+          "source": "timesbrasil.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Economistas avaliaram o pacote fiscal como um passo na direção certa, mas insuficiente, e criticaram o adiamento de medidas estruturais apesar do crédito associado a Trabuco."
+        },
+        {
+          "title": "Lula Cabinet: Trabuco at Finance, Alckmin on Security",
+          "url": "https://www.bexus.info/20261214-news-1368-en/",
+          "source": "www.bexus.info",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Luiz Carlos Trabuco será ministro da Fazenda e o vice-presidente Geraldo Alckmin comandará o novo Ministério da Segurança Pública no governo Lula."
+        },
+        {
+          "title": "Fim da 6x1 começa na quarta (16), mas o STF julga nesta segunda e terça se adia; Lula diz \"eu sou contra o adiamento\" e a PGR propõe adiar. Veja o que muda e o que diz cada lado",
+          "url": "https://doisladosdapolitica.com.br/fim-6x1-quarta-16-stf-julga-segunda-terca-lula-contra-adiar-pgr-o-que-muda/",
+          "source": "doisladosdapolitica.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O STF julga nesta segunda e terça se adia o fim da escala 6x1, previsto para começar na quarta, com Lula contrário ao adiamento e a PGR propondo adiá-lo."
+        },
+        {
+          "title": "Na última semana de trabalhos do ano, Congresso foca em aprovar Orçamento de 2027",
+          "url": "https://portalrdt.com.br/na-ultima-semana-de-trabalhos-do-ano-congresso-foca-em-aprovar-orcamento-de-2027/",
+          "source": "portalrdt.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Na última semana de trabalhos do ano, o Congresso concentra esforços na aprovação do Orçamento de 2027."
+        },
+        {
+          "title": "Durigan rejeita levar BRB para a Caixa; ele tem reunião com Celina",
+          "url": "https://mistobrasil.com/2026/12/14/durigan-rejeita-levar-brb-para-a-caixa-ele-tem-reuniao-com-celina/",
+          "source": "mistobrasil.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O ministro Durigan rejeitou transferir o BRB para a Caixa, afirmando que não faz sentido passar o problema do banco para a instituição federal, e tem reunião com Celina."
+        },
+        {
+          "title": "Brazil: Lula postpones announcement of new ministers until his return from the Miami G20",
+          "url": "https://ayitidailynews.com/articles/bresil-lula-annonce-ministres-apres-g20-decembre-2026?lang=en",
+          "source": "ayitidailynews.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula adiou o anúncio de novos ministros para depois de seu retorno da cúpula do G20 em Miami."
+        },
+        {
+          "title": "Alckmin desenha o novo Ministério da Segurança com secretaria de dados e presídios de segurança máxima",
+          "url": "https://ceoone.com.br/artigo/alckmin-desenha-o-novo-ministerio-da-seguranca-com-secretaria-de-dados-e-presidios-de-seguranca-maxima",
+          "source": "ceoone.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Geraldo Alckmin, futuro ministro da Segurança Pública, desenha a nova pasta com secretaria de dados e presídios de segurança máxima e pretende aproximar o governo federal dos estados."
+        },
+        {
+          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+          "url": "https://agregador.com.br/noticias/ver.php?slug=pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+          "source": "agregador.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O PT deve manter o comando dos ministérios da Saúde e da Educação, pastas que concentram grandes orçamentos e promessas de campanha."
+        },
+        {
+          "title": "Governo tem melhor avaliação em educação e combate à fome, segundo pesquisa",
+          "url": "https://viva.com.br/noticias/pesquisa-ipsosipec-educacao-e-combate-a-fome-sao-areas-mais-bem-avaliadas-do-governo-lula.html",
+          "source": "viva.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Pesquisa aponta educação e combate à fome como áreas mais bem avaliadas do governo Lula, enquanto segurança e economia têm avaliações negativas."
+        },
+        {
+          "title": "Brazilian Congress Poised to Override Vetoes, Granting Salary Hikes to Judiciary and Legislative Staff",
+          "url": "https://bbnews.cc/en/news/brazilian-congress-poised-override-vetoes-granting-salary",
+          "source": "bbnews.cc",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O Congresso está prestes a derrubar vetos presidenciais e restabelecer aumentos salariais para servidores do Judiciário, do Legislativo e do TCU."
+        },
+        {
+          "title": "Escolas comunitárias: Câmara vota hoje PNAE e PDDE diretos",
+          "url": "https://www.cgemfoco.com.br/brasil/camara-vota-hoje-escolas-comunitarias-merenda-pdde-2026",
+          "source": "www.cgemfoco.com.br",
+          "theme": "Educação",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A Câmara vota nesta segunda-feira projeto que assegura repasses diretos do PNAE e do PDDE a escolas comunitárias."
+        },
+        {
+          "title": "Fundo Nacional de Saúde prorroga inscrições para 759 vagas de até R$ 10 mil",
+          "url": "https://www.acheconcursos.com.br/noticias/fundo-nacional-de-saude-prorroga-inscricoes-para-759-vagas-de-ate-r-10-mil-95344",
+          "source": "www.acheconcursos.com.br",
+          "theme": "Saúde",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O Fundo Nacional de Saúde prorrogou as inscrições do processo seletivo simplificado do Ministério da Saúde para 759 vagas de até R$ 10 mil."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-14T03:03:07.711Z"
+  "updatedAt": "2026-12-14T14:59:29.243Z"
 }
