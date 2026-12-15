@@ -368,7 +368,166 @@
           "summary": "O governo federal remanejou R$ 195 milhões da Defesa para reforçar o orçamento de rodovias e hidrovias."
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "balance": -0.2,
+      "stories": [
+        {
+          "title": "G20 sem consenso? Brasil trava a energia de Trump, Lula alerta para bolha de IA e a cúpula pode acabar sem declaração pela 1ª vez",
+          "url": "https://www.nostradamusx.com/post/g20-sem-consenso-brasil-trava-a-energia-de-trump-lula-alerta-para-bolha-de-ia-e-a-cúpula-pode-acab",
+          "source": "www.nostradamusx.com",
+          "theme": "Relações exteriores",
+          "sentiment": -1,
+          "weight": 2,
+          "summary": "No último dia do G20 em Miami, o Brasil resistiu à agenda energética de Trump e Lula alertou para uma bolha de inteligência artificial, enquanto a cúpula corria o risco de terminar sem declaração conjunta."
+        },
+        {
+          "title": "Fim da escala 6x1: Lula rejeita adiamento e defende início da jornada 5x2 nesta quarta-feira (16) - GLH Notícias",
+          "url": "https://glhnoticias.com.br/amp/rula-rejeita-adiamento-escala-5x2-stf/",
+          "source": "glhnoticias.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 2,
+          "summary": "Lula rejeitou pedidos de adiamento e defendeu que a jornada 5x2, em substituição à escala 6x1, comece a valer nesta quarta-feira."
+        },
+        {
+          "title": "Última semana do Congresso: IA, misoginia, LDO, LOA e vetos",
+          "url": "https://radiocorredor.com.br/posts/ultima-semana-congresso-recesso-o-que-vota",
+          "source": "radiocorredor.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O governo apresentou sete prioridades para a última semana do Congresso antes do recesso, incluindo inteligência artificial, misoginia, LDO, LOA e vetos."
+        },
+        {
+          "title": "Por que Lula só anuncia ministros depois de destravar votações no Congresso",
+          "url": "https://blinknews.org/pt/news/por-que-lula-so-anuncia-ministros-depois-de-destravar-votacoes-no-congresso",
+          "source": "blinknews.org",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula decidiu aguardar o destravamento das votações no Congresso e o retorno do G20 antes de anunciar os novos ministros."
+        },
+        {
+          "title": "Lula se reúne com Xi Jinping no último dia do G20, em Miami",
+          "url": "https://www.chinahoje.net/brasil-china/lula-se-reune-com-xi-jinping-no-ultimo-dia-do-g20-em-miami/",
+          "source": "www.chinahoje.net",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula encontra Xi Jinping nesta terça-feira em Miami, no último dia da cúpula do G20."
+        },
+        {
+          "title": "Federalization Rejected, Caixa Loan Becomes Primary Rescue for BRB",
+          "url": "https://bbnews.cc/en/news/federalization-rejected-caixa-loan-becomes-primary-rescue",
+          "source": "bbnews.cc",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O ministro da Fazenda, Dario Durigan, e a governadora Celina Leão discutiram a crise do BRB e a federalização foi descartada, com um empréstimo da Caixa como principal alternativa de resgate."
+        },
+        {
+          "title": "URGENTE! Alcolumbre adia para quinta: 36 vetos de Lula e mínimo de R$ 1.743 em jogo!",
+          "url": "https://www.youtube.com/shorts/GzDeD8UZGSU",
+          "source": "www.youtube.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Davi Alcolumbre adiou para quinta-feira a sessão conjunta que votaria vetos de Lula e temas orçamentários, incluindo a definição do salário mínimo de R$ 1.743."
+        },
+        {
+          "title": "Senate approves CIDE-Digital 47-25; bill sent for approval, real estate funds to pay 5% on LCI and L",
+          "url": "https://sinalnacional.com.br/ko-kr/articles/senate-approves-cide-digital-47-25;-bill-sent-for-approval-real-estate-funds-to-pay-5-on-lci-and-lca-returns",
+          "source": "sinalnacional.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O Senado aprovou por 47 a 25 a CIDE-Digital, que prevê cobrança de 5% sobre grandes empresas de tecnologia e também alcança rendimentos de LCI e LCA."
+        },
+        {
+          "title": "PF deflagra 12ª fase da Operação Compliance Zero",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-12a-fase-da-operacao-compliance-zero",
+          "source": "www.gov.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "A Polícia Federal deflagrou em Brasília a 12ª fase da Operação Compliance Zero."
+        },
+        {
+          "title": "Após consultas, governo adia envio de projeto contra supersalários",
+          "url": "https://hjur.com.br/apos-consultas-aos-tres-poderes-governo-adia-envio-de-projeto-contra-supersalarios/",
+          "source": "hjur.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Após consultas, o governo federal adiou o envio ao Congresso do projeto para limitar supersalários no funcionalismo público."
+        },
+        {
+          "title": "Na última diplomação, Lula defende reformas e critica fundos eleitoral e partidário",
+          "url": "https://fpabramo.org.br/na-ultima-diplomacao-lula-defende-reformas-e-critica-fundos-eleitoral-e-partidario/",
+          "source": "fpabramo.org.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Em sua última diplomação, Lula defendeu uma profunda reforma política e criticou os fundos eleitoral e partidário."
+        },
+        {
+          "title": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+          "url": "https://www.orbsignal.com/article/lula-decreta-luto-oficial-de-3-dias-pela-morte-do-cacique-raoni-2758313",
+          "source": "www.orbsignal.com",
+          "theme": "Outros",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula decretou luto oficial de três dias pela morte do cacique Raoni."
+        },
+        {
+          "title": "Brazil establishes new ten-year national Culture Plan | Raven Crow",
+          "url": "https://ravencrow.cloud/en/news/brazil-establishes-new-ten-year-national-culture-plan-2026-12-15/",
+          "source": "ravencrow.cloud",
+          "theme": "Outros",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O Brasil instituiu um novo Plano Nacional de Cultura de dez anos, com metas a serem definidas em 90 dias e vínculo futuro às transferências da política Aldir Blanc."
+        },
+        {
+          "title": "Avaliação do governo Lula: pesquisa, críticas e 2027",
+          "url": "https://younik.com.br/avaliacao-do-governo-lula-por-que-8-de-9-areas-tem-saldo-negativo-e-o-que-esperar-de-2027/",
+          "source": "younik.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A avaliação do governo Lula encerra 2026 com movimentos contraditórios entre aprovação da forma de governar, críticas e perspectivas para 2027."
+        },
+        {
+          "title": "Governo destina R$ 552 milhões extras para reforçar a segurança pública nos estados",
+          "url": "https://centroestenews.com.br/governo-destina-r-552-milhoes-extras-para-reforcar-a-seguranca-publica-nos-estados/",
+          "source": "centroestenews.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo federal destinou R$ 552 milhões adicionais, por meio de fundo nacional, para reforçar a segurança pública nos estados e no Distrito Federal."
+        },
+        {
+          "title": "Ministros cumprem agenda em várias regiões do país e no exterior nesta terça-feira",
+          "url": "https://blog-doispontos.com/2026/12/15/ministros-cumprem-agenda-em-varias-regioes-do-pais-e-no-exterior-nesta-terca-feira/",
+          "source": "blog-doispontos.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Ministros do governo Lula cumprem nesta terça-feira compromissos oficiais em várias regiões do país e no exterior."
+        },
+        {
+          "title": "Brazil plans public consultation on drones and electric aircraft",
+          "url": "https://agildesenvolvimento.com/en/news/brazil-drone-evtol-consultation/",
+          "source": "agildesenvolvimento.com",
+          "theme": "Infraestrutura e energia",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O Brasil lança nesta terça-feira consulta pública sobre drones e aeronaves elétricas, abrangendo transporte de cargas, passageiros e serviços aéreos."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-15T03:03:27.286293Z"
+  "updatedAt": "2026-12-15T15:01:53.304059Z"
 }
