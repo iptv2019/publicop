@@ -239,106 +239,61 @@
     },
     {
       "date": "2026-12-14",
-      "balance": -0.3,
+      "balance": -0.8,
       "stories": [
         {
-          "title": "Governo envia hoje ao Congresso projeto contra supersalários, diz Durigan",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/14/ministro-preve-envio-de-projeto-contra-supersalarios-nesta-segunda.ghtm",
-          "source": "economia.uol.com.br",
+          "title": "STF tem dois votos pela manutenção do calendário da escala 5×2 e Lula participa da cúpula do G20 nos Estados Unidos",
+          "url": "https://redept.com.br/noticias/notas-do-pt/stf-tem-dois-votos-pela-manutencao-do-calendario-da-escala-52-e-lula-participa-da-cupula-do-g20-nos-estados-unidos",
+          "source": "redept.com.br",
           "theme": "Política e instituições",
           "sentiment": 1,
-          "weight": 2,
-          "summary": "O governo federal deve enviar nesta segunda-feira ao Congresso um projeto para limitar os supersalários no serviço público, segundo Durigan."
+          "weight": 1.8,
+          "summary": "O STF registrou dois votos pela manutenção do calendário da escala 5×2, enquanto Lula participava da cúpula do G20 nos Estados Unidos."
         },
         {
-          "title": "Lula defende ajuste fiscal promulgado e nega corte em benefícios sociais",
-          "url": "https://sbpcpe.org/evento/20261213-10",
-          "source": "sbpcpe.org",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula defendeu a emenda constitucional do ajuste fiscal promulgada e negou que haverá corte em benefícios sociais."
-        },
-        {
-          "title": "Economistas veem o pacote fiscal na direção certa, mas insuficiente, e o adiamento das medidas estruturais desperdiça parte do crédito trazido por Trabuco",
-          "url": "https://timesbrasil.com.br/colunas/guilherme-carter/economistas-veem-o-pacote-fiscal-na-direcao-certa-mas-insuficiente-e-o-adiamento-das-medidas-estruturais-desperdica-parte-do-credito-trazido-por-trabuco/",
-          "source": "timesbrasil.com.br",
-          "theme": "Economia",
+          "title": "Governo Lula: veja avaliação das nove áreas no Ipsos-Ipec",
+          "url": "https://ncnews.com.br/2026/12/14/governo-lula-avaliacao-ipsos-ipec-dez/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
           "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Economistas avaliaram o pacote fiscal como um passo na direção certa, mas insuficiente, e criticaram o adiamento de medidas estruturais apesar do crédito associado a Trabuco."
+          "weight": 1.7,
+          "summary": "Pesquisa Ipsos-Ipec apontou avaliações negativas superiores às positivas em oito das nove áreas do governo Lula."
         },
         {
-          "title": "Lula Cabinet: Trabuco at Finance, Alckmin on Security",
-          "url": "https://www.bexus.info/20261214-news-1368-en/",
-          "source": "www.bexus.info",
+          "title": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
+          "url": "https://wtbx.com/2026/12/14/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs/",
+          "source": "wtbx.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.4,
+          "summary": "Lula advertiu contra a instrumentalização do comércio por meio de tarifas discriminatórias."
+        },
+        {
+          "title": "Ajuste fiscal eleva previsão de receitas do Orçamento de 2027 em R$ 15,1 bilhões",
+          "url": "https://linearc.com.br/sebraena/site/m014/noticia.asp?cd_noticia=240533170",
+          "source": "linearc.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.3,
+          "summary": "A Comissão Mista de Orçamento aprovou uma previsão de receitas do Orçamento de 2027 elevada em R$ 15,1 bilhões em razão do ajuste fiscal."
+        },
+        {
+          "title": "Lula Delays Cabinet Announcement Over Republicanos Port Ministry Dispute",
+          "url": "https://particle.news/story/lula-delays-cabinet-announcement-over-republicanos-port-ministry-dispute",
+          "source": "particle.news",
           "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Luiz Carlos Trabuco será ministro da Fazenda e o vice-presidente Geraldo Alckmin comandará o novo Ministério da Segurança Pública no governo Lula."
+          "sentiment": -1,
+          "weight": 1.2,
+          "summary": "Lula adiou a apresentação da equipe ministerial até depois do retorno do G20, em meio a uma disputa com o Republicanos pelo Ministério dos Portos."
         },
         {
-          "title": "Fim da 6x1 começa na quarta (16), mas o STF julga nesta segunda e terça se adia; Lula diz \"eu sou contra o adiamento\" e a PGR propõe adiar. Veja o que muda e o que diz cada lado",
-          "url": "https://doisladosdapolitica.com.br/fim-6x1-quarta-16-stf-julga-segunda-terca-lula-contra-adiar-pgr-o-que-muda/",
-          "source": "doisladosdapolitica.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O STF julga nesta segunda e terça se adia o fim da escala 6x1, previsto para começar na quarta, com Lula contrário ao adiamento e a PGR propondo adiá-lo."
-        },
-        {
-          "title": "Na última semana de trabalhos do ano, Congresso foca em aprovar Orçamento de 2027",
-          "url": "https://portalrdt.com.br/na-ultima-semana-de-trabalhos-do-ano-congresso-foca-em-aprovar-orcamento-de-2027/",
-          "source": "portalrdt.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Na última semana de trabalhos do ano, o Congresso concentra esforços na aprovação do Orçamento de 2027."
-        },
-        {
-          "title": "Durigan rejeita levar BRB para a Caixa; ele tem reunião com Celina",
-          "url": "https://mistobrasil.com/2026/12/14/durigan-rejeita-levar-brb-para-a-caixa-ele-tem-reuniao-com-celina/",
-          "source": "mistobrasil.com",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O ministro Durigan rejeitou transferir o BRB para a Caixa, afirmando que não faz sentido passar o problema do banco para a instituição federal, e tem reunião com Celina."
-        },
-        {
-          "title": "Brazil: Lula postpones announcement of new ministers until his return from the Miami G20",
-          "url": "https://ayitidailynews.com/articles/bresil-lula-annonce-ministres-apres-g20-decembre-2026?lang=en",
-          "source": "ayitidailynews.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula adiou o anúncio de novos ministros para depois de seu retorno da cúpula do G20 em Miami."
-        },
-        {
-          "title": "Alckmin desenha o novo Ministério da Segurança com secretaria de dados e presídios de segurança máxima",
-          "url": "https://ceoone.com.br/artigo/alckmin-desenha-o-novo-ministerio-da-seguranca-com-secretaria-de-dados-e-presidios-de-seguranca-maxima",
-          "source": "ceoone.com.br",
+          "title": "À frente da Segurança Pública, Alckmin prevê secretarias de dados e integração com estados e prepara mudanças em presídios",
+          "url": "http://giro211.blogspot.com/2026/12/a-frente-da-seguranca-publica-alckmin.html",
+          "source": "giro211.blogspot.com",
           "theme": "Segurança pública",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Geraldo Alckmin, futuro ministro da Segurança Pública, desenha a nova pasta com secretaria de dados e presídios de segurança máxima e pretende aproximar o governo federal dos estados."
-        },
-        {
-          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
-          "url": "https://agregador.com.br/noticias/ver.php?slug=pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
-          "source": "agregador.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O PT deve manter o comando dos ministérios da Saúde e da Educação, pastas que concentram grandes orçamentos e promessas de campanha."
-        },
-        {
-          "title": "Governo tem melhor avaliação em educação e combate à fome, segundo pesquisa",
-          "url": "https://viva.com.br/noticias/pesquisa-ipsosipec-educacao-e-combate-a-fome-sao-areas-mais-bem-avaliadas-do-governo-lula.html",
-          "source": "viva.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Pesquisa aponta educação e combate à fome como áreas mais bem avaliadas do governo Lula, enquanto segurança e economia têm avaliações negativas."
+          "weight": 1.2,
+          "summary": "Geraldo Alckmin prepara a estrutura da Segurança Pública com secretarias de dados, integração com os estados e mudanças em presídios."
         },
         {
           "title": "Brazilian Congress Poised to Override Vetoes, Granting Salary Hikes to Judiciary and Legislative Staff",
@@ -346,8 +301,53 @@
           "source": "bbnews.cc",
           "theme": "Política e instituições",
           "sentiment": -1,
+          "weight": 1.2,
+          "summary": "O Congresso se preparava para derrubar vetos presidenciais e restabelecer aumentos salariais para servidores da Justiça, do Legislativo e de órgãos de controle."
+        },
+        {
+          "title": "Durigan rejeita levar BRB para a Caixa; ele tem reunião com Celina",
+          "url": "https://mistobrasil.com/2026/12/14/durigan-rejeita-levar-brb-para-a-caixa-ele-tem-reuniao-com-celina/",
+          "source": "mistobrasil.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.1,
+          "summary": "O ministro da Fazenda, Dario Durigan, descartou transferir o BRB para a Caixa antes de se reunir com a governadora do Distrito Federal, Celina Leão."
+        },
+        {
+          "title": "No G20, Lula defende escolha de mulher latina como secretária-geral da ONU",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/no-g20-lula-defende-escolha-de-mulher-latina-como-secretaria-geral-da-onu.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.1,
+          "summary": "Durante o G20 em Miami, Lula defendeu a escolha de uma mulher latino-americana para secretária-geral da ONU."
+        },
+        {
+          "title": "Lula sobe uma posição e é o 4º líder mais popular da América Latina, diz pesquisa",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/lula-sobe-ao-4-lugar-em-ranking-de-popularidade-na-america-latina.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 1,
           "weight": 1,
-          "summary": "O Congresso está prestes a derrubar vetos presidenciais e restabelecer aumentos salariais para servidores do Judiciário, do Legislativo e do TCU."
+          "summary": "Lula subiu uma posição e passou a ser o quarto líder mais popular da América Latina em ranking de pesquisa."
+        },
+        {
+          "title": "Lula defende ajuste fiscal promulgado e nega corte em benefícios sociais",
+          "url": "https://sbpcpe.org/evento/20261213-10",
+          "source": "sbpcpe.org",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula defendeu o ajuste fiscal promulgado e negou que ele implique cortes em benefícios sociais."
+        },
+        {
+          "title": "Lula decreta luto de 3 dias: 'Espírito inabalável de Raoni segue vivo'",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/lula-lamenta-morte-cacique-raoni.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Outros",
+          "sentiment": 0,
+          "weight": 0.9,
+          "summary": "Lula decretou luto oficial de três dias pela morte do cacique Raoni Metyktire."
         },
         {
           "title": "Escolas comunitárias: Câmara vota hoje PNAE e PDDE diretos",
@@ -355,20 +355,20 @@
           "source": "www.cgemfoco.com.br",
           "theme": "Educação",
           "sentiment": 0,
-          "weight": 0.5,
-          "summary": "A Câmara vota nesta segunda-feira projeto que assegura repasses diretos do PNAE e do PDDE a escolas comunitárias."
+          "weight": 0.7,
+          "summary": "A Câmara votaria projeto para assegurar às escolas comunitárias acesso direto aos recursos do PNAE e do PDDE."
         },
         {
-          "title": "Fundo Nacional de Saúde prorroga inscrições para 759 vagas de até R$ 10 mil",
-          "url": "https://www.acheconcursos.com.br/noticias/fundo-nacional-de-saude-prorroga-inscricoes-para-759-vagas-de-ate-r-10-mil-95344",
-          "source": "www.acheconcursos.com.br",
-          "theme": "Saúde",
+          "title": "Governo Federal remaneja R$ 195 milhões da Defesa para transportes e reforça orçamento de rodovias e hidrovias",
+          "url": "https://diariodotransporte.com.br/2026/12/14/governo-federal-remaneja-r-195-milhoes-da-defesa-para-transportes-e-reforca-orcamento-de-rodovias-e-hidrovias/",
+          "source": "diariodotransporte.com.br",
+          "theme": "Infraestrutura e energia",
           "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O Fundo Nacional de Saúde prorrogou as inscrições do processo seletivo simplificado do Ministério da Saúde para 759 vagas de até R$ 10 mil."
+          "weight": 0.6,
+          "summary": "O governo federal remanejou R$ 195 milhões da Defesa para reforçar o orçamento de rodovias e hidrovias."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-14T14:59:29.243Z"
+  "updatedAt": "2026-12-15T03:03:27.286293Z"
 }
