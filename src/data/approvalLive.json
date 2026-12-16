@@ -545,7 +545,166 @@
           "summary": "O Formatec-SUS completou um ano com quase 8 mil vagas iniciadas e a abertura de novas turmas de cursos técnicos no Distrito Federal."
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "balance": 0.5,
+      "stories": [
+        {
+          "title": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Outros",
+          "sentiment": 1,
+          "weight": 2,
+          "summary": "Ao chegar ao Brasil, Lula celebrou o fim da escala 6x1 e pediu que os empresários compreendam a necessidade de descanso dos trabalhadores."
+        },
+        {
+          "title": "Governo sanciona, sem vetos, lei que eleva taxação sobre bancos e big techs",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/pl-ajuste-fiscal.ghtm",
+          "source": "economia.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Geraldo Alckmin, presidente em exercício, sancionou sem vetos a lei que eleva a taxação sobre bancos e cria a Cide-Digital para grandes plataformas."
+        },
+        {
+          "title": "De volta do G20, Lula deve conversar com ministros que deixarão o governo antes de anunciar nova equipe",
+          "url": "https://ncnews.com.br/2026/12/16/lula-volta-g20-conversa-ministros-deixarao-governo-2027/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "De volta do G20, Lula deve conversar com os ministros que deixarão o governo antes de anunciar sua nova equipe."
+        },
+        {
+          "title": "\"Useless document\": Brazil President Lula criticises G20 declaration over climate change exclusion",
+          "url": "https://gradientebusiness.com/news/useless-document-brazil-president-lula-criticises-g20-declaration-over-climate-change-exclusion",
+          "source": "gradientebusiness.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula criticou a declaração do G20 por excluir a mudança climática e classificou o documento como inútil."
+        },
+        {
+          "title": "Governo Lula propõe cortes em dois importantes programas sociais",
+          "url": "https://jpnews.informacaododia.com.br/governo-lula-propoe-cortes-em-dois-importantes-programas-sociais/",
+          "source": "jpnews.informacaododia.com.br",
+          "theme": "Programas sociais",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O governo Lula propôs cortar R$ 1 bilhão do Farmácia Popular e R$ 2 bilhões do Pé-de-Meia em uma revisão de despesas."
+        },
+        {
+          "title": "Trade: Wars, tariffs, unilateral actions threaten global stability, warns Lula",
+          "url": "https://twn.my/title2/finance/2026/fi261201.htm",
+          "source": "twn.my",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula alertou que guerras, tarifas e ações unilaterais ameaçam a estabilidade do comércio global."
+        },
+        {
+          "title": "Déficit do BRB pode chegar a R$ 30 bilhões e dificulta transferência à União",
+          "url": "https://www.issoebrasil.com.br/2026/12/deficit-do-brb-pode-chegar-r-30-bilhoes.html",
+          "source": "www.issoebrasil.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O déficit do BRB pode chegar a R$ 30 bilhões e dificultar sua transferência à União, enquanto Fazenda, GDF, Banco Central e FGC discutem alternativas."
+        },
+        {
+          "title": "Hidden banking giveaway buried in Brazil's digital-tax bill threatens fiscal credibility.",
+          "url": "https://www.24econews.com/brazil/2026-12-16",
+          "source": "www.24econews.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Uma análise critica um benefício oculto aos bancos incluído no projeto do imposto digital, apontando risco para a credibilidade fiscal."
+        },
+        {
+          "title": "Brazil's Government Holds Back Its Supersalaries Bill as the Top Court Asks for Talks First",
+          "url": "https://www.567politics.com/news/brazil-supersalarios-bill-delayed-alckmin-motta-alcolumbre-fachin-prior-dialogue-penduricalhos-december-2026",
+          "source": "www.567politics.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O governo segurou o projeto contra os supersalários no funcionalismo após o STF pedir conversas prévias sobre a proposta."
+        },
+        {
+          "title": "Brazil Committee Clears Lula's Desenrola 3.0 Debt Plan with Fuel Fines and Gas and Housing Riders Attached",
+          "url": "https://www.567politics.com/news/brazil-desenrola-3-mp-1393-committee-approves-cid-gomes-fuel-fines-gas-do-povo-2031-inss-portability-december-2026",
+          "source": "www.567politics.com",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Uma comissão do Congresso aprovou a medida provisória do Desenrola 3.0, com acréscimos relativos a multas de combustíveis, gás e habitação."
+        },
+        {
+          "title": "Brazil Promulgates Constitutional Amendment 143 on Fiscal Adjustment | Real Spending Growth Capped at 1.8% When Debt Rises as a Share of GDP. The Chamber Passed It 362–121, and Corporate Campaign Donations Are Allowed Again",
+          "url": "https://camino-libre.jp/articles/en/latam-brazil-ec143-ajuste-fiscal-2026",
+          "source": "camino-libre.jp",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A PEC 26/2026 de ajuste fiscal foi promulgada como Emenda Constitucional 143, limitando o crescimento real dos gastos a 1,8% quando a dívida sobe em relação ao PIB e permitindo novamente doações empresariais a campanhas."
+        },
+        {
+          "title": "Governo destina R$ 552 milhões extras para reforçar a segurança pública nos estados",
+          "url": "https://centroestenews.com.br/governo-destina-r-552-milhoes-extras-para-reforcar-a-seguranca-publica-nos-estados/",
+          "source": "centroestenews.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo federal destinou R$ 552 milhões adicionais para reforçar a segurança pública nos 26 estados e no Distrito Federal."
+        },
+        {
+          "title": "Governo Lula: Trabuco na Fazenda, Alckmin na Segurança",
+          "url": "https://www.bexus.info/20261214-news-1368-pt/",
+          "source": "www.bexus.info",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Luiz Carlos Trabuco é apontado para o Ministério da Fazenda e Geraldo Alckmin para comandar a nova pasta da Segurança Pública."
+        },
+        {
+          "title": "Ministério da Segurança Pública: Alckmin anuncia a criação de uma secretaria especial para combater feminicídios e crimes de ódio",
+          "url": "https://www.orbsignal.com/article/ministrio-da-segurana-pblica-alckmin-anuncia-a-criao-de-uma-secretaria-especial--2767551",
+          "source": "www.orbsignal.com",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Alckmin anunciou a criação de uma secretaria especial no Ministério da Segurança Pública para combater feminicídios e crimes de ódio."
+        },
+        {
+          "title": "Ministérios da Educação e da Saúde divulgam os resultados do Enamed 2026",
+          "url": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/avisos-de-pauta/ministerios-da-educacao-e-da-saude-divulgam-os-resultados-do-enamed-2026",
+          "source": "www.gov.br",
+          "theme": "Educação",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Os ministérios da Educação e da Saúde divulgaram os resultados do Enamed 2026 sobre a qualidade da formação médica no país."
+        },
+        {
+          "title": "Brazil's Betting Ban Left Off Government's Final 2026 Vote List",
+          "url": "https://igaming-times.com/news/regulatory/brazil-betting-ban-left-off-congress-final-2026-priorities",
+          "source": "igaming-times.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A medida sobre a proibição das apostas ficou fora da pauta final de votações do governo no Congresso em 2026."
+        },
+        {
+          "title": "Responsabilidade fiscal e compromisso social marcam política econômica do governo Lula",
+          "url": "https://ptnosenado.org.br/responsabilidade-fiscal-e-compromisso-social-marcam-politica-economica-do-governo-lula/",
+          "source": "ptnosenado.org.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "Uma matéria favorável destaca crescimento econômico, geração de empregos, aumento da renda e responsabilidade fiscal como marcas da política econômica do governo Lula."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-16T03:06:20.386404Z"
+  "updatedAt": "2026-12-16T14:59:08.058Z"
 }
