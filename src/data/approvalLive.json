@@ -371,163 +371,181 @@
     },
     {
       "date": "2026-12-15",
-      "balance": -0.2,
+      "balance": 1.6,
       "stories": [
         {
-          "title": "G20 sem consenso? Brasil trava a energia de Trump, Lula alerta para bolha de IA e a cúpula pode acabar sem declaração pela 1ª vez",
-          "url": "https://www.nostradamusx.com/post/g20-sem-consenso-brasil-trava-a-energia-de-trump-lula-alerta-para-bolha-de-ia-e-a-cúpula-pode-acab",
-          "source": "www.nostradamusx.com",
-          "theme": "Relações exteriores",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "No último dia do G20 em Miami, o Brasil resistiu à agenda energética de Trump e Lula alertou para uma bolha de inteligência artificial, enquanto a cúpula corria o risco de terminar sem declaração conjunta."
-        },
-        {
-          "title": "Fim da escala 6x1: Lula rejeita adiamento e defende início da jornada 5x2 nesta quarta-feira (16) - GLH Notícias",
-          "url": "https://glhnoticias.com.br/amp/rula-rejeita-adiamento-escala-5x2-stf/",
-          "source": "glhnoticias.com.br",
+          "title": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm",
+          "source": "economia.uol.com.br",
           "theme": "Economia",
           "sentiment": 1,
           "weight": 2,
-          "summary": "Lula rejeitou pedidos de adiamento e defendeu que a jornada 5x2, em substituição à escala 6x1, comece a valer nesta quarta-feira."
+          "summary": "A Câmara aprovou o Desenrola 3.0, programa destinado a limpar o nome de pessoas físicas e microempreendedores individuais endividados."
         },
         {
-          "title": "Última semana do Congresso: IA, misoginia, LDO, LOA e vetos",
-          "url": "https://radiocorredor.com.br/posts/ultima-semana-congresso-recesso-o-que-vota",
-          "source": "radiocorredor.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O governo apresentou sete prioridades para a última semana do Congresso antes do recesso, incluindo inteligência artificial, misoginia, LDO, LOA e vetos."
-        },
-        {
-          "title": "Por que Lula só anuncia ministros depois de destravar votações no Congresso",
-          "url": "https://blinknews.org/pt/news/por-que-lula-so-anuncia-ministros-depois-de-destravar-votacoes-no-congresso",
-          "source": "blinknews.org",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula decidiu aguardar o destravamento das votações no Congresso e o retorno do G20 antes de anunciar os novos ministros."
-        },
-        {
-          "title": "Lula se reúne com Xi Jinping no último dia do G20, em Miami",
-          "url": "https://www.chinahoje.net/brasil-china/lula-se-reune-com-xi-jinping-no-ultimo-dia-do-g20-em-miami/",
-          "source": "www.chinahoje.net",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula encontra Xi Jinping nesta terça-feira em Miami, no último dia da cúpula do G20."
-        },
-        {
-          "title": "Federalization Rejected, Caixa Loan Becomes Primary Rescue for BRB",
-          "url": "https://bbnews.cc/en/news/federalization-rejected-caixa-loan-becomes-primary-rescue",
-          "source": "bbnews.cc",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "O ministro da Fazenda, Dario Durigan, e a governadora Celina Leão discutiram a crise do BRB e a federalização foi descartada, com um empréstimo da Caixa como principal alternativa de resgate."
-        },
-        {
-          "title": "URGENTE! Alcolumbre adia para quinta: 36 vetos de Lula e mínimo de R$ 1.743 em jogo!",
-          "url": "https://www.youtube.com/shorts/GzDeD8UZGSU",
-          "source": "www.youtube.com",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Davi Alcolumbre adiou para quinta-feira a sessão conjunta que votaria vetos de Lula e temas orçamentários, incluindo a definição do salário mínimo de R$ 1.743."
-        },
-        {
-          "title": "Senate approves CIDE-Digital 47-25; bill sent for approval, real estate funds to pay 5% on LCI and L",
-          "url": "https://sinalnacional.com.br/ko-kr/articles/senate-approves-cide-digital-47-25;-bill-sent-for-approval-real-estate-funds-to-pay-5-on-lci-and-lca-returns",
-          "source": "sinalnacional.com.br",
-          "theme": "Economia",
+          "title": "'Temos autoridade moral e política' para falar em energia limpa, diz Lula",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lula-discurso-segundo-dia-g20-miami.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Meio ambiente e clima",
           "sentiment": 1,
           "weight": 1.5,
-          "summary": "O Senado aprovou por 47 a 25 a CIDE-Digital, que prevê cobrança de 5% sobre grandes empresas de tecnologia e também alcança rendimentos de LCI e LCA."
+          "summary": "Lula afirmou no G20 que o Brasil tem autoridade moral e política para defender a energia limpa, em discurso contundente diante de Donald Trump."
         },
         {
-          "title": "PF deflagra 12ª fase da Operação Compliance Zero",
-          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-12a-fase-da-operacao-compliance-zero",
+          "title": "Orçamento 2027 prevê proposta de corte de R$ 17,9 bi",
+          "url": "https://quenty.com.br/resumo/15-dezembro-2026/governo-lula-propoe-r-179-bilhoes-em-cortes-no-orcamento-de-2027",
+          "source": "quenty.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O governo Lula propôs R$ 17,9 bilhões em cortes nas despesas previstas para o Orçamento de 2027."
+        },
+        {
+          "title": "Lula Cabinet: Trabuco at Finance, Alckmin on Security",
+          "url": "https://www.bexus.info/20261214-news-1368-en/",
+          "source": "www.bexus.info",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Luiz Carlos Trabuco deve assumir o Ministério da Fazenda e Geraldo Alckmin o novo Ministério da Segurança Pública no gabinete de Lula."
+        },
+        {
+          "title": "Lula faz balanço sobre o G20: “Temos que discutir os temas que estão mexendo com a sociedade”",
+          "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/lula-faz-balanco-sobre-o-g20-201ctemos-que-discutir-os-temas-que-estao-mexendo-com-a-sociedade201d",
+          "source": "www.gov.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula fez um balanço da participação brasileira no G20 e explicou por que o Brasil não apoiou a declaração do encontro."
+        },
+        {
+          "title": "Lula diz a Xi que quer aprofundar relação com a China em minerais críticos",
+          "url": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/15/lula-diz-a-xi-que-quer-aprofundar-relacao-com-a-china-em-minerais-criticos.htm",
+          "source": "noticias.uol.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula disse a Xi Jinping, em reunião bilateral, que quer aprofundar a relação com a China na área de minerais críticos."
+        },
+        {
+          "title": "Supersalários ficam para 2027 após fala de Hugo Motta",
+          "url": "https://quenty.com.br/resumo/15-dezembro-2026/supersalarios-ficam-sem-previsao-de-votacao-apos-adiamento-do-projeto-de-lula",
+          "source": "quenty.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "A proposta contra os supersalários no serviço público não foi protocolada e o tema ficou para 2027 após fala de Hugo Motta."
+        },
+        {
+          "title": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
+          "url": "https://www.cnbc.africa/2026/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs",
+          "source": "www.cnbc.africa",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula alertou contra o uso de tarifas discriminatórias como instrumento de pressão no comércio internacional."
+        },
+        {
+          "title": "Government rules out Caixa purchase of BRB; Federal District schedules new meeting",
+          "url": "https://ofio.com.br/government-rules-out-caixa-purchase-of-brb-federal-district-schedules-new-meeting/",
+          "source": "ofio.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O governo federal descartou a compra do Banco de Brasília pela Caixa em meio à crise da instituição do Distrito Federal."
+        },
+        {
+          "title": "Governo divulga pauta da última semana de votações e MP das Bets fica de fora",
+          "url": "https://igamingwire.app/article/governo-divulga-pauta-da-ultima-semana-de-votacoes-e-mp-das-bets-fica-27ab4283-04dd-464c-8a9f-6aa169a2367b",
+          "source": "igamingwire.app",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O governo apresentou suas prioridades para a última semana de votações do Congresso sem incluir a medida provisória das bets."
+        },
+        {
+          "title": "Governo é contra pauta-bomba de reajuste do Simples e tenta barrar medida",
+          "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
+          "source": "economia.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O governo se posicionou contra o projeto de reajuste das faixas do Simples Nacional e tenta impedir sua votação na Câmara."
+        },
+        {
+          "title": "Congress Holds Final Joint Session to Vote on 34 Presidential Vetoes and the 2027 LDO",
+          "url": "https://particle.news/story/congress-holds-final-joint-session-to-vote-on-34-presidential-vetoes-and-the-2027-ldo",
+          "source": "particle.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Uma sessão conjunta do Congresso foi convocada para decidir sobre 34 vetos presidenciais, projetos orçamentários e a LDO de 2027."
+        },
+        {
+          "title": "PF faz buscas contra ex-governador Ibaneis Rocha em nova fase da Operação Compliance Zero",
+          "url": "https://www.argosnews.com.br/news/ai-ibaneis-compliance-zero-12a-fase-e3bfbbb22fff",
+          "source": "www.argosnews.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A Polícia Federal realizou buscas contra o ex-governador Ibaneis Rocha em nova fase da Operação Compliance Zero."
+        },
+        {
+          "title": "No G20, Lula diz que vai ao Xingu entregar balsa solicitada por Raoni",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lula-raoni.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Meio ambiente e clima",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Lula anunciou que voltará ao Xingu para entregar a balsa prometida ao cacique Raoni."
+        },
+        {
+          "title": "Responsabilidade fiscal e compromisso social marcam política econômica do governo Lula",
+          "url": "https://ptnosenado.org.br/responsabilidade-fiscal-e-compromisso-social-marcam-politica-economica-do-governo-lula/",
+          "source": "ptnosenado.org.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "A política econômica do governo Lula foi apresentada como uma combinação de responsabilidade fiscal, crescimento, geração de empregos e compromisso social."
+        },
+        {
+          "title": "Conselho Nacional de Segurança Pública faz balanço de 2026 e debate prioridades para 2027",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/conselho-nacional-de-seguranca-publica-faz-balanco-de-2026-e-debate-prioridades-para-2027",
           "source": "www.gov.br",
           "theme": "Segurança pública",
           "sentiment": 0,
-          "weight": 1.5,
-          "summary": "A Polícia Federal deflagrou em Brasília a 12ª fase da Operação Compliance Zero."
+          "weight": 0.5,
+          "summary": "O Conselho Nacional de Segurança Pública fez um balanço de 2026 e debateu as prioridades do setor para 2027."
         },
         {
-          "title": "Após consultas, governo adia envio de projeto contra supersalários",
-          "url": "https://hjur.com.br/apos-consultas-aos-tres-poderes-governo-adia-envio-de-projeto-contra-supersalarios/",
-          "source": "hjur.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Após consultas, o governo federal adiou o envio ao Congresso do projeto para limitar supersalários no funcionalismo público."
-        },
-        {
-          "title": "Na última diplomação, Lula defende reformas e critica fundos eleitoral e partidário",
-          "url": "https://fpabramo.org.br/na-ultima-diplomacao-lula-defende-reformas-e-critica-fundos-eleitoral-e-partidario/",
-          "source": "fpabramo.org.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Em sua última diplomação, Lula defendeu uma profunda reforma política e criticou os fundos eleitoral e partidário."
-        },
-        {
-          "title": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
-          "url": "https://www.orbsignal.com/article/lula-decreta-luto-oficial-de-3-dias-pela-morte-do-cacique-raoni-2758313",
-          "source": "www.orbsignal.com",
-          "theme": "Outros",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula decretou luto oficial de três dias pela morte do cacique Raoni."
-        },
-        {
-          "title": "Brazil establishes new ten-year national Culture Plan | Raven Crow",
-          "url": "https://ravencrow.cloud/en/news/brazil-establishes-new-ten-year-national-culture-plan-2026-12-15/",
-          "source": "ravencrow.cloud",
-          "theme": "Outros",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "O Brasil instituiu um novo Plano Nacional de Cultura de dez anos, com metas a serem definidas em 90 dias e vínculo futuro às transferências da política Aldir Blanc."
-        },
-        {
-          "title": "Avaliação do governo Lula: pesquisa, críticas e 2027",
-          "url": "https://younik.com.br/avaliacao-do-governo-lula-por-que-8-de-9-areas-tem-saldo-negativo-e-o-que-esperar-de-2027/",
-          "source": "younik.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "A avaliação do governo Lula encerra 2026 com movimentos contraditórios entre aprovação da forma de governar, críticas e perspectivas para 2027."
-        },
-        {
-          "title": "Governo destina R$ 552 milhões extras para reforçar a segurança pública nos estados",
-          "url": "https://centroestenews.com.br/governo-destina-r-552-milhoes-extras-para-reforcar-a-seguranca-publica-nos-estados/",
-          "source": "centroestenews.com.br",
+          "title": "Ministro da Justiça e da Segurança Pública participa da apresentação de resultados da Senappen em 2026",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/ministro-da-justica-e-da-seguranca-publica-participa-da-apresentacao-de-resultados-da-senappen-em-2026",
+          "source": "www.gov.br",
           "theme": "Segurança pública",
           "sentiment": 1,
-          "weight": 1,
-          "summary": "O governo federal destinou R$ 552 milhões adicionais, por meio de fundo nacional, para reforçar a segurança pública nos estados e no Distrito Federal."
+          "weight": 0.5,
+          "summary": "O ministro da Justiça participou da apresentação dos resultados de 2026 da Senappen, que incluiu 138 penitenciárias estaduais."
         },
         {
-          "title": "Ministros cumprem agenda em várias regiões do país e no exterior nesta terça-feira",
-          "url": "https://blog-doispontos.com/2026/12/15/ministros-cumprem-agenda-em-varias-regioes-do-pais-e-no-exterior-nesta-terca-feira/",
-          "source": "blog-doispontos.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
+          "title": "Aqui Tem Dose Certa: medicamentos pediátricos manipulados no SUS",
+          "url": "https://anfarmag.org.br/conteudos/aqui-tem-dose-certa-medicamentos-pediatricos-sus/",
+          "source": "anfarmag.org.br",
+          "theme": "Saúde",
+          "sentiment": 1,
           "weight": 0.5,
-          "summary": "Ministros do governo Lula cumprem nesta terça-feira compromissos oficiais em várias regiões do país e no exterior."
+          "summary": "O Ministério da Saúde lançou o Aqui Tem Dose Certa, iniciativa de medicamentos pediátricos manipulados no SUS."
         },
         {
-          "title": "Brazil plans public consultation on drones and electric aircraft",
-          "url": "https://agildesenvolvimento.com/en/news/brazil-drone-evtol-consultation/",
-          "source": "agildesenvolvimento.com",
-          "theme": "Infraestrutura e energia",
-          "sentiment": 0,
+          "title": "Formatec-SUS celebra primeiro ano com quase 8 mil vagas iniciadas e inauguração de turmas de cursos técnicos no Distrito Federal",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/formatec-sus-celebra-primeiro-ano-com-quase-8-mil-vagas-iniciadas-e-inauguracao-de-turmas-de-cursos-tecnicos-no-distrito-federal",
+          "source": "www.gov.br",
+          "theme": "Saúde",
+          "sentiment": 1,
           "weight": 0.5,
-          "summary": "O Brasil lança nesta terça-feira consulta pública sobre drones e aeronaves elétricas, abrangendo transporte de cargas, passageiros e serviços aéreos."
+          "summary": "O Formatec-SUS completou um ano com quase 8 mil vagas iniciadas e a abertura de novas turmas de cursos técnicos no Distrito Federal."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-15T15:01:53.304059Z"
+  "updatedAt": "2026-12-16T03:06:20.386404Z"
 }
