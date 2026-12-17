@@ -548,17 +548,8 @@
     },
     {
       "date": "2026-12-16",
-      "balance": 0.5,
+      "balance": 1.3,
       "stories": [
-        {
-          "title": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Outros",
-          "sentiment": 1,
-          "weight": 2,
-          "summary": "Ao chegar ao Brasil, Lula celebrou o fim da escala 6x1 e pediu que os empresários compreendam a necessidade de descanso dos trabalhadores."
-        },
         {
           "title": "Governo sanciona, sem vetos, lei que eleva taxação sobre bancos e big techs",
           "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/pl-ajuste-fiscal.ghtm",
@@ -566,145 +557,163 @@
           "theme": "Economia",
           "sentiment": 0,
           "weight": 2,
-          "summary": "Geraldo Alckmin, presidente em exercício, sancionou sem vetos a lei que eleva a taxação sobre bancos e cria a Cide-Digital para grandes plataformas."
+          "summary": "Geraldo Alckmin, presidente em exercício, sancionou sem vetos a lei que cria a Cide-Digital e eleva a taxação sobre bancos e grandes empresas de tecnologia."
         },
         {
-          "title": "De volta do G20, Lula deve conversar com ministros que deixarão o governo antes de anunciar nova equipe",
-          "url": "https://ncnews.com.br/2026/12/16/lula-volta-g20-conversa-ministros-deixarao-governo-2027/",
-          "source": "ncnews.com.br",
+          "title": "Após impasse no G20, Lula enfrenta queda na aprovação, novos impostos e pressão para definir ministérios",
+          "url": "https://jornalagoralitoralnorte.com.br/apos-impasse-no-g20-lula-enfrenta-queda-na-aprovacao-novos-impostos-e-pressao-para-definir-ministerios/",
+          "source": "jornalagoralitoralnorte.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Após o impasse no G20, Lula enfrenta queda de aprovação, novos impostos e pressão para definir a composição dos ministérios."
+        },
+        {
+          "title": "Lula deve anunciar até o fim da semana os ministros do Centrão",
+          "url": "http://oportavoz.com.br/noticia/lula-deve-anunciar-ate-o-fim-da-semana-os-ministros-do-centrao-c9b13111",
+          "source": "oportavoz.com.br",
           "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 1.5,
-          "summary": "De volta do G20, Lula deve conversar com os ministros que deixarão o governo antes de anunciar sua nova equipe."
+          "summary": "Lula prevê anunciar até o fim da semana os ministros indicados pelo Centrão, cujos cinco partidos podem comandar até 11 ministérios."
         },
         {
           "title": "\"Useless document\": Brazil President Lula criticises G20 declaration over climate change exclusion",
-          "url": "https://gradientebusiness.com/news/useless-document-brazil-president-lula-criticises-g20-declaration-over-climate-change-exclusion",
-          "source": "gradientebusiness.com",
+          "url": "http://www.OdishaPost.news/news/useless-document-brazil-president-lula-criticises-g20-declaration-over-climate-change-exclusion20261216081202/",
+          "source": "www.odishapost.news",
           "theme": "Relações exteriores",
           "sentiment": 0,
           "weight": 1.5,
-          "summary": "Lula criticou a declaração do G20 por excluir a mudança climática e classificou o documento como inútil."
+          "summary": "Lula criticou a declaração do G20 pela exclusão do tema climático, chamando-a de documento inútil, e o Brasil se recusou a assiná-la."
         },
         {
-          "title": "Governo Lula propõe cortes em dois importantes programas sociais",
-          "url": "https://jpnews.informacaododia.com.br/governo-lula-propoe-cortes-em-dois-importantes-programas-sociais/",
-          "source": "jpnews.informacaododia.com.br",
+          "title": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Ao chegar ao Brasil, Lula celebrou o fim da escala 6x1 e pediu que empresários compreendam a necessidade de descanso dos trabalhadores."
+        },
+        {
+          "title": "PL das big techs: Senado aprova regulação econômica dos mercados digitais",
+          "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/16/pl-das-big-techs-dezembro-2026.ghtm",
+          "source": "www.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O Senado aprovou o texto-base do projeto do governo de regulação econômica dos mercados digitais, conhecido como PL das big techs."
+        },
+        {
+          "title": "Governo propõe tirar R$ 3 bilhões do Farmácia Popular e do Pé-de-Meia Universitário",
+          "url": "http://ncnews.com.br/2026/12/16/governo-cortes-farmacia-popular-pe-de-meia-orcamento-2027/",
+          "source": "ncnews.com.br",
           "theme": "Programas sociais",
           "sentiment": -1,
           "weight": 1.5,
-          "summary": "O governo Lula propôs cortar R$ 1 bilhão do Farmácia Popular e R$ 2 bilhões do Pé-de-Meia em uma revisão de despesas."
+          "summary": "O governo propôs retirar R$ 1 bilhão do Farmácia Popular e R$ 2 bilhões da reserva do Pé-de-Meia Universitário no Orçamento de 2027."
         },
         {
-          "title": "Trade: Wars, tariffs, unilateral actions threaten global stability, warns Lula",
-          "url": "https://twn.my/title2/finance/2026/fi261201.htm",
-          "source": "twn.my",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
+          "title": "Presidente Lula sanciona Projeto de Lei que institucionaliza a Força Nacional do SUS nesta quinta-feira (17/12), em Brasília",
+          "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-sanciona-projeto-de-lei-que-institucionaliza-a-forca-nacional-do-sus-nesta-quinta-feira-17-12-em-brasilia",
+          "source": "www.gov.br",
+          "theme": "Saúde",
+          "sentiment": 1,
           "weight": 1,
-          "summary": "Lula alertou que guerras, tarifas e ações unilaterais ameaçam a estabilidade do comércio global."
+          "summary": "O Planalto anunciou que Lula sancionará em 17 de dezembro o projeto que institucionaliza a Força Nacional do SUS."
         },
         {
-          "title": "Déficit do BRB pode chegar a R$ 30 bilhões e dificulta transferência à União",
-          "url": "https://www.issoebrasil.com.br/2026/12/deficit-do-brb-pode-chegar-r-30-bilhoes.html",
-          "source": "www.issoebrasil.com.br",
+          "title": "Senate Rejects Government, Maintains Tax Credits for Charities",
+          "url": "https://www.nexa.plus/en/news/17-12-2026/senate-rejects-government-maintains-tax-credits-for-charities",
+          "source": "www.nexa.plus",
           "theme": "Economia",
           "sentiment": -1,
           "weight": 1,
-          "summary": "O déficit do BRB pode chegar a R$ 30 bilhões e dificultar sua transferência à União, enquanto Fazenda, GDF, Banco Central e FGC discutem alternativas."
+          "summary": "O Senado manteve a imunidade tributária de entidades filantrópicas, como Santas Casas e Apaes, em derrota legislativa para o governo."
         },
         {
-          "title": "Hidden banking giveaway buried in Brazil's digital-tax bill threatens fiscal credibility.",
-          "url": "https://www.24econews.com/brazil/2026-12-16",
-          "source": "www.24econews.com",
-          "theme": "Economia",
+          "title": "Petrobras Export Margins Squeezed by Extended 12% Oil Tax",
+          "url": "https://brznews.com/article/politics-petrobras-export-margins-squeezed-by-extended-12-oil-tax",
+          "source": "brznews.com",
+          "theme": "Infraestrutura e energia",
           "sentiment": -1,
           "weight": 1,
-          "summary": "Uma análise critica um benefício oculto aos bancos incluído no projeto do imposto digital, apontando risco para a credibilidade fiscal."
+          "summary": "O governo prorrogou por dois meses o imposto de 12% sobre exportações de petróleo bruto, pressionando as margens da Petrobras."
         },
         {
-          "title": "Brazil's Government Holds Back Its Supersalaries Bill as the Top Court Asks for Talks First",
-          "url": "https://www.567politics.com/news/brazil-supersalarios-bill-delayed-alckmin-motta-alcolumbre-fachin-prior-dialogue-penduricalhos-december-2026",
-          "source": "www.567politics.com",
+          "title": "Senate Approves Desenrola 3.0 Bill Including MEI Provisions",
+          "url": "https://www.nexa.plus/en/news/17-12-2026/senate-approves-desenrola-3-0-bill-including-mei-provisions",
+          "source": "www.nexa.plus",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O Senado aprovou o Desenrola 3.0, originado de medida provisória, incluindo dispositivos voltados aos microempreendedores individuais."
+        },
+        {
+          "title": "Andrade Assis - Advogado",
+          "url": "https://andradeassis.jur.adv.br/detalhe_noticia/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula",
+          "source": "andradeassis.jur.adv.br",
           "theme": "Política e instituições",
           "sentiment": -1,
           "weight": 1,
-          "summary": "O governo segurou o projeto contra os supersalários no funcionalismo após o STF pedir conversas prévias sobre a proposta."
+          "summary": "O ministro Flávio Dino, do STF, deu cinco dias para o governo federal explicar as regras do decreto de Lula sobre a escala 6x1."
         },
         {
-          "title": "Brazil Committee Clears Lula's Desenrola 3.0 Debt Plan with Fuel Fines and Gas and Housing Riders Attached",
-          "url": "https://www.567politics.com/news/brazil-desenrola-3-mp-1393-committee-approves-cid-gomes-fuel-fines-gas-do-povo-2031-inss-portability-december-2026",
-          "source": "www.567politics.com",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Uma comissão do Congresso aprovou a medida provisória do Desenrola 3.0, com acréscimos relativos a multas de combustíveis, gás e habitação."
-        },
-        {
-          "title": "Brazil Promulgates Constitutional Amendment 143 on Fiscal Adjustment | Real Spending Growth Capped at 1.8% When Debt Rises as a Share of GDP. The Chamber Passed It 362–121, and Corporate Campaign Donations Are Allowed Again",
-          "url": "https://camino-libre.jp/articles/en/latam-brazil-ec143-ajuste-fiscal-2026",
-          "source": "camino-libre.jp",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "A PEC 26/2026 de ajuste fiscal foi promulgada como Emenda Constitucional 143, limitando o crescimento real dos gastos a 1,8% quando a dívida sobe em relação ao PIB e permitindo novamente doações empresariais a campanhas."
-        },
-        {
-          "title": "Governo destina R$ 552 milhões extras para reforçar a segurança pública nos estados",
-          "url": "https://centroestenews.com.br/governo-destina-r-552-milhoes-extras-para-reforcar-a-seguranca-publica-nos-estados/",
-          "source": "centroestenews.com.br",
+          "title": "Guardas Municipais recebem 286 novas viaturas, além de armas de menor potencial ofensivo, para reforçar o policiamento preventivo em todo o País",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/guardas-municipais-recebem-286-novas-viaturas-alem-de-armas-de-menor-potencial-ofensivo-para-reforcar-o-policiamento-preventivo-em-todo-o-pais",
+          "source": "www.gov.br",
           "theme": "Segurança pública",
           "sentiment": 1,
           "weight": 1,
-          "summary": "O governo federal destinou R$ 552 milhões adicionais para reforçar a segurança pública nos 26 estados e no Distrito Federal."
+          "summary": "Guardas municipais receberam 286 novas viaturas e armas de menor potencial ofensivo para reforçar o policiamento preventivo no país."
         },
         {
-          "title": "Governo Lula: Trabuco na Fazenda, Alckmin na Segurança",
-          "url": "https://www.bexus.info/20261214-news-1368-pt/",
-          "source": "www.bexus.info",
+          "title": "Dados apontam queda de 51,9% nos roubos de cargas no RJ",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/dados-apontam-queda-de-51-9-nos-roubos-de-cargas-no-rj",
+          "source": "www.gov.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Dados do Ministério da Justiça apontaram queda de 51,9% nos roubos de cargas no Rio de Janeiro após ação integrada com o governo estadual."
+        },
+        {
+          "title": "Brazil: Decree authorizes 950 federal appointments",
+          "url": "https://www.lexvira.com/en/pulse/brazil-decree-authorizes-950-federal-appointments",
+          "source": "www.lexvira.com",
           "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Luiz Carlos Trabuco é apontado para o Ministério da Fazenda e Geraldo Alckmin para comandar a nova pasta da Segurança Pública."
+          "weight": 0.5,
+          "summary": "Decreto federal autorizou 950 nomeações de aprovados em concursos públicos que estavam fora dos limites originais de vagas."
         },
         {
-          "title": "Ministério da Segurança Pública: Alckmin anuncia a criação de uma secretaria especial para combater feminicídios e crimes de ódio",
-          "url": "https://www.orbsignal.com/article/ministrio-da-segurana-pblica-alckmin-anuncia-a-criao-de-uma-secretaria-especial--2767551",
-          "source": "www.orbsignal.com",
+          "title": "Governo Federal destina mais de R$ 4 milhões em drones e tecnologia antidrone para reforçar a segurança pública da Bahia",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-destina-mais-de-r-4-milhoes-em-drones-e-tecnologia-antidrone-para-reforcar-a-seguranca-publica-da-bahia-1",
+          "source": "www.gov.br",
           "theme": "Segurança pública",
           "sentiment": 1,
-          "weight": 1,
-          "summary": "Alckmin anunciou a criação de uma secretaria especial no Ministério da Segurança Pública para combater feminicídios e crimes de ódio."
+          "weight": 0.5,
+          "summary": "O governo federal destinou mais de R$ 4 milhões em drones e tecnologia antidrone para a segurança pública da Bahia."
         },
         {
-          "title": "Ministérios da Educação e da Saúde divulgam os resultados do Enamed 2026",
-          "url": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/avisos-de-pauta/ministerios-da-educacao-e-da-saude-divulgam-os-resultados-do-enamed-2026",
+          "title": "Governo Federal combate incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-combate-incendios-florestais-na-amazonia-com-recursos-do-fundo-nacional-de-seguranca-publica",
+          "source": "www.gov.br",
+          "theme": "Meio ambiente e clima",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "O governo federal anunciou ações de combate a incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública."
+        },
+        {
+          "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
+          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
           "source": "www.gov.br",
           "theme": "Educação",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Os ministérios da Educação e da Saúde divulgaram os resultados do Enamed 2026 sobre a qualidade da formação médica no país."
-        },
-        {
-          "title": "Brazil's Betting Ban Left Off Government's Final 2026 Vote List",
-          "url": "https://igaming-times.com/news/regulatory/brazil-betting-ban-left-off-congress-final-2026-priorities",
-          "source": "igaming-times.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "A medida sobre a proibição das apostas ficou fora da pauta final de votações do governo no Congresso em 2026."
-        },
-        {
-          "title": "Responsabilidade fiscal e compromisso social marcam política econômica do governo Lula",
-          "url": "https://ptnosenado.org.br/responsabilidade-fiscal-e-compromisso-social-marcam-politica-economica-do-governo-lula/",
-          "source": "ptnosenado.org.br",
-          "theme": "Economia",
           "sentiment": 1,
           "weight": 0.5,
-          "summary": "Uma matéria favorável destaca crescimento econômico, geração de empregos, aumento da renda e responsabilidade fiscal como marcas da política econômica do governo Lula."
+          "summary": "Estudantes de Medicina bolsistas do Prouni alcançaram 89% de proficiência no Enamed 2026, com desempenho também acima da média entre cotistas."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-16T14:59:08.058Z"
+  "updatedAt": "2026-12-17T03:04:02.929882Z"
 }
