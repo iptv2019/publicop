@@ -713,7 +713,193 @@
           "summary": "Estudantes de Medicina bolsistas do Prouni alcançaram 89% de proficiência no Enamed 2026, com desempenho também acima da média entre cotistas."
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "balance": -0.4,
+      "stories": [
+        {
+          "title": "Brazil's 2027 budget vote postponed to Thursday: R$57.5 billion in earmarks",
+          "url": "https://weldescampos.com/en/blog/brazil-s-2027-budget-vote-postponed-to-thursday-r-57-5-billion-in-earmarks",
+          "source": "weldescampos.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 2,
+          "summary": "A votação do Orçamento de 2027 foi adiada para quinta-feira, com previsão de até R$ 57,5 bilhões em emendas parlamentares."
+        },
+        {
+          "title": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula confirmou Márcio Elias Rosa como ministro da Defesa em seu quarto mandato."
+        },
+        {
+          "title": "Lula 4: veja os ministros já anunciados e nomes cotados para novo governo",
+          "url": "https://blinknews.org/pt/news/lula-4-veja-os-ministros-ja-anunciados-e-nomes-cotados-para-novo-governo",
+          "source": "blinknews.org",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Matéria reúne os ministros já anunciados e os nomes cotados para compor o quarto governo Lula."
+        },
+        {
+          "title": "Fato no Ar",
+          "url": "https://fatonoar.com.br/2026/12/17/com-padilha-lula-retomara-anuncios-com-as-posicoes-do-pt-na-esplanada/",
+          "source": "fatonoar.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula anunciou a permanência de Padilha no Ministério da Saúde no novo mandato."
+        },
+        {
+          "title": "Brazil Congress sends Desenrola debt plan to Lula after overnight vote",
+          "url": "https://www.monoscoops.com/story/brazil-desenrola-debt-renegotiation-congress-lula-143e4932/",
+          "source": "www.monoscoops.com",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "A Câmara rejeitou alterações do Senado ao Desenrola 3.0 em votação durante a madrugada e enviou o plano de renegociação de dívidas para Lula."
+        },
+        {
+          "title": "Lei que eleva imposto sobre bancos e taxa big techs é sancionada, diz Planalto",
+          "url": "https://www.reuters.com/pt/economia/3U2MS3OFTJKP5DVTOWSN473LJY-2026-12-16/",
+          "source": "www.reuters.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Geraldo Alckmin sancionou a lei que eleva impostos sobre bancos, taxa grandes plataformas digitais e retira isenções de alguns títulos de dívida."
+        },
+        {
+          "title": "Banco Central reduz projeção do PIB de 2027 para 0,7%",
+          "url": "http://news.henriquehoinacki.dev/politica/236761-banco-central-reduz-projecao-do-pib-de-2027-para-0-7",
+          "source": "news.henriquehoinacki.dev",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O Banco Central reduziu para 0,7% sua projeção de crescimento do PIB em 2027."
+        },
+        {
+          "title": "Governo deve priorizar segurança pública, incluir municípios e fazer parceria com Ministério da Defesa, diz Alckmin",
+          "url": "https://newsaly.com/article/b18d4717-82aa-4909-aa08-d2117b1a4a37/governo-deve-priorizar-seguran-a-p-blica-incluir-munic-pios-e-fazer-parceria-com-minist-rio-da-defesa-diz-alckmin",
+          "source": "newsaly.com",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Alckmin afirmou que o governo federal deve priorizar a segurança pública, incluir os municípios e atuar em parceria com o Ministério da Defesa."
+        },
+        {
+          "title": "Lula sanciona lei que torna permanente a Força Nacional do SUS",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-sanciona-lei-que-torna-permanente-forca-nacional-do-sus.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Saúde",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula sancionou a lei que torna permanente a Força Nacional do SUS."
+        },
+        {
+          "title": "De volta do G20, Lula aposta na escala 5x2 e articula novo governo antes do recesso",
+          "url": "https://www.cm.com.br/politica/2026/12/344339-de-volta-do-g20-lula-aposta-na-escala-5x2-e-articula-novo-governo-antes-do-recesso.html",
+          "source": "www.cm.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "De volta do G20, Lula aposta na escala 5x2 e articula a formação do novo governo antes do recesso do Congresso."
+        },
+        {
+          "title": "Brazil's government pushes seven priority bills,… | AI News",
+          "url": "https://theworldofai.org/ai-news/918006c3/",
+          "source": "theworldofai.org",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O governo apresentou sete projetos prioritários, incluindo a regulação da inteligência artificial, para votação antes do recesso de dezembro."
+        },
+        {
+          "title": "Single Bids Submitted for Railway and Airport Concession Auctions",
+          "url": "https://www.nexa.plus/en/news/16-12-2026/single-bids-submitted-for-railway-and-airport-concession-auctions",
+          "source": "www.nexa.plus",
+          "theme": "Infraestrutura e energia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Os leilões da ferrovia Minas-Rio e do Aeroporto de Brasília receberam apenas uma proposta cada."
+        },
+        {
+          "title": "Fiscal Adjustment PEC: the government's right not to pay what it owes",
+          "url": "https://veramundi.com/historia/53e4a1b397c16d32?lang=en",
+          "source": "veramundi.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Texto crítico questiona a PEC do Ajuste Fiscal ao apresentá-la como um direito do governo de não pagar o que deve."
+        },
+        {
+          "title": "Brasil em 2027: o ajuste fiscal e o impacto sobre a população mais vulnerável",
+          "url": "https://portalnovocontexto.com.br/brasil-em-2027-o-ajuste-fiscal-e-o-impacto-sobre-a-populacao-mais-vulneravel/",
+          "source": "portalnovocontexto.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Análise alerta para o impacto de cortes bilionários do ajuste fiscal de 2027 sobre a população mais vulnerável, incluindo saúde e educação."
+        },
+        {
+          "title": "Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
+          "url": "https://pt.org.br/governo-lula-desmente-cortes-no-farmacia-popular-e-no-pe-de-meia/",
+          "source": "pt.org.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo negou cortes no Farmácia Popular e no Pé-de-Meia e atribuiu as alegações a desinformação."
+        },
+        {
+          "title": "Guardas Municipais recebem 286 novas viaturas, além de armas de menor potencial ofensivo, para reforçar o policiamento preventivo em todo o País",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/guardas-municipais-recebem-286-novas-viaturas-alem-de-armas-de-menor-potencial-ofensivo-para-reforcar-o-policiamento-preventivo-em-todo-o-pais",
+          "source": "www.gov.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Guardas municipais receberam 286 novas viaturas e armas de menor potencial ofensivo para reforçar o policiamento preventivo."
+        },
+        {
+          "title": "Ministério das Mulheres lança 4º Plano Nacional de Políticas para as Mulheres nesta quinta-feira (17)",
+          "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/noticias/2026/dezembro/ministerio-das-mulheres-lanca-4o-plano-nacional-de-politicas-para-as-mulheres-nesta-quinta-feira-17",
+          "source": "www.gov.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "O Ministério das Mulheres lança o quarto Plano Nacional de Políticas para as Mulheres, com prioridades para a área."
+        },
+        {
+          "title": "Vice-presidente Geraldo Alckmin participa da entrega de novos armamentos à PRF",
+          "url": "https://www.gov.br/prf/pt-br/noticias/nacionais/2026/dezembro/vice-presidente-geraldo-alckmin-participa-da-entrega-de-novos-armamentos-a-prf",
+          "source": "www.gov.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "Alckmin participou da entrega de novos armamentos à Polícia Rodoviária Federal."
+        },
+        {
+          "title": "Brazil vetoes bill restricting changes to Bible texts",
+          "url": "https://wo.news/en/story/2026/12/brazil-vetoes-bill-restricting-changes-to-bible-texts-1017d6089a49/",
+          "source": "wo.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O governo vetou projeto que restringia alterações em textos bíblicos, alegando inconstitucionalidade e contrariedade ao interesse público."
+        },
+        {
+          "title": "Ministérios da Justiça e Segurança devem dividir o mesmo prédio",
+          "url": "https://portaldasradios.com.br/noticias/ministerios-da-justica-e-seguranca-devem-dividir-o-mesmo-predio-1797499612685-583",
+          "source": "portaldasradios.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Os ministérios da Justiça e da Segurança Pública devem ocupar áreas distintas do mesmo prédio."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-17T03:04:02.929882Z"
+  "updatedAt": "2026-12-17T15:08:28.109040Z"
 }
