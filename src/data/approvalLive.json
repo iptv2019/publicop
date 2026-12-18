@@ -854,7 +854,175 @@
           "summary": "O governo federal lançou o Parlatório Inteligente, com investimento de R$ 10,1 milhões para combater o crime organizado."
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "balance": -2.2,
+      "stories": [
+        {
+          "title": "Na última sessão do ano, Congresso derruba 18 vetos de Lula e restabelece reajustes de servidores",
+          "url": "https://www.cachorraotv.com.br/post/na-%C3%BAltima-sess%C3%A3o-do-ano-congresso-derruba-18-vetos-de-lula-e-restabelece-reajustes-de-servidores",
+          "source": "www.cachorraotv.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 2,
+          "summary": "Na última sessão do ano, o Congresso derrubou 18 vetos de Lula e restabeleceu reajustes de servidores."
+        },
+        {
+          "title": "Brazil's Congress approves 2027 budget with R$ 68,7 billion for amendments",
+          "url": "https://kettlenews.com/news/2026/12/18/brazils-congress-approves-2027-budget-with-r-68-7-billion-for-amendments",
+          "source": "kettlenews.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 2,
+          "summary": "O Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões destinados a emendas parlamentares."
+        },
+        {
+          "title": "Lula confirma novos ministros e condiciona divisão de pastas ao apoio no Congresso",
+          "url": "https://www.cm.com.br/politica/2026/12/344760-lula-confirma-novos-ministros-e-condiciona-divisao-de-pastas-ao-apoio-no-congresso.html",
+          "source": "www.cm.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula confirmou novos ministros, como Alexandre Padilha na Saúde e Elias Rosa na Defesa, condicionando a divisão de pastas ao apoio no Congresso."
+        },
+        {
+          "title": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm",
+          "source": "economia.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O Orçamento fixou o salário mínimo de 2027 em R$ 1.743, com reflexos sobre benefícios do INSS e o abono salarial."
+        },
+        {
+          "title": "Brazil’s 2026 primary deficit seen at R$50–60 billion",
+          "url": "https://www.macroherald.com/brazils-2026-primary-deficit-seen-at-r50-60-billion/",
+          "source": "www.macroherald.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O governo federal deve fechar 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhões, segundo o Ministério da Fazenda."
+        },
+        {
+          "title": "MORADIAS EM SÃO BERNARDO DO CAMPO SERÃO ENTREGUES POR LULA",
+          "url": "https://jbr.jor.br/moradias-em-sao-bernardo-do-campo-serao-entregues-por-lula/",
+          "source": "jbr.jor.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula participou da entrega de 196 unidades habitacionais do programa Periferia Viva em São Bernardo do Campo."
+        },
+        {
+          "title": "Lula participa da ExpoCatadores e mantém tradição de Natal iniciada em 2003",
+          "url": "https://revistanortedigital.com.br/18/12/2026/lula-participa-da-expocatadores-e-mantem-tradicao-de-natal-iniciada-em-2003/",
+          "source": "revistanortedigital.com.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula participou da ExpoCatadores, mantendo uma tradição de Natal iniciada em 2003, além de cumprir agenda habitacional e partidária."
+        },
+        {
+          "title": "Brazil's government pushes seven priority bills,… | AI News",
+          "url": "https://theworldofai.org/ai-news/918006c3/",
+          "source": "theworldofai.org",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O governo federal impulsionou sete projetos prioritários, incluindo a regulação da inteligência artificial, antes do recesso de dezembro."
+        },
+        {
+          "title": "STF soma 7 votos contra pautas-bomba e decide até hoje",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/stf-soma-7-votos-contra-pautas-bomba-decide-hoje",
+          "source": "tvsimbrasil.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O STF somou sete votos a favor de uma súmula que proíbe leis criadoras de gasto obrigatório ou de renúncia de receita."
+        },
+        {
+          "title": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+          "url": "https://fronteiraeconomica.com.br/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
+          "source": "fronteiraeconomica.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O STF formou maioria para manter o início da reforma tributária em 1º de janeiro."
+        },
+        {
+          "title": "A conta da governabilidade no quarto governo Lula - Notícias | DataPolicy",
+          "url": "https://noticias.datapolicy.co/destaques/a-conta-da-governabilidade-no-quarto-governo-lula/",
+          "source": "noticias.datapolicy.co",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Análise avaliou o custo e o método de negociação da governabilidade no quarto governo Lula a partir das votações da semana em Brasília."
+        },
+        {
+          "title": "Congresso derruba veto de Lula e flexibiliza regras para aquisição de armas por agentes de segurança",
+          "url": "https://tribunadatarde.com.br/congresso-derruba-veto-de-lula-e-flexibiliza-regras-para-aquisicao-de-armas-por-agentes-de-seguranca/",
+          "source": "tribunadatarde.com.br",
+          "theme": "Segurança pública",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O Congresso derrubou parte de um veto de Lula e flexibilizou as regras de aquisição de armas por agentes de segurança."
+        },
+        {
+          "title": "Lula 4: Alckmin, o vice que leva o currículo de São Paulo para a Segurança Pública",
+          "url": "https://kdbnoticias.com.br/noticia/lula-4-alckmin-seguranca-publica-221161",
+          "source": "kdbnoticias.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Perfil apresentou Alckmin à frente da nova pasta da Segurança Pública, levando sua experiência de São Paulo para o cargo."
+        },
+        {
+          "title": "Ao lado de Alckmin, Andrei diz que PF recebe 'muitos ataques' e vive 'momento singular' com Ministério da Segurança Pública",
+          "url": "https://otterpie.com/pt/story/3571840",
+          "source": "otterpie.com",
+          "theme": "Segurança pública",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Ao lado de Alckmin, o diretor-geral da Polícia Federal, Andrei Rodrigues, afirmou que a corporação sofre muitos ataques e vive um momento singular com o novo ministério."
+        },
+        {
+          "title": "PT Ceará  – Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
+          "url": "https://ptceara.org.br/noticias/governo-lula-desmente-cortes-no-farmacia-popular-e-no-pe-de-meia/",
+          "source": "ptceara.org.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo Lula desmentiu cortes no Farmácia Popular e no Pé-de-Meia, e o Planejamento confirmou R$ 1,5 bilhão a mais para os programas."
+        },
+        {
+          "title": "Quando é a diplomação e posse de Lula? Entenda os próximos passos",
+          "url": "https://www.theinsider.com.br/eleicoes2026/quando-e-a-diplomacao-e-posse-de-lula-entenda-os-proximos-passos",
+          "source": "www.theinsider.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A diplomação de Lula estava prevista para ocorrer até 18 de dezembro, prazo final da Justiça Eleitoral, antes da posse do novo mandato."
+        },
+        {
+          "title": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
+          "url": "https://www.falabrasilnews.com.br/noticia/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-3",
+          "source": "www.falabrasilnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A agenda de Lula na sexta-feira incluiu a ExpoCatadores, a entrega de moradias do Minha Casa, Minha Vida e um ato de filiação ao PT."
+        },
+        {
+          "title": "Ministério da Segurança Pública: o que muda",
+          "url": "https://smargiassi.com.br/blog/ministerio-da-seguranca-publica-o-que-muda/",
+          "source": "smargiassi.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Matéria explicou o que muda com o Ministério da Segurança Pública, criado por medida provisória no início de dezembro de 2026."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-18T03:03:44.025569Z"
+  "updatedAt": "2026-12-18T15:01:30.282197Z"
 }
