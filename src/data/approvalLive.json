@@ -716,16 +716,70 @@
     },
     {
       "date": "2026-12-17",
-      "balance": -0.4,
+      "balance": -1.9,
       "stories": [
         {
-          "title": "Brazil's 2027 budget vote postponed to Thursday: R$57.5 billion in earmarks",
-          "url": "https://weldescampos.com/en/blog/brazil-s-2027-budget-vote-postponed-to-thursday-r-57-5-billion-in-earmarks",
-          "source": "weldescampos.com",
+          "title": "Congresso ignora ajuste e aprova Orçamento com valor recorde para emendas",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-orcamento-2027.ghtm",
+          "source": "economia.uol.com.br",
           "theme": "Economia",
           "sentiment": -1,
           "weight": 2,
-          "summary": "A votação do Orçamento de 2027 foi adiada para quinta-feira, com previsão de até R$ 57,5 bilhões em emendas parlamentares."
+          "summary": "O Congresso aprovou o Orçamento de 2027 com recorde de R$ 68,7 bilhões para emendas, ignorando o ajuste fiscal."
+        },
+        {
+          "title": "Lula afirma que ministérios do quarto mandato estão 99% definidos e confirma Padilha na Saúde",
+          "url": "https://ncnews.com.br/2026/12/17/lula-afirma-que-ministerios/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula afirmou que os ministérios do quarto mandato estão 99% definidos e confirmou Alexandre Padilha na Saúde."
+        },
+        {
+          "title": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+          "url": "https://www.contaimpostos.com.br/noticias/2026-12-17-ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026-9d2bff",
+          "source": "www.contaimpostos.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O ministro da Fazenda previu déficit de até R$ 60 bilhões nas contas públicas de 2026."
+        },
+        {
+          "title": "Brazil: Congress overturns Lula vetoes, restoring pay raises for court and Senate staff",
+          "url": "https://smartseithi.com/news/2026-12-17/brazil-congress-overturns-vetoes-pay/",
+          "source": "smartseithi.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O Congresso derrubou vetos de Lula e restabeleceu reajustes salariais de servidores do Judiciário e do Senado."
+        },
+        {
+          "title": "Congresso aprova LDO de 2027 com meta de superávit de R$ 73 bilhões",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm",
+          "source": "economia.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O Congresso aprovou a LDO de 2027 com meta de superávit de R$ 73 bilhões."
+        },
+        {
+          "title": "Lula brings Mexico and Canada together at Trump’s G20 summit | CDS News",
+          "url": "https://cdsnews.com/article/lula-uses-g20-summit-to-rally-mexico-and-canada-against-tariff-pressures-607109/",
+          "source": "cdsnews.com",
+          "theme": "Relações exteriores",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula articulou com México e Canadá uma reação conjunta às pressões tarifárias durante a cúpula do G20."
+        },
+        {
+          "title": "Lula destaca papel das Forças Armadas na defesa da democracia",
+          "url": "https://agoradiario.com.br/noticia/37153/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
+          "source": "agoradiario.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Em cerimônia em Brasília, Lula destacou o papel das Forças Armadas na defesa da democracia."
         },
         {
           "title": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
@@ -733,173 +787,74 @@
           "source": "noticias.uol.com.br",
           "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula confirmou Márcio Elias Rosa como ministro da Defesa em seu quarto mandato."
+          "weight": 1,
+          "summary": "O governo anunciou Márcio Elias Rosa como ministro da Defesa no quarto mandato de Lula."
         },
         {
-          "title": "Lula 4: veja os ministros já anunciados e nomes cotados para novo governo",
-          "url": "https://blinknews.org/pt/news/lula-4-veja-os-ministros-ja-anunciados-e-nomes-cotados-para-novo-governo",
-          "source": "blinknews.org",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Matéria reúne os ministros já anunciados e os nomes cotados para compor o quarto governo Lula."
-        },
-        {
-          "title": "Fato no Ar",
-          "url": "https://fatonoar.com.br/2026/12/17/com-padilha-lula-retomara-anuncios-com-as-posicoes-do-pt-na-esplanada/",
-          "source": "fatonoar.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula anunciou a permanência de Padilha no Ministério da Saúde no novo mandato."
-        },
-        {
-          "title": "Brazil Congress sends Desenrola debt plan to Lula after overnight vote",
-          "url": "https://www.monoscoops.com/story/brazil-desenrola-debt-renegotiation-congress-lula-143e4932/",
-          "source": "www.monoscoops.com",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "A Câmara rejeitou alterações do Senado ao Desenrola 3.0 em votação durante a madrugada e enviou o plano de renegociação de dívidas para Lula."
-        },
-        {
-          "title": "Lei que eleva imposto sobre bancos e taxa big techs é sancionada, diz Planalto",
-          "url": "https://www.reuters.com/pt/economia/3U2MS3OFTJKP5DVTOWSN473LJY-2026-12-16/",
-          "source": "www.reuters.com",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Geraldo Alckmin sancionou a lei que eleva impostos sobre bancos, taxa grandes plataformas digitais e retira isenções de alguns títulos de dívida."
-        },
-        {
-          "title": "Banco Central reduz projeção do PIB de 2027 para 0,7%",
-          "url": "http://news.henriquehoinacki.dev/politica/236761-banco-central-reduz-projecao-do-pib-de-2027-para-0-7",
-          "source": "news.henriquehoinacki.dev",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "O Banco Central reduziu para 0,7% sua projeção de crescimento do PIB em 2027."
-        },
-        {
-          "title": "Governo deve priorizar segurança pública, incluir municípios e fazer parceria com Ministério da Defesa, diz Alckmin",
-          "url": "https://newsaly.com/article/b18d4717-82aa-4909-aa08-d2117b1a4a37/governo-deve-priorizar-seguran-a-p-blica-incluir-munic-pios-e-fazer-parceria-com-minist-rio-da-defesa-diz-alckmin",
-          "source": "newsaly.com",
+          "title": "Alckmin urges public security partnerships as PRF remit expands",
+          "url": "https://kettlenews.com/news/2026/12/17/alckmin-calls-for-federal-priority-and-municipal-role-in-public-security",
+          "source": "kettlenews.com",
           "theme": "Segurança pública",
           "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Alckmin afirmou que o governo federal deve priorizar a segurança pública, incluir os municípios e atuar em parceria com o Ministério da Defesa."
+          "weight": 1,
+          "summary": "Alckmin defendeu parcerias de segurança pública com liderança federal, participação dos municípios e apoio da Defesa, em meio à ampliação das atribuições da PRF."
         },
         {
-          "title": "Lula sanciona lei que torna permanente a Força Nacional do SUS",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-sanciona-lei-que-torna-permanente-forca-nacional-do-sus.ghtm",
+          "title": "Brazil enacts digital platform tax and raises bank levy",
+          "url": "https://wo.news/en/story/2026/12/brazil-enacts-digital-platform-tax-and-raises-bank-levy-aa2aed03e40a/",
+          "source": "wo.news",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O Brasil instituiu imposto de até 5% sobre receitas de plataformas digitais e elevou a tributação sobre bancos."
+        },
+        {
+          "title": "GDF fecha acordo com Fazenda para manter BRB público, diz governadora",
+          "url": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/17/brb-continua-banco-publico-e-gdf-fecha-acordo-com-fazenda-diz-governadora.htm",
+          "source": "noticias.uol.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A governadora do Distrito Federal afirmou ter fechado acordo com o Ministério da Fazenda para manter o BRB público."
+        },
+        {
+          "title": "Governo dá medalha de mérito na saúde a Bela Gil, Claudia Raia e ex-BBBs",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/governo-da-medalha-de-merito-na-saude-a-bela-gil-claudia-raia-e-ex-bbbs.ghtm",
           "source": "noticias.uol.com.br",
           "theme": "Saúde",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula sancionou a lei que torna permanente a Força Nacional do SUS."
-        },
-        {
-          "title": "De volta do G20, Lula aposta na escala 5x2 e articula novo governo antes do recesso",
-          "url": "https://www.cm.com.br/politica/2026/12/344339-de-volta-do-g20-lula-aposta-na-escala-5x2-e-articula-novo-governo-antes-do-recesso.html",
-          "source": "www.cm.com.br",
-          "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "De volta do G20, Lula aposta na escala 5x2 e articula a formação do novo governo antes do recesso do Congresso."
-        },
-        {
-          "title": "Brazil's government pushes seven priority bills,… | AI News",
-          "url": "https://theworldofai.org/ai-news/918006c3/",
-          "source": "theworldofai.org",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O governo apresentou sete projetos prioritários, incluindo a regulação da inteligência artificial, para votação antes do recesso de dezembro."
-        },
-        {
-          "title": "Single Bids Submitted for Railway and Airport Concession Auctions",
-          "url": "https://www.nexa.plus/en/news/16-12-2026/single-bids-submitted-for-railway-and-airport-concession-auctions",
-          "source": "www.nexa.plus",
-          "theme": "Infraestrutura e energia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Os leilões da ferrovia Minas-Rio e do Aeroporto de Brasília receberam apenas uma proposta cada."
-        },
-        {
-          "title": "Fiscal Adjustment PEC: the government's right not to pay what it owes",
-          "url": "https://veramundi.com/historia/53e4a1b397c16d32?lang=en",
-          "source": "veramundi.com",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Texto crítico questiona a PEC do Ajuste Fiscal ao apresentá-la como um direito do governo de não pagar o que deve."
-        },
-        {
-          "title": "Brasil em 2027: o ajuste fiscal e o impacto sobre a população mais vulnerável",
-          "url": "https://portalnovocontexto.com.br/brasil-em-2027-o-ajuste-fiscal-e-o-impacto-sobre-a-populacao-mais-vulneravel/",
-          "source": "portalnovocontexto.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Análise alerta para o impacto de cortes bilionários do ajuste fiscal de 2027 sobre a população mais vulnerável, incluindo saúde e educação."
-        },
-        {
-          "title": "Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
-          "url": "https://pt.org.br/governo-lula-desmente-cortes-no-farmacia-popular-e-no-pe-de-meia/",
-          "source": "pt.org.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "O governo negou cortes no Farmácia Popular e no Pé-de-Meia e atribuiu as alegações a desinformação."
-        },
-        {
-          "title": "Guardas Municipais recebem 286 novas viaturas, além de armas de menor potencial ofensivo, para reforçar o policiamento preventivo em todo o País",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/guardas-municipais-recebem-286-novas-viaturas-alem-de-armas-de-menor-potencial-ofensivo-para-reforcar-o-policiamento-preventivo-em-todo-o-pais",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Guardas municipais receberam 286 novas viaturas e armas de menor potencial ofensivo para reforçar o policiamento preventivo."
-        },
-        {
-          "title": "Ministério das Mulheres lança 4º Plano Nacional de Políticas para as Mulheres nesta quinta-feira (17)",
-          "url": "https://www.gov.br/mulheres/pt-br/central-de-conteudos/noticias/2026/dezembro/ministerio-das-mulheres-lanca-4o-plano-nacional-de-politicas-para-as-mulheres-nesta-quinta-feira-17",
-          "source": "www.gov.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
           "weight": 0.5,
-          "summary": "O Ministério das Mulheres lança o quarto Plano Nacional de Políticas para as Mulheres, com prioridades para a área."
+          "summary": "O governo federal condecorou artistas como Gilberto Gil, Bela Gil e Cláudia Raia e ex-BBBs com medalha de mérito na saúde."
         },
         {
-          "title": "Vice-presidente Geraldo Alckmin participa da entrega de novos armamentos à PRF",
-          "url": "https://www.gov.br/prf/pt-br/noticias/nacionais/2026/dezembro/vice-presidente-geraldo-alckmin-participa-da-entrega-de-novos-armamentos-a-prf",
+          "title": "Lula diz ter recusado convite de Harvard e ironiza Ciro: 'Veja como voltou'",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-relembra-convite-de-harvard-e-ironiza-ciro-veja-como-voltou.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Lula disse ter recusado um convite de Harvard em 1998 e ironizou Ciro Gomes ao comentar o episódio."
+        },
+        {
+          "title": "PRF realiza maior entrega de armamento de sua história e investe R$ 12,7 milhões na modernização do efetivo",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/prf-realiza-maior-entrega-de-armamento-de-sua-historia-e-investe-r-12-7-milhoes-na-modernizacao-do-efetivo",
           "source": "www.gov.br",
           "theme": "Segurança pública",
           "sentiment": 1,
           "weight": 0.5,
-          "summary": "Alckmin participou da entrega de novos armamentos à Polícia Rodoviária Federal."
+          "summary": "A PRF realizou a maior entrega de armamento de sua história, com investimento de R$ 12,7 milhões na modernização do efetivo."
         },
         {
-          "title": "Brazil vetoes bill restricting changes to Bible texts",
-          "url": "https://wo.news/en/story/2026/12/brazil-vetoes-bill-restricting-changes-to-bible-texts-1017d6089a49/",
-          "source": "wo.news",
-          "theme": "Política e instituições",
-          "sentiment": 0,
+          "title": "Governo Federal lança Parlatório Inteligente com investimento de R$ 10,1 milhões para combater o crime organizado",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-lanca-parlatorio-inteligente-com-investimento-de-r-10-1-milhoes-para-combater-o-crime-organizado",
+          "source": "www.gov.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
           "weight": 0.5,
-          "summary": "O governo vetou projeto que restringia alterações em textos bíblicos, alegando inconstitucionalidade e contrariedade ao interesse público."
-        },
-        {
-          "title": "Ministérios da Justiça e Segurança devem dividir o mesmo prédio",
-          "url": "https://portaldasradios.com.br/noticias/ministerios-da-justica-e-seguranca-devem-dividir-o-mesmo-predio-1797499612685-583",
-          "source": "portaldasradios.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Os ministérios da Justiça e da Segurança Pública devem ocupar áreas distintas do mesmo prédio."
+          "summary": "O governo federal lançou o Parlatório Inteligente, com investimento de R$ 10,1 milhões para combater o crime organizado."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-17T15:08:28.109040Z"
+  "updatedAt": "2026-12-18T03:03:44.025569Z"
 }
