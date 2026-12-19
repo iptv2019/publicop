@@ -1013,7 +1013,157 @@
           "summary": "Em tom descontraído, Lula cutucou Trump ao dizer que quer uma inteligência artificial que fale português e “faça o L”."
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "balance": -0.8,
+      "stories": [
+        {
+          "title": "Lula chama R$ 68 bilhões em emendas de “quase um assalto”",
+          "url": "https://ncnews.com.br/2026/12/19/lula-critica-68-bilhoes-emendas/",
+          "source": "ncnews.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula criticou duramente o volume recorde de cerca de R$ 68 bilhões em emendas parlamentares no Orçamento de 2027, chamando-o de “quase um assalto”."
+        },
+        {
+          "title": "Lula ainda enfrenta impasses para definir ministérios de 2027; veja os nomes confirmados e cotados",
+          "url": "https://ncnews.com.br/2026/12/19/ministros-lula-2027-confirmados-cotados-impasses/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Lula ainda enfrenta impasses e divergências para definir os ministérios de 2027, entre nomes já confirmados e outros apenas cotados."
+        },
+        {
+          "title": "Fux homologa acordo do BRB com previsão de R$ 3 bilhões",
+          "url": "https://ncnews.com.br/2026/12/19/fux-homologa-acordo-brb-3-bilhoes/",
+          "source": "ncnews.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O ministro Luiz Fux homologou o acordo entre a União e o governo do Distrito Federal para socorrer o BRB, com previsão de R$ 3 bilhões."
+        },
+        {
+          "title": "Lula assina decreto que regulamenta o fim da escala 6x1 e garante dois dias de descanso - Rádio Nova Ribeirão - O Som da Nossa Terra",
+          "url": "https://www.radionovaribeirao.com.br/noticias/lula-assina-decreto-que-regulamenta-o-fim-da-escala-6x1-e-garante-dois-dias-de-descanso/",
+          "source": "www.radionovaribeirao.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Lula assinou decreto que regulamenta o fim da escala 6x1, estabelecendo jornada de até cinco dias de trabalho e dois dias de descanso."
+        },
+        {
+          "title": "'Meu pirão primeiro' do Congresso aumenta risco de estagflação na economia",
+          "url": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/19/meu-pirao-primeiro-do-congresso-dificulta-evitar-estagflacao-na-economia.htm",
+          "source": "economia.uol.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Análise alerta que a atuação do Congresso em defesa de seus próprios interesses aumenta o risco de estagflação na economia em 2027."
+        },
+        {
+          "title": "Brazil: Congress approves 21 measures in a week that weaken fiscal adjustment package",
+          "url": "https://smartseithi.com/news/2026-12-19/brazil-congress-21-measures-fiscal-packa/",
+          "source": "smartseithi.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O Congresso aprovou em uma semana 21 medidas que enfraquecem o pacote de ajuste fiscal do governo."
+        },
+        {
+          "title": "Orçamento de 2027 aprovado: R$ 68,7 bilhões para emendas, mais dinheiro para o Bolsa Família e salário mínimo previsto em R$ 1.741. O que diz cada lado",
+          "url": "https://doisladosdapolitica.com.br/orcamento-2027-aprovado-emendas-68-bilhoes-salario-minimo-bolsa-familia-o-que-diz-cada-lado/",
+          "source": "doisladosdapolitica.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O Orçamento de 2027 aprovado prevê R$ 68,7 bilhões em emendas, mais recursos para o Bolsa Família e salário mínimo estimado em R$ 1.741."
+        },
+        {
+          "title": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
+          "url": "https://businessweek.com.br/2026/12/19/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime/",
+          "source": "businessweek.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Indicado por Lula para comandar o Ministério da Segurança, Geraldo Alckmin prometeu firmeza no combate ao crime organizado."
+        },
+        {
+          "title": "Lula replaces all three military commanders, and Montenegro emerges as the favourite for the Army",
+          "url": "https://ceoone.com.br/en/article/lula-replaces-all-three-military-commanders-and-montenegro-emerges-as-the-favourite-for-the-army",
+          "source": "ceoone.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula deve substituir os comandantes das três Forças Armadas, e Montenegro surge como favorito para comandar o Exército."
+        },
+        {
+          "title": "Lula picks Alencar Santana as government leader in Brazil's lower house",
+          "url": "https://wo.news/en/story/2026/12/lula-picks-alencar-santana-as-government-leader-in-brazil-s-lower-house-3183b7550a96/",
+          "source": "wo.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula escolheu o deputado Alencar Santana como novo líder do governo na Câmara dos Deputados."
+        },
+        {
+          "title": "Brazilian diplomacy under Lula 4.0 with Audo Faleiro",
+          "url": "http://www.HimachalPatrika.com/news/brazilian-diplomacy-under-lula-40-with-audo-faleiro20261219125142/",
+          "source": "www.himachalpatrika.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A nomeação do embaixador Audo Faleiro como novo ministro das Relações Exteriores é analisada no contexto da diplomacia do quarto governo Lula."
+        },
+        {
+          "title": "Brazil's Congress approves 2027 guidelines with R$ 73.22 billion surplus target",
+          "url": "https://wo.news/en/story/2026/12/brazil-s-congress-approves-2027-guidelines-with-r-73-22-billion-surplus-target-9c49294c79ce/",
+          "source": "wo.news",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O Congresso aprovou as diretrizes orçamentárias de 2027 com meta de superávit de R$ 73,22 bilhões e margem de tolerância de R$ 36,61 bilhões."
+        },
+        {
+          "title": "Lula compara orçamento a gastos domésticos e defende ajuste",
+          "url": "https://quenty.com.br/resumo/18-dezembro-2026/lula-defende-ajuste-fiscal-e-compara-orcamento-publico-as-contas-domesticas",
+          "source": "quenty.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula comparou o Orçamento público aos gastos domésticos e defendeu o controle das contas para viabilizar o ajuste fiscal."
+        },
+        {
+          "title": "Lula postpones Supreme Court nomination to 2027 amid political impasses",
+          "url": "https://pensemercado.com/en/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
+          "source": "pensemercado.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Lula adiou para 2027 a indicação de um novo ministro do Supremo Tribunal Federal em meio a impasses políticos."
+        },
+        {
+          "title": "Brazil's Congress restores two 8% pay rises for court and prosecution staff",
+          "url": "https://wo.news/en/story/2026/12/brazil-s-congress-restores-two-8-pay-rises-for-court-and-prosecution-staff-72d25475b356/",
+          "source": "wo.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O Congresso restaurou dois reajustes de 8% para servidores do Judiciário e do Ministério Público."
+        },
+        {
+          "title": "Rede privativa do governo é avaliada para integrar cinco forças de segurança na posse e em novo ministério",
+          "url": "https://hogrid.com/blog/tecnologia/rede-privativa-governo-avaliada-posse-cinco-forcas-seguranca",
+          "source": "hogrid.com",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O governo federal avalia usar uma rede privativa de comunicação para integrar cinco forças de segurança na posse presidencial e no novo ministério da área."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-19T03:11:09.403369Z"
+  "updatedAt": "2026-12-19T15:01:26.898010Z"
 }
