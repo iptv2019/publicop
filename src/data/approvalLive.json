@@ -857,34 +857,61 @@
     },
     {
       "date": "2026-12-18",
-      "balance": -2.2,
+      "balance": 0.5,
       "stories": [
         {
-          "title": "Na última sessão do ano, Congresso derruba 18 vetos de Lula e restabelece reajustes de servidores",
-          "url": "https://www.cachorraotv.com.br/post/na-%C3%BAltima-sess%C3%A3o-do-ano-congresso-derruba-18-vetos-de-lula-e-restabelece-reajustes-de-servidores",
-          "source": "www.cachorraotv.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "Na última sessão do ano, o Congresso derrubou 18 vetos de Lula e restabeleceu reajustes de servidores."
-        },
-        {
-          "title": "Brazil's Congress approves 2027 budget with R$ 68,7 billion for amendments",
-          "url": "https://kettlenews.com/news/2026/12/18/brazils-congress-approves-2027-budget-with-r-68-7-billion-for-amendments",
-          "source": "kettlenews.com",
+          "title": "Brazil's Congress approves 2027 budget with record 68.7 billion reais in earmarks",
+          "url": "https://minhasnoticias.ia.br/en/news/2026-12-18/brazil-s-congress-approves-2027-budget-with-record-68-7-billion-reais-in-earmark/",
+          "source": "minhasnoticias.ia.br",
           "theme": "Economia",
           "sentiment": -1,
           "weight": 2,
-          "summary": "O Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões destinados a emendas parlamentares."
+          "summary": "O Congresso aprovou o Orçamento de 2027, de R$ 7,5 trilhões, com recorde de R$ 68,7 bilhões em emendas parlamentares."
         },
         {
-          "title": "Lula confirma novos ministros e condiciona divisão de pastas ao apoio no Congresso",
-          "url": "https://www.cm.com.br/politica/2026/12/344760-lula-confirma-novos-ministros-e-condiciona-divisao-de-pastas-ao-apoio-no-congresso.html",
-          "source": "www.cm.com.br",
-          "theme": "Política e instituições",
+          "title": "BRB: Acordo entre Governo e Banco de Brasília - Portal Tela",
+          "url": "https://www.portaltela.com/politica/2026/12/18/fux-homologa-acordo-entre-uniao-e-df-para-reorganizar-situacao-financeira-do-brb/",
+          "source": "www.portaltela.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "O ministro Luiz Fux homologou acordo envolvendo o governo federal e o BRB, com linha de crédito de R$ 3 bilhões da Caixa e criação de empresa pública para assumir obrigações do banco."
+        },
+        {
+          "title": "Lula defende a catadores Trabuco na Fazenda: 'Sei o caráter desse homem'",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-defende-banqueiro-na-fazenda-sei-o-carater-desse-homem.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Economia",
           "sentiment": 0,
           "weight": 1.5,
-          "summary": "Lula confirmou novos ministros, como Alexandre Padilha na Saúde e Elias Rosa na Defesa, condicionando a divisão de pastas ao apoio no Congresso."
+          "summary": "Lula defendeu a escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda, afirmando conhecer seu caráter."
+        },
+        {
+          "title": "Lula expected to name Audo Faleiro as Brazil’s foreign minister, sources say",
+          "url": "https://wtbx.com/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazils-foreign-minister-sources-say/",
+          "source": "wtbx.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula deve nomear Audo Faleiro como ministro das Relações Exteriores, em substituição a Mauro Vieira, segundo fontes citadas pela Reuters."
+        },
+        {
+          "title": "Lula sanctions tax breaks for Brazil's waste pickers; R$274m announced",
+          "url": "https://en.hot08.com/posts/article-cb4de479-4f4d-434f-888f-a7291105c966/",
+          "source": "en.hot08.com",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Lula sancionou benefícios fiscais para catadores e anunciou R$ 274 milhões voltados ao setor."
+        },
+        {
+          "title": "Brazil’s federal government hands over 2.254 homes across ten cities",
+          "url": "https://kettlenews.com/news/2026/12/18/federal-government-hands-over-2-254-homes-across-ten-brazilian-cities",
+          "source": "kettlenews.com",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O governo federal entregou 2.254 moradias em dez cidades brasileiras."
         },
         {
           "title": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
@@ -893,97 +920,61 @@
           "theme": "Economia",
           "sentiment": 0,
           "weight": 1.5,
-          "summary": "O Orçamento fixou o salário mínimo de 2027 em R$ 1.743, com reflexos sobre benefícios do INSS e o abono salarial."
+          "summary": "O Orçamento fixou o salário mínimo de 2027 em R$ 1.743, com efeitos sobre aposentadorias e benefícios do INSS e sobre o abono."
         },
         {
-          "title": "Brazil’s 2026 primary deficit seen at R$50–60 billion",
-          "url": "https://www.macroherald.com/brazils-2026-primary-deficit-seen-at-r50-60-billion/",
-          "source": "www.macroherald.com",
-          "theme": "Economia",
-          "sentiment": -1,
+          "title": "Lula associa emendas a ‘assalto’, promete briga e diz que Boulos chega ao PT em ‘primeira classe’ – 18/12/2026 – Política - Acontece Paraná",
+          "url": "https://aconteceparana.com.br/lula-associa-emendas-a-assalto-promete-briga-e-diz-que-boulos-chega-ao-pt-em-primeira-classe-18-12-2026-politica/",
+          "source": "aconteceparana.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
           "weight": 1.5,
-          "summary": "O governo federal deve fechar 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhões, segundo o Ministério da Fazenda."
+          "summary": "Lula comparou emendas parlamentares a um “assalto”, prometeu enfrentamento sobre o tema e afirmou que Boulos chega ao PT em “primeira classe”."
         },
         {
-          "title": "MORADIAS EM SÃO BERNARDO DO CAMPO SERÃO ENTREGUES POR LULA",
-          "url": "https://jbr.jor.br/moradias-em-sao-bernardo-do-campo-serao-entregues-por-lula/",
-          "source": "jbr.jor.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula participou da entrega de 196 unidades habitacionais do programa Periferia Viva em São Bernardo do Campo."
-        },
-        {
-          "title": "Lula participa da ExpoCatadores e mantém tradição de Natal iniciada em 2003",
-          "url": "https://revistanortedigital.com.br/18/12/2026/lula-participa-da-expocatadores-e-mantem-tradicao-de-natal-iniciada-em-2003/",
-          "source": "revistanortedigital.com.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula participou da ExpoCatadores, mantendo uma tradição de Natal iniciada em 2003, além de cumprir agenda habitacional e partidária."
-        },
-        {
-          "title": "Brazil's government pushes seven priority bills,… | AI News",
-          "url": "https://theworldofai.org/ai-news/918006c3/",
-          "source": "theworldofai.org",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O governo federal impulsionou sete projetos prioritários, incluindo a regulação da inteligência artificial, antes do recesso de dezembro."
-        },
-        {
-          "title": "STF soma 7 votos contra pautas-bomba e decide até hoje",
-          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/18/stf-soma-7-votos-contra-pautas-bomba-decide-hoje",
-          "source": "tvsimbrasil.com.br",
+          "title": "Lula compara orçamento a gastos domésticos e defende ajuste",
+          "url": "https://quenty.com.br/resumo/18-dezembro-2026/lula-defende-ajuste-fiscal-e-compara-orcamento-publico-as-contas-domesticas",
+          "source": "quenty.com.br",
           "theme": "Economia",
           "sentiment": 0,
           "weight": 1,
-          "summary": "O STF somou sete votos a favor de uma súmula que proíbe leis criadoras de gasto obrigatório ou de renúncia de receita."
+          "summary": "Na ExpoCatadores, em São Paulo, Lula comparou o orçamento público aos gastos domésticos e defendeu controle e equilíbrio das contas."
         },
         {
-          "title": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
-          "url": "https://fronteiraeconomica.com.br/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
-          "source": "fronteiraeconomica.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "O STF formou maioria para manter o início da reforma tributária em 1º de janeiro."
-        },
-        {
-          "title": "A conta da governabilidade no quarto governo Lula - Notícias | DataPolicy",
-          "url": "https://noticias.datapolicy.co/destaques/a-conta-da-governabilidade-no-quarto-governo-lula/",
-          "source": "noticias.datapolicy.co",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Análise avaliou o custo e o método de negociação da governabilidade no quarto governo Lula a partir das votações da semana em Brasília."
-        },
-        {
-          "title": "Congresso derruba veto de Lula e flexibiliza regras para aquisição de armas por agentes de segurança",
-          "url": "https://tribunadatarde.com.br/congresso-derruba-veto-de-lula-e-flexibiliza-regras-para-aquisicao-de-armas-por-agentes-de-seguranca/",
-          "source": "tribunadatarde.com.br",
-          "theme": "Segurança pública",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O Congresso derrubou parte de um veto de Lula e flexibilizou as regras de aquisição de armas por agentes de segurança."
-        },
-        {
-          "title": "Lula 4: Alckmin, o vice que leva o currículo de São Paulo para a Segurança Pública",
-          "url": "https://kdbnoticias.com.br/noticia/lula-4-alckmin-seguranca-publica-221161",
-          "source": "kdbnoticias.com.br",
+          "title": "Alckmin sinaliza três frentes contra o crime organizado",
+          "url": "https://www.spacemoney.com.br/politica/alckmin-tres-frentes-seguranca-publica-crime-organizado/",
+          "source": "www.spacemoney.com.br",
           "theme": "Segurança pública",
           "sentiment": 0,
           "weight": 1,
-          "summary": "Perfil apresentou Alckmin à frente da nova pasta da Segurança Pública, levando sua experiência de São Paulo para o cargo."
+          "summary": "Indicado para o futuro Ministério da Segurança Pública, Geraldo Alckmin sinalizou prioridades como retomada territorial e combate ao crime organizado e ao crime digital."
         },
         {
-          "title": "Ao lado de Alckmin, Andrei diz que PF recebe 'muitos ataques' e vive 'momento singular' com Ministério da Segurança Pública",
-          "url": "https://otterpie.com/pt/story/3571840",
-          "source": "otterpie.com",
+          "title": "Congresso Nacional derruba veto de Lula e flexibiliza regras para aquisição de armas por policiais e militares",
+          "url": "https://www.exclusivabahia.com.br/noticia/1219",
+          "source": "www.exclusivabahia.com.br",
           "theme": "Segurança pública",
           "sentiment": -1,
           "weight": 1,
-          "summary": "Ao lado de Alckmin, o diretor-geral da Polícia Federal, Andrei Rodrigues, afirmou que a corporação sofre muitos ataques e vive um momento singular com o novo ministério."
+          "summary": "O Congresso derrubou veto de Lula e flexibilizou as regras de aquisição de armas por policiais e militares."
+        },
+        {
+          "title": "Lula diz que políticas para catadores avançaram menos do que esperava",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-diz-que-politicas-para-catadores-avancaram-menos-do-que-esperava.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Programas sociais",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Lula disse que as políticas para catadores avançaram menos do que ele esperava."
+        },
+        {
+          "title": "Lula promete viabilizar centro de direitos da população em situação de rua",
+          "url": "https://viva.com.br/cidadania-e-direitos/lula-promete-viabilizar-centro-de-direitos-da-populacao-em-situacao-de-rua.html",
+          "source": "viva.com.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula prometeu viabilizar um centro nacional de defesa dos direitos da população em situação de rua e pediu R$ 5 milhões ao Ministério da Fazenda para sua criação."
         },
         {
           "title": "PT Ceará  – Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
@@ -992,37 +983,37 @@
           "theme": "Programas sociais",
           "sentiment": 1,
           "weight": 1,
-          "summary": "O governo Lula desmentiu cortes no Farmácia Popular e no Pé-de-Meia, e o Planejamento confirmou R$ 1,5 bilhão a mais para os programas."
+          "summary": "O governo negou cortes no Farmácia Popular e no Pé-de-Meia, com o Ministério do Planejamento confirmando R$ 1,5 bilhão adicionais."
         },
         {
-          "title": "Quando é a diplomação e posse de Lula? Entenda os próximos passos",
-          "url": "https://www.theinsider.com.br/eleicoes2026/quando-e-a-diplomacao-e-posse-de-lula-entenda-os-proximos-passos",
-          "source": "www.theinsider.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "A diplomação de Lula estava prevista para ocorrer até 18 de dezembro, prazo final da Justiça Eleitoral, antes da posse do novo mandato."
+          "title": "Governo Lula garante orçamento recorde para saúde e educação em 2027",
+          "url": "https://pt.org.br/governo-lula-garante-orcamento-recorde-para-saude-e-educacao-em-2027/?amp=1",
+          "source": "pt.org.br",
+          "theme": "Saúde",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Segundo o governo, saúde e educação terão em 2027 os maiores orçamentos de sua história."
         },
         {
-          "title": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
-          "url": "https://www.falabrasilnews.com.br/noticia/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-3",
-          "source": "www.falabrasilnews.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "A agenda de Lula na sexta-feira incluiu a ExpoCatadores, a entrega de moradias do Minha Casa, Minha Vida e um ato de filiação ao PT."
+          "title": "Brasil em 2027: o ajuste fiscal e o impacto sobre a população mais vulnerável",
+          "url": "https://portalnovocontexto.com.br/brasil-em-2027-o-ajuste-fiscal-e-o-impacto-sobre-a-populacao-mais-vulneravel/",
+          "source": "portalnovocontexto.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Matéria analisa como a proposta de ajuste fiscal e cortes bilionários do governo federal para 2027 pode afetar a população mais vulnerável, a saúde e a educação."
         },
         {
-          "title": "Ministério da Segurança Pública: o que muda",
-          "url": "https://smargiassi.com.br/blog/ministerio-da-seguranca-publica-o-que-muda/",
-          "source": "smargiassi.com.br",
-          "theme": "Segurança pública",
+          "title": "Lula cutuca Trump sobre IA: 'Quero que fale português e faça o L'",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-cutuca-trump-sobre-ia-quero-que-fale-portugues-e-faca-o-l.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Outros",
           "sentiment": 0,
           "weight": 0.5,
-          "summary": "Matéria explicou o que muda com o Ministério da Segurança Pública, criado por medida provisória no início de dezembro de 2026."
+          "summary": "Em tom descontraído, Lula cutucou Trump ao dizer que quer uma inteligência artificial que fale português e “faça o L”."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-18T15:01:30.282197Z"
+  "updatedAt": "2026-12-19T03:11:09.403369Z"
 }
