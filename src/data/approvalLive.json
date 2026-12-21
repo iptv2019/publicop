@@ -1121,109 +1121,82 @@
     },
     {
       "date": "2026-12-20",
-      "balance": 1,
+      "balance": 1.6,
       "stories": [
         {
-          "title": "Setor produtivo elogia acordo sobre reforma tributária",
-          "url": "https://portalterradaluz.com.br/principal/economia-setor-produtivo-elogia-acordo-sobre-reforma-tributaria/",
-          "source": "portalterradaluz.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 2,
-          "summary": "Entidades representativas dos principais setores da economia brasileira elogiaram o acordo sobre a reforma tributária."
-        },
-        {
-          "title": "Lula Creates Brazil’s Public Security Ministry and Transfers Federal Agencies to Alckmin",
-          "url": "http://spygame.ir/news/lula-creates-brazil-s-public-security-ministry-and-transfers-federal-agencies-to-alckmin-0d5732340de8?lang=en",
-          "source": "spygame.ir",
-          "theme": "Segurança pública",
+          "title": "Lula confirma quatro nomes para ministérios, incluindo Audo Faleiro nas Relações Exteriores",
+          "url": "https://www.reuters.com/pt/brasil/URO3H7DMMBPAFJFUS5AAWUQLUE-2026-12-20/",
+          "source": "www.reuters.com",
+          "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 2,
-          "summary": "Lula cria o Ministério da Segurança Pública e transfere órgãos federais da área para o comando de Geraldo Alckmin."
+          "summary": "Lula confirmou quatro nomes para o ministério do próximo mandato, incluindo Audo Faleiro para o Ministério das Relações Exteriores."
         },
         {
-          "title": "Lula e Janones às 11h: 99% pronta, 4 ministros",
-          "url": "https://cgemfoco.com.br/poder/lula-99-janones-11h-domingo-4-ministros-99-pronta-festival-5-janeiro-2026",
-          "source": "cgemfoco.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula participa de transmissão com André Janones em meio à expectativa pelo anúncio dos ministros restantes do novo mandato, com o gabinete descrito como 99% pronto."
-        },
-        {
-          "title": "Por que eu não posso confiar num banqueiro?, pergunta Lula sobre Trabuco",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/por-que-eu-nao-posso-confiar-num-banqueiro-pergunta-lula-sobre-trabuco.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula defende a escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda."
-        },
-        {
-          "title": "Brazil's Lula government plans measures to raise fiscal adjustment target to $14 billion",
-          "url": "https://gmteight.com/flash/detail/1606605",
-          "source": "gmteight.com",
+          "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+          "url": "https://marconacional.com.br/materia/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb/",
+          "source": "marconacional.com.br",
           "theme": "Economia",
           "sentiment": 0,
           "weight": 1.5,
-          "summary": "O governo Lula planeja medidas para elevar a meta de ajuste fiscal para US$ 14 bilhões diante de preocupações de investidores."
+          "summary": "O governo federal editou uma medida provisória com um plano de emergência para proteger os depósitos no BRB."
         },
         {
-          "title": "Lula publica MP que cria regime especial para depósitos judiciais do BRB e prevê crédito de R$ 3 bilhões da Caixa",
-          "url": "https://ncnews.com.br/2026/12/20/lula-publica-mp-que-cria-regime-especial-para-depositos-judiciais-do-brb-e-preve-credito-de-r-3-bilhoes-da-caixa/",
-          "source": "ncnews.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula publica medida provisória que cria regime especial para depósitos judiciais do BRB e prevê crédito de R$ 3 bilhões da Caixa ao banco."
-        },
-        {
-          "title": "ISOLADOS NAS CELAS: Governo anuncia 138 presídios de segurança máxima para isolar chefes de facções",
-          "url": "https://rondoniaaovivo.com/noticia/brasilemundo/2026/12/20/isolados-nas-celas-governo-anuncia-138-presidios-de-seguranca-maxima-para-isolar-chefes-de-faccoes.html",
-          "source": "rondoniaaovivo.com",
+          "title": "Alckmin na Segurança Pública: o que muda no combate ao crime organizado?",
+          "url": "https://gazetadoparana.com.br/publico/alckmin-na-seguranca-publica-o-que-muda-no-combate-ao-crime-organizado",
+          "source": "gazetadoparana.com.br",
           "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "O governo anuncia 138 presídios de segurança máxima para isolar chefes de facções criminosas, sob a futura gestão de Alckmin na Segurança Pública."
-        },
-        {
-          "title": "Lula entrega ministérios ao Centrão em busca de votos para o novo mandato",
-          "url": "https://www.ovalorcapital.com.br/brasil-on/lula-entrega-ministerios-ao-centrao-em-busca-de-votos-p-e762215d/",
-          "source": "www.ovalorcapital.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Lula distribui ministérios ao Centrão em busca de votos e apoio para o novo mandato."
-        },
-        {
-          "title": "Lula defends budget discipline as Congress sets 2027 outlays",
-          "url": "https://www.macroherald.com/lula-defends-budget-discipline-as-congress-sets-2027-outlays/",
-          "source": "www.macroherald.com",
-          "theme": "Economia",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula defende a disciplina orçamentária e afirma que ninguém pode gastar mais do que ganha enquanto o Congresso define os gastos de 2027."
-        },
-        {
-          "title": "How the Markets Won Brazil’s Third Round",
-          "url": "https://solidarity-us.org/how-the-markets-won-brazils-third-round/",
-          "source": "solidarity-us.org",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Análise sustenta que os mercados prevaleceram sobre o governo Lula na definição dos rumos da política econômica interna."
+          "weight": 1.5,
+          "summary": "Alckmin assumirá o novo Ministério da Segurança Pública em 2027 com a missão de ampliar a integração policial e combater o crime organizado."
         },
         {
           "title": "Lamento que empresários tenham tentado atrasar a 5x2 no STF, diz Lula",
           "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lamento-que-empresarios-tenham-tentado-atrasar-a-5x2-no-stf-diz-lula.htm",
           "source": "noticias.uol.com.br",
           "theme": "Economia",
-          "sentiment": 0,
+          "sentiment": 1,
           "weight": 1,
-          "summary": "Lula lamenta que empresários tenham recorrido ao STF para tentar atrasar o início da escala de trabalho 5x2."
+          "summary": "Lula lamentou que empresários tenham tentado atrasar no STF o início da escala de trabalho 5x2."
+        },
+        {
+          "title": "Lula promete salário mínimo acima da inflação em live",
+          "url": "https://quenty.com.br/resumo/20-dezembro-2026/lula-promete-manter-ganho-real-do-salario-minimo-mas-debate-se-ele-chega-ao-bolso",
+          "source": "quenty.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Em transmissão ao vivo, Lula prometeu um salário mínimo com reajuste acima da inflação."
+        },
+        {
+          "title": "Lula defende elevar investimentos no Brasil para até 21% do PIB",
+          "url": "https://www.connectweek.com.br/noticia/lula-meta-investimentos-21-pib",
+          "source": "www.connectweek.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula defendeu elevar a taxa de investimento no Brasil para uma faixa de 20% a 21% do PIB."
+        },
+        {
+          "title": "Record earmarks, pay rises and new tax breaks: the week Congress undid Brazil's fiscal adjustment",
+          "url": "https://ceoone.com.br/en/article/record-earmarks-pay-rises-and-new-tax-breaks-the-week-congress-undid-brazils-fiscal-adjustment",
+          "source": "ceoone.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O Congresso aprovou emendas recordes, reajustes e novos benefícios fiscais que desfizeram o ajuste fiscal brasileiro."
+        },
+        {
+          "title": "How the Markets Won Brazil’s Third Round",
+          "url": "https://solidarity-us.org/how-the-markets-won-brazils-third-round/",
+          "source": "solidarity-us.org",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 0.5,
+          "summary": "Análise sustenta que os mercados saíram vencedores da disputa política brasileira, apesar da vitória eleitoral de Lula."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-20T15:01:31.215269Z"
+  "updatedAt": "2026-12-21T03:03:13.920915Z"
 }
