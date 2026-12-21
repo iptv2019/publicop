@@ -1196,7 +1196,130 @@
           "summary": "Análise sustenta que os mercados saíram vencedores da disputa política brasileira, apesar da vitória eleitoral de Lula."
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "balance": 1.7,
+      "stories": [
+        {
+          "title": "Presidente confirma nomes de mais quatro ministros para o próximo mandato",
+          "url": "https://gazetadeparnaiba.com.br/2026/12/21/presidente-confirma-nomes-de-mais-quatro-ministros-para-o-proximo-mandato/",
+          "source": "gazetadeparnaiba.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula anunciou mais quatro ministros para o próximo mandato, incluindo Audo Faleiro para o Itamaraty."
+        },
+        {
+          "title": "Lula começa a fechar ministério e definir cúpula militar: veja quem fica, quem sai e quem pode entrar",
+          "url": "https://www.joaorego.com.br/2026/12/lula-comeca-fechar-ministerio-e-definir.html",
+          "source": "www.joaorego.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Com oito nomes já anunciados, Lula avança nas conversas para fechar o ministério e definir a cúpula militar."
+        },
+        {
+          "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
+          "url": "https://formoney.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
+          "source": "formoney.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Alckmin promete ação firme contra o crime organizado à frente do novo Ministério da Segurança Pública."
+        },
+        {
+          "title": "Governo publica medida provisória que regulamenta acordo do BRB",
+          "url": "https://www.cm.com.br/nacional/distrito-federal/2026/12/344998-governo-publica-medida-provisoria-que-regulamenta-acordo-do-brb.html",
+          "source": "www.cm.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O governo federal publicou medida provisória que regulamenta o acordo de resgate do BRB homologado pelo STF."
+        },
+        {
+          "title": "Congresso aprova Orçamento de 2027 com previsão de R$ 7,5 trilhões em despesas e salário mínimo de R$ 1.743",
+          "url": "https://tvregionalnews.com.br/congresso-aprova-orcamento-de-2027-com-previsao-de-r-75-trilhoes-em-despesas-e-salario-minimo-de-r-1-743/",
+          "source": "tvregionalnews.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "O Congresso aprovou o Orçamento da União de 2027, com cerca de R$ 7,5 trilhões em despesas e salário mínimo estimado em R$ 1.743."
+        },
+        {
+          "title": "Quatro ministros são anunciados, mas há impasses nos três poderes",
+          "url": "https://www.cm.com.br/politica/2026/12/345001-quatro-ministros-sao-anunciados-mas-ha-impasses-nos-tres-poderes.html",
+          "source": "www.cm.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Apesar do anúncio de quatro ministros, a semana do Natal será marcada por negociações ministeriais e impasses entre os três poderes."
+        },
+        {
+          "title": "Lula retoma negociações com Centrão para definir ministérios antes do Natal",
+          "url": "https://ncnews.com.br/2026/12/21/lula-retoma-negociacoes-com-centrao-para-definir-ministerios-antes-do-natal/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula retoma as negociações com o Centrão para definir os ministérios restantes antes do Natal."
+        },
+        {
+          "title": "Lula promete manter aumento real do salário mínimo - Nero",
+          "url": "https://nero.com.br/lula-promete-manter-aumento-real-do-salario-minimo/",
+          "source": "nero.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Lula afirmou que pretende manter aumentos reais do salário mínimo, acima da inflação."
+        },
+        {
+          "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+          "url": "https://amazoniaagora.com.br/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula/",
+          "source": "amazoniaagora.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Análise examina como produtores rurais ricos, bancos e grandes empresas de tecnologia serão afetados pelo novo pacote fiscal do governo."
+        },
+        {
+          "title": "The week in Congress: House passes Desenrola 3.0; Senate approves Cade rules for digital markets",
+          "url": "https://sinalnacional.com.br/en-au/articles/the-week-in-congress-house-passes-desenrola-30;-senate-approves-cade-rules-for-digital-markets",
+          "source": "sinalnacional.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "A Câmara aprovou o Desenrola 3.0 e o Senado avançou com regras do Cade para mercados digitais."
+        },
+        {
+          "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
+          "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
+          "source": "www.theinsider.com.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Reeleito, Lula planeja para o quarto mandato jornada de 40 horas, ampliação de programas sociais e investimentos em inteligência artificial."
+        },
+        {
+          "title": "Ministério da Segurança Pública: quem manda na verba?",
+          "url": "https://sdtv.com.br/posts/ministerio-seguranca-publica-verba-estados.html",
+          "source": "sdtv.com.br",
+          "theme": "Segurança pública",
+          "sentiment": -1,
+          "weight": 0.5,
+          "summary": "A nova pasta da Segurança Pública levanta dúvidas sobre controle da verba, autonomia dos estados e salários das polícias federais."
+        },
+        {
+          "title": "O Ministério da Justiça tem muito a fazer",
+          "url": "https://portaldasradios.com.br/noticias/o-ministerio-da-justica-tem-muito-a-fazer-1797834660243-200",
+          "source": "portaldasradios.com.br",
+          "theme": "Segurança pública",
+          "sentiment": -1,
+          "weight": 0.5,
+          "summary": "Editorial aponta que o Ministério da Justiça ainda tem muito a fazer após a promulgação da emenda oriunda da PEC da Segurança Pública."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-21T03:03:13.920915Z"
+  "updatedAt": "2026-12-21T15:01:21.753905Z"
 }
