@@ -1199,127 +1199,136 @@
     },
     {
       "date": "2026-12-21",
-      "balance": 1.7,
+      "balance": 0,
       "stories": [
         {
-          "title": "Presidente confirma nomes de mais quatro ministros para o próximo mandato",
-          "url": "https://gazetadeparnaiba.com.br/2026/12/21/presidente-confirma-nomes-de-mais-quatro-ministros-para-o-proximo-mandato/",
-          "source": "gazetadeparnaiba.com.br",
-          "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula anunciou mais quatro ministros para o próximo mandato, incluindo Audo Faleiro para o Itamaraty."
+          "source": "www.reuters.com",
+          "summary": "O ministro Dias Toffoli homologou o acordo do governo federal com o setor produtivo para adiar para março a entrada em vigor da reforma tributária.",
+          "theme": "Economia",
+          "title": "Toffoli homologa acordo para adiar entrada em vigor da reforma tributária para março",
+          "url": "https://www.reuters.com/pt/brasil/PANMAJQFRVMV5AND4TC3VDPD4A-2026-12-21/",
+          "weight": 2
         },
         {
-          "title": "Lula começa a fechar ministério e definir cúpula militar: veja quem fica, quem sai e quem pode entrar",
-          "url": "https://www.joaorego.com.br/2026/12/lula-comeca-fechar-ministerio-e-definir.html",
-          "source": "www.joaorego.com.br",
-          "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Com oito nomes já anunciados, Lula avança nas conversas para fechar o ministério e definir a cúpula militar."
+          "source": "negociosagora.com.br",
+          "summary": "Lula confirmou nomes para o quarto mandato, mantendo três ministros e trocando o comando das Relações Exteriores para Audo Faleiro.",
+          "theme": "Política e instituições",
+          "title": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
+          "url": "https://negociosagora.com.br/2026/12/21/lula-4-veja-os-ministros-anunciados-e-os-nomes-cotados-para-o-proximo-governo/",
+          "weight": 2
         },
         {
-          "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
-          "url": "https://formoney.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
-          "source": "formoney.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Alckmin promete ação firme contra o crime organizado à frente do novo Ministério da Segurança Pública."
+          "sentiment": 0,
+          "source": "portaltrend.com.br",
+          "summary": "Lula fechou acordo com o MDB para o quarto mandato, destinando três ministérios ao partido a partir de 2027.",
+          "theme": "Política e instituições",
+          "title": "Lula fecha acordo com MDB e define três ministérios para 2027",
+          "url": "https://portaltrend.com.br/lula-fecha-acordo-mdb-isnaldo-bulhoes-renan-filho-jader-filho-ministerios-2027/",
+          "weight": 1.5
         },
         {
-          "title": "Governo publica medida provisória que regulamenta acordo do BRB",
-          "url": "https://www.cm.com.br/nacional/distrito-federal/2026/12/344998-governo-publica-medida-provisoria-que-regulamenta-acordo-do-brb.html",
+          "sentiment": -1,
           "source": "www.cm.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O governo federal publicou medida provisória que regulamenta o acordo de resgate do BRB homologado pelo STF."
-        },
-        {
-          "title": "Congresso aprova Orçamento de 2027 com previsão de R$ 7,5 trilhões em despesas e salário mínimo de R$ 1.743",
-          "url": "https://tvregionalnews.com.br/congresso-aprova-orcamento-de-2027-com-previsao-de-r-75-trilhoes-em-despesas-e-salario-minimo-de-r-1-743/",
-          "source": "tvregionalnews.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O Congresso aprovou o Orçamento da União de 2027, com cerca de R$ 7,5 trilhões em despesas e salário mínimo estimado em R$ 1.743."
-        },
-        {
+          "summary": "O anúncio de quatro ministros abriu uma semana de Natal marcada por negociações de cargos e impasses entre os três poderes.",
+          "theme": "Política e instituições",
           "title": "Quatro ministros são anunciados, mas há impasses nos três poderes",
           "url": "https://www.cm.com.br/politica/2026/12/345001-quatro-ministros-sao-anunciados-mas-ha-impasses-nos-tres-poderes.html",
-          "source": "www.cm.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Apesar do anúncio de quatro ministros, a semana do Natal será marcada por negociações ministeriais e impasses entre os três poderes."
+          "weight": 1.5
         },
         {
-          "title": "Lula retoma negociações com Centrão para definir ministérios antes do Natal",
-          "url": "https://ncnews.com.br/2026/12/21/lula-retoma-negociacoes-com-centrao-para-definir-ministerios-antes-do-natal/",
-          "source": "ncnews.com.br",
-          "theme": "Política e instituições",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula retoma as negociações com o Centrão para definir os ministérios restantes antes do Natal."
+          "source": "www.cm.com.br",
+          "summary": "O governo publicou medida provisória que regulamenta o acordo do BRB após a homologação, pelo ministro Luiz Fux, do entendimento entre o GDF e a União.",
+          "theme": "Economia",
+          "title": "Governo publica medida provisória que regulamenta acordo do BRB",
+          "url": "https://www.cm.com.br/nacional/distrito-federal/2026/12/344998-governo-publica-medida-provisoria-que-regulamenta-acordo-do-brb.html",
+          "weight": 1.5
         },
         {
+          "sentiment": -1,
+          "source": "digesta.news",
+          "summary": "O Orçamento de 2027 aprovado pelo Congresso não inclui recursos para algumas promessas de campanha de Lula.",
+          "theme": "Economia",
+          "title": "Brazil's 2027 budget omits some Lula campaign promises",
+          "url": "https://digesta.news/cluster/1794267",
+          "weight": 1.5
+        },
+        {
+          "sentiment": 1,
+          "source": "nero.com.br",
+          "summary": "Lula afirmou que pretende continuar aumentando o salário mínimo acima da inflação.",
+          "theme": "Economia",
           "title": "Lula promete manter aumento real do salário mínimo - Nero",
           "url": "https://nero.com.br/lula-promete-manter-aumento-real-do-salario-minimo/",
-          "source": "nero.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula afirmou que pretende manter aumentos reais do salário mínimo, acima da inflação."
+          "weight": 1
         },
         {
-          "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
-          "url": "https://amazoniaagora.com.br/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula/",
-          "source": "amazoniaagora.com.br",
-          "theme": "Economia",
           "sentiment": 0,
-          "weight": 1,
-          "summary": "Análise examina como produtores rurais ricos, bancos e grandes empresas de tecnologia serão afetados pelo novo pacote fiscal do governo."
+          "source": "antoniodescobre-noticias.ciorcero07.workers.dev",
+          "summary": "Na manhã da votação do projeto de inteligência artificial, o governo classificou um anúncio contrário à proposta como desinformação.",
+          "theme": "Outros",
+          "title": "Today, 21 December: government calls ad against Brazil's AI bill disinformation before the vote",
+          "url": "https://antoniodescobre-noticias.ciorcero07.workers.dev/en/story/marco-legal-ia-21-dezembro-governo-chama-anuncio-folha-desinformacao-tres-anos-meio",
+          "weight": 1
         },
         {
+          "sentiment": 1,
+          "source": "www.gov.br",
+          "summary": "O Ministério da Justiça e Segurança Pública anunciou recorde histórico estimado de R$ 308 milhões em investimentos em operações integradas contra facções criminosas.",
+          "theme": "Segurança pública",
+          "title": "MJSP alcança recorde histórico de investimentos em operações integradas com investimento estimado de R$ 308 milhões",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-alcanca-recorde-historico-de-investimentos-em-operacoes-integradas-com-investimento-estimado-de-r-308-milhoes",
+          "weight": 1
+        },
+        {
+          "sentiment": 1,
+          "source": "formoney.com.br",
+          "summary": "Geraldo Alckmin prometeu ação firme contra o crime organizado à frente da área de Segurança.",
+          "theme": "Segurança pública",
+          "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
+          "url": "https://formoney.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
+          "weight": 1
+        },
+        {
+          "sentiment": 0,
+          "source": "www.joaorego.com.br",
+          "summary": "Com oito nomes já anunciados, Lula iniciou conversas para completar o ministério e definir a cúpula militar do próximo governo.",
+          "theme": "Política e instituições",
+          "title": "Lula começa a fechar ministério e definir cúpula militar: veja quem fica, quem sai e quem pode entrar",
+          "url": "https://www.joaorego.com.br/2026/12/lula-comeca-fechar-ministerio-e-definir.html",
+          "weight": 1
+        },
+        {
+          "sentiment": 0,
+          "source": "sinalnacional.com.br",
+          "summary": "A Câmara aprovou o Desenrola 3.0 e o Senado aprovou regras do Cade para mercados digitais, em balanço da semana no Congresso.",
+          "theme": "Economia",
           "title": "The week in Congress: House passes Desenrola 3.0; Senate approves Cade rules for digital markets",
           "url": "https://sinalnacional.com.br/en-au/articles/the-week-in-congress-house-passes-desenrola-30;-senate-approves-cade-rules-for-digital-markets",
-          "source": "sinalnacional.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "A Câmara aprovou o Desenrola 3.0 e o Senado avançou com regras do Cade para mercados digitais."
+          "weight": 1
         },
         {
-          "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
-          "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
-          "source": "www.theinsider.com.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Reeleito, Lula planeja para o quarto mandato jornada de 40 horas, ampliação de programas sociais e investimentos em inteligência artificial."
+          "sentiment": 0,
+          "source": "www.brazilminute.com",
+          "summary": "A Câmara aprovou projeto que exige cinco anos de peças de reposição e combate a obsolescência programada, que agora segue para o presidente.",
+          "theme": "Outros",
+          "title": "Bill requiring five years of spare parts goes to the president",
+          "url": "https://www.brazilminute.com/news/bill-requiring-five-years-of-spare-parts-goes-to-the-president",
+          "weight": 0.5
         },
         {
-          "title": "Ministério da Segurança Pública: quem manda na verba?",
-          "url": "https://sdtv.com.br/posts/ministerio-seguranca-publica-verba-estados.html",
-          "source": "sdtv.com.br",
-          "theme": "Segurança pública",
-          "sentiment": -1,
-          "weight": 0.5,
-          "summary": "A nova pasta da Segurança Pública levanta dúvidas sobre controle da verba, autonomia dos estados e salários das polícias federais."
-        },
-        {
-          "title": "O Ministério da Justiça tem muito a fazer",
-          "url": "https://portaldasradios.com.br/noticias/o-ministerio-da-justica-tem-muito-a-fazer-1797834660243-200",
-          "source": "portaldasradios.com.br",
-          "theme": "Segurança pública",
-          "sentiment": -1,
-          "weight": 0.5,
-          "summary": "Editorial aponta que o Ministério da Justiça ainda tem muito a fazer após a promulgação da emenda oriunda da PEC da Segurança Pública."
+          "sentiment": 0,
+          "source": "antoniodescobre-noticias.ciorcero07.workers.dev",
+          "summary": "O governo defendeu antecipar a mudança da proteção digital do Brasil em razão do avanço da inteligência artificial.",
+          "theme": "Outros",
+          "title": "Hoje, 21 de dezembro: governo quer trocar a proteção digital do Brasil mais cedo por causa da IA",
+          "url": "https://antoniodescobre-noticias.ciorcero07.workers.dev/story/brasil-21-dezembro-gsi-ia-antecipar-protecao-digital-criptografia-pos-quantica-2030-2035",
+          "weight": 0.5
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T15:01:21.753905Z"
+  "updatedAt": "2026-12-22T03:06:45.529054Z"
 }
