@@ -1,1334 +1,1439 @@
 {
-  "days": [
+ "days": [
+  {
+   "date": "2026-12-12",
+   "balance": 0.3,
+   "stories": [
     {
-      "date": "2026-12-12",
-      "balance": 0.3,
-      "stories": [
-        {
-          "title": "Lula deixa anúncio de ministros para depois do G20 em Miami",
-          "url": "https://politicadiaria.com.br/noticias/lula-deixa-ministros-para-depois-do-g20",
-          "source": "politicadiaria.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula adiou o anúncio dos ministros do quarto mandato para depois da viagem aos Estados Unidos para o G20 em Miami."
-        },
-        {
-          "title": "Ajuste fiscal: Congresso desidrata e aprova projeto com polêmicas e promulga nova PEC",
-          "url": "https://informeon.com.br/2026/12/12/ajuste-fiscal-congresso-desidrata-e-aprova-projeto-com-polemicas-e-promulga-nova-pec/",
-          "source": "informeon.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "O Congresso promulgou a PEC do ajuste fiscal após desidratar o texto e em meio a polêmicas sobre o pacote."
-        },
-        {
-          "title": "Lula anuncia projeto contra supersalários, defende fim da escala 6×1 e economistas reconhecem avanços do ajuste fisca",
-          "url": "https://redept.com.br/noticias/notas-do-pt/lula-anuncia-projeto-contra-supersalarios-defende-fim-da-escala-61-e-economistas-reconhecem-avancos-do-ajuste-fisca",
-          "source": "redept.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Lula anunciou projeto contra supersalários, defendeu o fim da escala 6×1 e a matéria destaca economistas que reconhecem avanços do ajuste fiscal."
-        },
-        {
-          "title": "Lula defende PEC do ajuste fiscal e descarta corte em programas",
-          "url": "https://radioeldoradoam.com.br/2026/12/12/lula-defende-pec-do-ajuste-fiscal-e-descarta-corte-em-programas/",
-          "source": "radioeldoradoam.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula defendeu publicamente a PEC do ajuste fiscal e descartou cortes em programas e benefícios."
-        },
-        {
-          "title": "Lula defende aliança e diz que se as coisas derem errado \"todo mundo perde\"",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/natal-no-alvorada.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula defendeu a formação de alianças para o quarto mandato e afirmou que, se as coisas derem errado, todo mundo perde."
-        },
-        {
-          "title": "Escala 5x2: Governo defende cronograma no STF e critica pedido de adiamento a quatro dias da mudança",
-          "url": "https://aloalobahia.com/noticias/2026/12/12/escala-5x2-governo-defende-cronograma-no-stf-e-critica-pedido-de-adiamento-a-quatro-dias-da-mudanca/",
-          "source": "aloalobahia.com",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "A AGU defendeu no STF a manutenção do cronograma da jornada 5×2 e criticou o pedido de adiamento a poucos dias da mudança."
-        },
-        {
-          "title": "Corte de 20% em benefícios tributários pode ser a medida mais potente do ajuste fiscal - Blog do Aragão",
-          "url": "https://blogmarcusaragao.com.br/corte-de-20-em-beneficios-tributarios-pode-ser-a-medida-mais-potente-do-ajuste-fiscal/",
-          "source": "blogmarcusaragao.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Análise aponta o corte de 20% nos benefícios tributários como potencialmente a medida mais potente do ajuste fiscal."
-        },
-        {
-          "title": "Lula Accelerates Cabinet Picks, Invites PSD Leaders as Party Fights Over Environment Seat",
-          "url": "https://particle.news/story/lula-accelerates-cabinet-picks-invites-psd-leaders-as-party-fights-over-environment-seat",
-          "source": "particle.news",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula acelerou as escolhas para o gabinete, convidou lideranças do PSD e partidos disputam a pasta do Meio Ambiente."
-        },
-        {
-          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
-          "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
-          "source": "pindoramafm.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O PT deve continuar no comando da Saúde e da Educação, pastas de grandes orçamentos, com Alexandre Padilha cotado para permanecer."
-        },
-        {
-          "title": "Lula Reportedly Offers Brazil's Centre Parties Posts",
-          "url": "https://503k.datafold.top/lula-reportedly-offers-brazil-cabinet-posts/",
-          "source": "503k.datafold.top",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula teria oferecido cargos no gabinete a pelo menos dois partidos de centro para compor o quarto mandato."
-        },
-        {
-          "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
-          "url": "https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom",
-          "source": "montegre.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula nomeou uma liderança do MDB para as Relações Institucionais e Reginaldo Lopes para a Secom."
-        },
-        {
-          "title": "Governo Federal prorroga atuação da Força Nacional de Segurança Pública na Amazônia Legal",
-          "url": "https://oacre.com.br/governo-federal-prorroga-atuacao-da-forca-nacional-de-seguranca-publica-na-amazonia-legal/",
-          "source": "oacre.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O governo federal prorrogou a atuação da Força Nacional de Segurança Pública na Amazônia Legal."
-        }
-      ]
+     "title": "Lula deixa anúncio de ministros para depois do G20 em Miami",
+     "url": "https://politicadiaria.com.br/noticias/lula-deixa-ministros-para-depois-do-g20",
+     "source": "politicadiaria.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Lula adiou o anúncio dos ministros do quarto mandato para depois da viagem aos Estados Unidos para o G20 em Miami."
     },
     {
-      "date": "2026-12-13",
-      "balance": 0.9,
-      "stories": [
-        {
-          "title": "Lula prevê reuniões com China, México e Canadá no G20",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/13/g20.ghtm",
-          "source": "economia.uol.com.br",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula embarca para Miami para a cúpula do G20, nos dias 14 e 15, com reuniões previstas com os líderes da China, do México e do Canadá."
-        },
-        {
-          "title": "Lula segura anúncio de ministros, embarca para o G20 e cobra fidelidade total do centrão",
-          "url": "https://osegundonoticias.com.br/2026/12/13/lula-segura-anuncio-de-ministros-embarca-para-o-g20-e-cobra-fidelidade-total-do-centrao/",
-          "source": "osegundonoticias.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula adia o anúncio dos ministros do quarto mandato para depois do G20 e cobra fidelidade do centrão nas negociações de formação do governo."
-        },
-        {
-          "title": "Lula rejeita adiamento da escala 5×2, anuncia projeto contra supersalários e revisão de benefícios tributários poderá gerar economia de R$ 48 bilhões",
-          "url": "https://redept.com.br/noticias/notas-do-pt/lula-rejeita-adiamento-da-escala-52-anuncia-projeto-contra-supersalarios-e-revisao-de-beneficios-tributarios-podera-gerar-economia-de-r-48-bilhoes",
-          "source": "redept.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Lula anuncia projeto contra supersalários e revisão de benefícios tributários com economia estimada de R$ 48 bilhões."
-        },
-        {
-          "title": "Ajuste fiscal passa pelo Congresso, cortando recursos de serviços públicos",
-          "url": "https://movimentorevista.com.br/2026/12/ajuste-fiscal-passa-pelo-congresso-mas-lobbies-preservam-privilegios/",
-          "source": "movimentorevista.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Matéria critica o ajuste fiscal aprovado pelo Congresso por manter cortes de recursos dos serviços públicos."
-        },
-        {
-          "title": "Brazil's Congress passes a 5% levy on Big Tech revenue and a higher tax on bank profits",
-          "url": "https://wisewallet.eu/news/brazil-congress-passes-5-percent-big-tech-levy-bank-tax-25-percent-dec-2026",
-          "source": "wisewallet.eu",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O Congresso aprova taxa de 5% sobre a receita das big techs e imposto maior sobre os lucros dos bancos no âmbito do pacote fiscal."
-        },
-        {
-          "title": "Governo pede ao STF que rejeite ações contra início da escala 5x2",
-          "url": "https://www.n3news.com.br/2026/12/stf-vai-julgar-acoes-contra-fim-da-escala-6x1",
-          "source": "www.n3news.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O governo federal pede ao STF que rejeite as ações da CNI e da Confenen contra o início da escala 5x2, previsto para quarta-feira, dia 16."
-        },
-        {
-          "title": "Congresso promulga Emenda Constitucional da Segurança Pública e governo federal cria novo ministério para a área",
-          "url": "https://democracias.com.br/congresso-promulga-emenda-constitucional-da-seguranca-publica-e-governo-federal-cria-novo-ministerio-para-a-area/",
-          "source": "democracias.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "O Congresso promulga a Emenda Constitucional da Segurança Pública e o governo federal cria um novo ministério para a área."
-        },
-        {
-          "title": "Lula cabinet: coalition talks with centrão begin | VDD",
-          "url": "https://vddbrazil.com/en/lula-cabinet-centrao-coalition-talks/",
-          "source": "vddbrazil.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula inicia conversas de coalizão com o centrão sobre a distribuição de ministérios, prometendo convivência harmoniosa."
-        },
-        {
-          "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
-          "url": "https://agregador.com.br/noticias/ver.php?slug=pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
-          "source": "agregador.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O PT deve continuar no comando dos ministérios da Saúde e da Educação em 2027, pastas que concentram os maiores orçamentos e promessas de campanha."
-        },
-        {
-          "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
-          "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
-          "source": "www.theinsider.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Para o quarto mandato, Lula planeja jornada de 40 horas, ampliação dos programas sociais e investimentos em inteligência artificial."
-        },
-        {
-          "title": "Brazil’s Lula Brings Tariff Fight to Miami",
-          "url": "https://503k.datafold.top/lula-g20-miami-trump-tariffs/",
-          "source": "503k.datafold.top",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula leva a disputa tarifária brasileira para a cúpula do G20 em Miami."
-        },
-        {
-          "title": "Lula anuncia que Geraldo Alckmin assumirá a Presidência do Brasil",
-          "url": "https://jpnews.informacaododia.com.br/lula-anuncia-que-geraldo-alckmin-assumira-a-presidencia-do-brasil/",
-          "source": "jpnews.informacaododia.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Lula anuncia que o vice-presidente Geraldo Alckmin assumirá a Presidência do Brasil."
-        },
-        {
-          "title": "Força Nacional na Amazônia Legal em 2027, Portaria 13/2026",
-          "url": "https://www.irmaospolicia.com.br/blog/geral/forca-nacional-amazonia-legal-ibama-2027-portaria-13",
-          "source": "www.irmaospolicia.com.br",
-          "theme": "Meio ambiente e clima",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Portaria mantém a Força Nacional atuando com o Ibama na Amazônia Legal até o fim de 2027."
-        }
-      ]
+     "title": "Ajuste fiscal: Congresso desidrata e aprova projeto com polêmicas e promulga nova PEC",
+     "url": "https://informeon.com.br/2026/12/12/ajuste-fiscal-congresso-desidrata-e-aprova-projeto-com-polemicas-e-promulga-nova-pec/",
+     "source": "informeon.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 2,
+     "summary": "O Congresso promulgou a PEC do ajuste fiscal após desidratar o texto e em meio a polêmicas sobre o pacote."
     },
     {
-      "date": "2026-12-14",
-      "balance": -0.8,
-      "stories": [
-        {
-          "title": "STF tem dois votos pela manutenção do calendário da escala 5×2 e Lula participa da cúpula do G20 nos Estados Unidos",
-          "url": "https://redept.com.br/noticias/notas-do-pt/stf-tem-dois-votos-pela-manutencao-do-calendario-da-escala-52-e-lula-participa-da-cupula-do-g20-nos-estados-unidos",
-          "source": "redept.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 1,
-          "weight": 1.8,
-          "summary": "O STF registrou dois votos pela manutenção do calendário da escala 5×2, enquanto Lula participava da cúpula do G20 nos Estados Unidos."
-        },
-        {
-          "title": "Governo Lula: veja avaliação das nove áreas no Ipsos-Ipec",
-          "url": "https://ncnews.com.br/2026/12/14/governo-lula-avaliacao-ipsos-ipec-dez/",
-          "source": "ncnews.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.7,
-          "summary": "Pesquisa Ipsos-Ipec apontou avaliações negativas superiores às positivas em oito das nove áreas do governo Lula."
-        },
-        {
-          "title": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
-          "url": "https://wtbx.com/2026/12/14/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs/",
-          "source": "wtbx.com",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1.4,
-          "summary": "Lula advertiu contra a instrumentalização do comércio por meio de tarifas discriminatórias."
-        },
-        {
-          "title": "Ajuste fiscal eleva previsão de receitas do Orçamento de 2027 em R$ 15,1 bilhões",
-          "url": "https://linearc.com.br/sebraena/site/m014/noticia.asp?cd_noticia=240533170",
-          "source": "linearc.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.3,
-          "summary": "A Comissão Mista de Orçamento aprovou uma previsão de receitas do Orçamento de 2027 elevada em R$ 15,1 bilhões em razão do ajuste fiscal."
-        },
-        {
-          "title": "Lula Delays Cabinet Announcement Over Republicanos Port Ministry Dispute",
-          "url": "https://particle.news/story/lula-delays-cabinet-announcement-over-republicanos-port-ministry-dispute",
-          "source": "particle.news",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.2,
-          "summary": "Lula adiou a apresentação da equipe ministerial até depois do retorno do G20, em meio a uma disputa com o Republicanos pelo Ministério dos Portos."
-        },
-        {
-          "title": "À frente da Segurança Pública, Alckmin prevê secretarias de dados e integração com estados e prepara mudanças em presídios",
-          "url": "http://giro211.blogspot.com/2026/12/a-frente-da-seguranca-publica-alckmin.html",
-          "source": "giro211.blogspot.com",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 1.2,
-          "summary": "Geraldo Alckmin prepara a estrutura da Segurança Pública com secretarias de dados, integração com os estados e mudanças em presídios."
-        },
-        {
-          "title": "Brazilian Congress Poised to Override Vetoes, Granting Salary Hikes to Judiciary and Legislative Staff",
-          "url": "https://bbnews.cc/en/news/brazilian-congress-poised-override-vetoes-granting-salary",
-          "source": "bbnews.cc",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.2,
-          "summary": "O Congresso se preparava para derrubar vetos presidenciais e restabelecer aumentos salariais para servidores da Justiça, do Legislativo e de órgãos de controle."
-        },
-        {
-          "title": "Durigan rejeita levar BRB para a Caixa; ele tem reunião com Celina",
-          "url": "https://mistobrasil.com/2026/12/14/durigan-rejeita-levar-brb-para-a-caixa-ele-tem-reuniao-com-celina/",
-          "source": "mistobrasil.com",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.1,
-          "summary": "O ministro da Fazenda, Dario Durigan, descartou transferir o BRB para a Caixa antes de se reunir com a governadora do Distrito Federal, Celina Leão."
-        },
-        {
-          "title": "No G20, Lula defende escolha de mulher latina como secretária-geral da ONU",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/no-g20-lula-defende-escolha-de-mulher-latina-como-secretaria-geral-da-onu.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1.1,
-          "summary": "Durante o G20 em Miami, Lula defendeu a escolha de uma mulher latino-americana para secretária-geral da ONU."
-        },
-        {
-          "title": "Lula sobe uma posição e é o 4º líder mais popular da América Latina, diz pesquisa",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/lula-sobe-ao-4-lugar-em-ranking-de-popularidade-na-america-latina.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula subiu uma posição e passou a ser o quarto líder mais popular da América Latina em ranking de pesquisa."
-        },
-        {
-          "title": "Lula defende ajuste fiscal promulgado e nega corte em benefícios sociais",
-          "url": "https://sbpcpe.org/evento/20261213-10",
-          "source": "sbpcpe.org",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula defendeu o ajuste fiscal promulgado e negou que ele implique cortes em benefícios sociais."
-        },
-        {
-          "title": "Lula decreta luto de 3 dias: 'Espírito inabalável de Raoni segue vivo'",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/lula-lamenta-morte-cacique-raoni.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Outros",
-          "sentiment": 0,
-          "weight": 0.9,
-          "summary": "Lula decretou luto oficial de três dias pela morte do cacique Raoni Metyktire."
-        },
-        {
-          "title": "Escolas comunitárias: Câmara vota hoje PNAE e PDDE diretos",
-          "url": "https://www.cgemfoco.com.br/brasil/camara-vota-hoje-escolas-comunitarias-merenda-pdde-2026",
-          "source": "www.cgemfoco.com.br",
-          "theme": "Educação",
-          "sentiment": 0,
-          "weight": 0.7,
-          "summary": "A Câmara votaria projeto para assegurar às escolas comunitárias acesso direto aos recursos do PNAE e do PDDE."
-        },
-        {
-          "title": "Governo Federal remaneja R$ 195 milhões da Defesa para transportes e reforça orçamento de rodovias e hidrovias",
-          "url": "https://diariodotransporte.com.br/2026/12/14/governo-federal-remaneja-r-195-milhoes-da-defesa-para-transportes-e-reforca-orcamento-de-rodovias-e-hidrovias/",
-          "source": "diariodotransporte.com.br",
-          "theme": "Infraestrutura e energia",
-          "sentiment": 0,
-          "weight": 0.6,
-          "summary": "O governo federal remanejou R$ 195 milhões da Defesa para reforçar o orçamento de rodovias e hidrovias."
-        }
-      ]
+     "title": "Lula anuncia projeto contra supersalários, defende fim da escala 6×1 e economistas reconhecem avanços do ajuste fisca",
+     "url": "https://redept.com.br/noticias/notas-do-pt/lula-anuncia-projeto-contra-supersalarios-defende-fim-da-escala-61-e-economistas-reconhecem-avancos-do-ajuste-fisca",
+     "source": "redept.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula anunciou projeto contra supersalários, defendeu o fim da escala 6×1 e a matéria destaca economistas que reconhecem avanços do ajuste fiscal."
     },
     {
-      "date": "2026-12-15",
-      "balance": 1.6,
-      "stories": [
-        {
-          "title": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 2,
-          "summary": "A Câmara aprovou o Desenrola 3.0, programa destinado a limpar o nome de pessoas físicas e microempreendedores individuais endividados."
-        },
-        {
-          "title": "'Temos autoridade moral e política' para falar em energia limpa, diz Lula",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lula-discurso-segundo-dia-g20-miami.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Meio ambiente e clima",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Lula afirmou no G20 que o Brasil tem autoridade moral e política para defender a energia limpa, em discurso contundente diante de Donald Trump."
-        },
-        {
-          "title": "Orçamento 2027 prevê proposta de corte de R$ 17,9 bi",
-          "url": "https://quenty.com.br/resumo/15-dezembro-2026/governo-lula-propoe-r-179-bilhoes-em-cortes-no-orcamento-de-2027",
-          "source": "quenty.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "O governo Lula propôs R$ 17,9 bilhões em cortes nas despesas previstas para o Orçamento de 2027."
-        },
-        {
-          "title": "Lula Cabinet: Trabuco at Finance, Alckmin on Security",
-          "url": "https://www.bexus.info/20261214-news-1368-en/",
-          "source": "www.bexus.info",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Luiz Carlos Trabuco deve assumir o Ministério da Fazenda e Geraldo Alckmin o novo Ministério da Segurança Pública no gabinete de Lula."
-        },
-        {
-          "title": "Lula faz balanço sobre o G20: “Temos que discutir os temas que estão mexendo com a sociedade”",
-          "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/lula-faz-balanco-sobre-o-g20-201ctemos-que-discutir-os-temas-que-estao-mexendo-com-a-sociedade201d",
-          "source": "www.gov.br",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula fez um balanço da participação brasileira no G20 e explicou por que o Brasil não apoiou a declaração do encontro."
-        },
-        {
-          "title": "Lula diz a Xi que quer aprofundar relação com a China em minerais críticos",
-          "url": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/15/lula-diz-a-xi-que-quer-aprofundar-relacao-com-a-china-em-minerais-criticos.htm",
-          "source": "noticias.uol.com.br",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula disse a Xi Jinping, em reunião bilateral, que quer aprofundar a relação com a China na área de minerais críticos."
-        },
-        {
-          "title": "Supersalários ficam para 2027 após fala de Hugo Motta",
-          "url": "https://quenty.com.br/resumo/15-dezembro-2026/supersalarios-ficam-sem-previsao-de-votacao-apos-adiamento-do-projeto-de-lula",
-          "source": "quenty.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "A proposta contra os supersalários no serviço público não foi protocolada e o tema ficou para 2027 após fala de Hugo Motta."
-        },
-        {
-          "title": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
-          "url": "https://www.cnbc.africa/2026/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs",
-          "source": "www.cnbc.africa",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula alertou contra o uso de tarifas discriminatórias como instrumento de pressão no comércio internacional."
-        },
-        {
-          "title": "Government rules out Caixa purchase of BRB; Federal District schedules new meeting",
-          "url": "https://ofio.com.br/government-rules-out-caixa-purchase-of-brb-federal-district-schedules-new-meeting/",
-          "source": "ofio.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O governo federal descartou a compra do Banco de Brasília pela Caixa em meio à crise da instituição do Distrito Federal."
-        },
-        {
-          "title": "Governo divulga pauta da última semana de votações e MP das Bets fica de fora",
-          "url": "https://igamingwire.app/article/governo-divulga-pauta-da-ultima-semana-de-votacoes-e-mp-das-bets-fica-27ab4283-04dd-464c-8a9f-6aa169a2367b",
-          "source": "igamingwire.app",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O governo apresentou suas prioridades para a última semana de votações do Congresso sem incluir a medida provisória das bets."
-        },
-        {
-          "title": "Governo é contra pauta-bomba de reajuste do Simples e tenta barrar medida",
-          "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O governo se posicionou contra o projeto de reajuste das faixas do Simples Nacional e tenta impedir sua votação na Câmara."
-        },
-        {
-          "title": "Congress Holds Final Joint Session to Vote on 34 Presidential Vetoes and the 2027 LDO",
-          "url": "https://particle.news/story/congress-holds-final-joint-session-to-vote-on-34-presidential-vetoes-and-the-2027-ldo",
-          "source": "particle.news",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Uma sessão conjunta do Congresso foi convocada para decidir sobre 34 vetos presidenciais, projetos orçamentários e a LDO de 2027."
-        },
-        {
-          "title": "PF faz buscas contra ex-governador Ibaneis Rocha em nova fase da Operação Compliance Zero",
-          "url": "https://www.argosnews.com.br/news/ai-ibaneis-compliance-zero-12a-fase-e3bfbbb22fff",
-          "source": "www.argosnews.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "A Polícia Federal realizou buscas contra o ex-governador Ibaneis Rocha em nova fase da Operação Compliance Zero."
-        },
-        {
-          "title": "No G20, Lula diz que vai ao Xingu entregar balsa solicitada por Raoni",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lula-raoni.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Meio ambiente e clima",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Lula anunciou que voltará ao Xingu para entregar a balsa prometida ao cacique Raoni."
-        },
-        {
-          "title": "Responsabilidade fiscal e compromisso social marcam política econômica do governo Lula",
-          "url": "https://ptnosenado.org.br/responsabilidade-fiscal-e-compromisso-social-marcam-politica-economica-do-governo-lula/",
-          "source": "ptnosenado.org.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "A política econômica do governo Lula foi apresentada como uma combinação de responsabilidade fiscal, crescimento, geração de empregos e compromisso social."
-        },
-        {
-          "title": "Conselho Nacional de Segurança Pública faz balanço de 2026 e debate prioridades para 2027",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/conselho-nacional-de-seguranca-publica-faz-balanco-de-2026-e-debate-prioridades-para-2027",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O Conselho Nacional de Segurança Pública fez um balanço de 2026 e debateu as prioridades do setor para 2027."
-        },
-        {
-          "title": "Ministro da Justiça e da Segurança Pública participa da apresentação de resultados da Senappen em 2026",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/ministro-da-justica-e-da-seguranca-publica-participa-da-apresentacao-de-resultados-da-senappen-em-2026",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "O ministro da Justiça participou da apresentação dos resultados de 2026 da Senappen, que incluiu 138 penitenciárias estaduais."
-        },
-        {
-          "title": "Aqui Tem Dose Certa: medicamentos pediátricos manipulados no SUS",
-          "url": "https://anfarmag.org.br/conteudos/aqui-tem-dose-certa-medicamentos-pediatricos-sus/",
-          "source": "anfarmag.org.br",
-          "theme": "Saúde",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "O Ministério da Saúde lançou o Aqui Tem Dose Certa, iniciativa de medicamentos pediátricos manipulados no SUS."
-        },
-        {
-          "title": "Formatec-SUS celebra primeiro ano com quase 8 mil vagas iniciadas e inauguração de turmas de cursos técnicos no Distrito Federal",
-          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/formatec-sus-celebra-primeiro-ano-com-quase-8-mil-vagas-iniciadas-e-inauguracao-de-turmas-de-cursos-tecnicos-no-distrito-federal",
-          "source": "www.gov.br",
-          "theme": "Saúde",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "O Formatec-SUS completou um ano com quase 8 mil vagas iniciadas e a abertura de novas turmas de cursos técnicos no Distrito Federal."
-        }
-      ]
+     "title": "Lula defende PEC do ajuste fiscal e descarta corte em programas",
+     "url": "https://radioeldoradoam.com.br/2026/12/12/lula-defende-pec-do-ajuste-fiscal-e-descarta-corte-em-programas/",
+     "source": "radioeldoradoam.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula defendeu publicamente a PEC do ajuste fiscal e descartou cortes em programas e benefícios."
     },
     {
-      "date": "2026-12-16",
-      "balance": 1.3,
-      "stories": [
-        {
-          "title": "Governo sanciona, sem vetos, lei que eleva taxação sobre bancos e big techs",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/pl-ajuste-fiscal.ghtm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "Geraldo Alckmin, presidente em exercício, sancionou sem vetos a lei que cria a Cide-Digital e eleva a taxação sobre bancos e grandes empresas de tecnologia."
-        },
-        {
-          "title": "Após impasse no G20, Lula enfrenta queda na aprovação, novos impostos e pressão para definir ministérios",
-          "url": "https://jornalagoralitoralnorte.com.br/apos-impasse-no-g20-lula-enfrenta-queda-na-aprovacao-novos-impostos-e-pressao-para-definir-ministerios/",
-          "source": "jornalagoralitoralnorte.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Após o impasse no G20, Lula enfrenta queda de aprovação, novos impostos e pressão para definir a composição dos ministérios."
-        },
-        {
-          "title": "Lula deve anunciar até o fim da semana os ministros do Centrão",
-          "url": "http://oportavoz.com.br/noticia/lula-deve-anunciar-ate-o-fim-da-semana-os-ministros-do-centrao-c9b13111",
-          "source": "oportavoz.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula prevê anunciar até o fim da semana os ministros indicados pelo Centrão, cujos cinco partidos podem comandar até 11 ministérios."
-        },
-        {
-          "title": "\"Useless document\": Brazil President Lula criticises G20 declaration over climate change exclusion",
-          "url": "http://www.OdishaPost.news/news/useless-document-brazil-president-lula-criticises-g20-declaration-over-climate-change-exclusion20261216081202/",
-          "source": "www.odishapost.news",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula criticou a declaração do G20 pela exclusão do tema climático, chamando-a de documento inútil, e o Brasil se recusou a assiná-la."
-        },
-        {
-          "title": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Ao chegar ao Brasil, Lula celebrou o fim da escala 6x1 e pediu que empresários compreendam a necessidade de descanso dos trabalhadores."
-        },
-        {
-          "title": "PL das big techs: Senado aprova regulação econômica dos mercados digitais",
-          "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/16/pl-das-big-techs-dezembro-2026.ghtm",
-          "source": "www.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "O Senado aprovou o texto-base do projeto do governo de regulação econômica dos mercados digitais, conhecido como PL das big techs."
-        },
-        {
-          "title": "Governo propõe tirar R$ 3 bilhões do Farmácia Popular e do Pé-de-Meia Universitário",
-          "url": "http://ncnews.com.br/2026/12/16/governo-cortes-farmacia-popular-pe-de-meia-orcamento-2027/",
-          "source": "ncnews.com.br",
-          "theme": "Programas sociais",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "O governo propôs retirar R$ 1 bilhão do Farmácia Popular e R$ 2 bilhões da reserva do Pé-de-Meia Universitário no Orçamento de 2027."
-        },
-        {
-          "title": "Presidente Lula sanciona Projeto de Lei que institucionaliza a Força Nacional do SUS nesta quinta-feira (17/12), em Brasília",
-          "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-sanciona-projeto-de-lei-que-institucionaliza-a-forca-nacional-do-sus-nesta-quinta-feira-17-12-em-brasilia",
-          "source": "www.gov.br",
-          "theme": "Saúde",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "O Planalto anunciou que Lula sancionará em 17 de dezembro o projeto que institucionaliza a Força Nacional do SUS."
-        },
-        {
-          "title": "Senate Rejects Government, Maintains Tax Credits for Charities",
-          "url": "https://www.nexa.plus/en/news/17-12-2026/senate-rejects-government-maintains-tax-credits-for-charities",
-          "source": "www.nexa.plus",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O Senado manteve a imunidade tributária de entidades filantrópicas, como Santas Casas e Apaes, em derrota legislativa para o governo."
-        },
-        {
-          "title": "Petrobras Export Margins Squeezed by Extended 12% Oil Tax",
-          "url": "https://brznews.com/article/politics-petrobras-export-margins-squeezed-by-extended-12-oil-tax",
-          "source": "brznews.com",
-          "theme": "Infraestrutura e energia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O governo prorrogou por dois meses o imposto de 12% sobre exportações de petróleo bruto, pressionando as margens da Petrobras."
-        },
-        {
-          "title": "Senate Approves Desenrola 3.0 Bill Including MEI Provisions",
-          "url": "https://www.nexa.plus/en/news/17-12-2026/senate-approves-desenrola-3-0-bill-including-mei-provisions",
-          "source": "www.nexa.plus",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "O Senado aprovou o Desenrola 3.0, originado de medida provisória, incluindo dispositivos voltados aos microempreendedores individuais."
-        },
-        {
-          "title": "Andrade Assis - Advogado",
-          "url": "https://andradeassis.jur.adv.br/detalhe_noticia/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula",
-          "source": "andradeassis.jur.adv.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O ministro Flávio Dino, do STF, deu cinco dias para o governo federal explicar as regras do decreto de Lula sobre a escala 6x1."
-        },
-        {
-          "title": "Guardas Municipais recebem 286 novas viaturas, além de armas de menor potencial ofensivo, para reforçar o policiamento preventivo em todo o País",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/guardas-municipais-recebem-286-novas-viaturas-alem-de-armas-de-menor-potencial-ofensivo-para-reforcar-o-policiamento-preventivo-em-todo-o-pais",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Guardas municipais receberam 286 novas viaturas e armas de menor potencial ofensivo para reforçar o policiamento preventivo no país."
-        },
-        {
-          "title": "Dados apontam queda de 51,9% nos roubos de cargas no RJ",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/dados-apontam-queda-de-51-9-nos-roubos-de-cargas-no-rj",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Dados do Ministério da Justiça apontaram queda de 51,9% nos roubos de cargas no Rio de Janeiro após ação integrada com o governo estadual."
-        },
-        {
-          "title": "Brazil: Decree authorizes 950 federal appointments",
-          "url": "https://www.lexvira.com/en/pulse/brazil-decree-authorizes-950-federal-appointments",
-          "source": "www.lexvira.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Decreto federal autorizou 950 nomeações de aprovados em concursos públicos que estavam fora dos limites originais de vagas."
-        },
-        {
-          "title": "Governo Federal destina mais de R$ 4 milhões em drones e tecnologia antidrone para reforçar a segurança pública da Bahia",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-destina-mais-de-r-4-milhoes-em-drones-e-tecnologia-antidrone-para-reforcar-a-seguranca-publica-da-bahia-1",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "O governo federal destinou mais de R$ 4 milhões em drones e tecnologia antidrone para a segurança pública da Bahia."
-        },
-        {
-          "title": "Governo Federal combate incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-combate-incendios-florestais-na-amazonia-com-recursos-do-fundo-nacional-de-seguranca-publica",
-          "source": "www.gov.br",
-          "theme": "Meio ambiente e clima",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "O governo federal anunciou ações de combate a incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública."
-        },
-        {
-          "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
-          "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
-          "source": "www.gov.br",
-          "theme": "Educação",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "Estudantes de Medicina bolsistas do Prouni alcançaram 89% de proficiência no Enamed 2026, com desempenho também acima da média entre cotistas."
-        }
-      ]
+     "title": "Lula defende aliança e diz que se as coisas derem errado \"todo mundo perde\"",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/natal-no-alvorada.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula defendeu a formação de alianças para o quarto mandato e afirmou que, se as coisas derem errado, todo mundo perde."
     },
     {
-      "date": "2026-12-17",
-      "balance": -1.9,
-      "stories": [
-        {
-          "title": "Congresso ignora ajuste e aprova Orçamento com valor recorde para emendas",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-orcamento-2027.ghtm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "O Congresso aprovou o Orçamento de 2027 com recorde de R$ 68,7 bilhões para emendas, ignorando o ajuste fiscal."
-        },
-        {
-          "title": "Lula afirma que ministérios do quarto mandato estão 99% definidos e confirma Padilha na Saúde",
-          "url": "https://ncnews.com.br/2026/12/17/lula-afirma-que-ministerios/",
-          "source": "ncnews.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula afirmou que os ministérios do quarto mandato estão 99% definidos e confirmou Alexandre Padilha na Saúde."
-        },
-        {
-          "title": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-          "url": "https://www.contaimpostos.com.br/noticias/2026-12-17-ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026-9d2bff",
-          "source": "www.contaimpostos.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "O ministro da Fazenda previu déficit de até R$ 60 bilhões nas contas públicas de 2026."
-        },
-        {
-          "title": "Brazil: Congress overturns Lula vetoes, restoring pay raises for court and Senate staff",
-          "url": "https://smartseithi.com/news/2026-12-17/brazil-congress-overturns-vetoes-pay/",
-          "source": "smartseithi.com",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "O Congresso derrubou vetos de Lula e restabeleceu reajustes salariais de servidores do Judiciário e do Senado."
-        },
-        {
-          "title": "Congresso aprova LDO de 2027 com meta de superávit de R$ 73 bilhões",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O Congresso aprovou a LDO de 2027 com meta de superávit de R$ 73 bilhões."
-        },
-        {
-          "title": "Lula brings Mexico and Canada together at Trump’s G20 summit | CDS News",
-          "url": "https://cdsnews.com/article/lula-uses-g20-summit-to-rally-mexico-and-canada-against-tariff-pressures-607109/",
-          "source": "cdsnews.com",
-          "theme": "Relações exteriores",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula articulou com México e Canadá uma reação conjunta às pressões tarifárias durante a cúpula do G20."
-        },
-        {
-          "title": "Lula destaca papel das Forças Armadas na defesa da democracia",
-          "url": "https://agoradiario.com.br/noticia/37153/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
-          "source": "agoradiario.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Em cerimônia em Brasília, Lula destacou o papel das Forças Armadas na defesa da democracia."
-        },
-        {
-          "title": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O governo anunciou Márcio Elias Rosa como ministro da Defesa no quarto mandato de Lula."
-        },
-        {
-          "title": "Alckmin urges public security partnerships as PRF remit expands",
-          "url": "https://kettlenews.com/news/2026/12/17/alckmin-calls-for-federal-priority-and-municipal-role-in-public-security",
-          "source": "kettlenews.com",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Alckmin defendeu parcerias de segurança pública com liderança federal, participação dos municípios e apoio da Defesa, em meio à ampliação das atribuições da PRF."
-        },
-        {
-          "title": "Brazil enacts digital platform tax and raises bank levy",
-          "url": "https://wo.news/en/story/2026/12/brazil-enacts-digital-platform-tax-and-raises-bank-levy-aa2aed03e40a/",
-          "source": "wo.news",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O Brasil instituiu imposto de até 5% sobre receitas de plataformas digitais e elevou a tributação sobre bancos."
-        },
-        {
-          "title": "GDF fecha acordo com Fazenda para manter BRB público, diz governadora",
-          "url": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/17/brb-continua-banco-publico-e-gdf-fecha-acordo-com-fazenda-diz-governadora.htm",
-          "source": "noticias.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "A governadora do Distrito Federal afirmou ter fechado acordo com o Ministério da Fazenda para manter o BRB público."
-        },
-        {
-          "title": "Governo dá medalha de mérito na saúde a Bela Gil, Claudia Raia e ex-BBBs",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/governo-da-medalha-de-merito-na-saude-a-bela-gil-claudia-raia-e-ex-bbbs.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Saúde",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O governo federal condecorou artistas como Gilberto Gil, Bela Gil e Cláudia Raia e ex-BBBs com medalha de mérito na saúde."
-        },
-        {
-          "title": "Lula diz ter recusado convite de Harvard e ironiza Ciro: 'Veja como voltou'",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-relembra-convite-de-harvard-e-ironiza-ciro-veja-como-voltou.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Lula disse ter recusado um convite de Harvard em 1998 e ironizou Ciro Gomes ao comentar o episódio."
-        },
-        {
-          "title": "PRF realiza maior entrega de armamento de sua história e investe R$ 12,7 milhões na modernização do efetivo",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/prf-realiza-maior-entrega-de-armamento-de-sua-historia-e-investe-r-12-7-milhoes-na-modernizacao-do-efetivo",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "A PRF realizou a maior entrega de armamento de sua história, com investimento de R$ 12,7 milhões na modernização do efetivo."
-        },
-        {
-          "title": "Governo Federal lança Parlatório Inteligente com investimento de R$ 10,1 milhões para combater o crime organizado",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-lanca-parlatorio-inteligente-com-investimento-de-r-10-1-milhoes-para-combater-o-crime-organizado",
-          "source": "www.gov.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 0.5,
-          "summary": "O governo federal lançou o Parlatório Inteligente, com investimento de R$ 10,1 milhões para combater o crime organizado."
-        }
-      ]
+     "title": "Escala 5x2: Governo defende cronograma no STF e critica pedido de adiamento a quatro dias da mudança",
+     "url": "https://aloalobahia.com/noticias/2026/12/12/escala-5x2-governo-defende-cronograma-no-stf-e-critica-pedido-de-adiamento-a-quatro-dias-da-mudanca/",
+     "source": "aloalobahia.com",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "A AGU defendeu no STF a manutenção do cronograma da jornada 5×2 e criticou o pedido de adiamento a poucos dias da mudança."
     },
     {
-      "date": "2026-12-18",
-      "balance": 0.5,
-      "stories": [
-        {
-          "title": "Brazil's Congress approves 2027 budget with record 68.7 billion reais in earmarks",
-          "url": "https://minhasnoticias.ia.br/en/news/2026-12-18/brazil-s-congress-approves-2027-budget-with-record-68-7-billion-reais-in-earmark/",
-          "source": "minhasnoticias.ia.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "O Congresso aprovou o Orçamento de 2027, de R$ 7,5 trilhões, com recorde de R$ 68,7 bilhões em emendas parlamentares."
-        },
-        {
-          "title": "BRB: Acordo entre Governo e Banco de Brasília - Portal Tela",
-          "url": "https://www.portaltela.com/politica/2026/12/18/fux-homologa-acordo-entre-uniao-e-df-para-reorganizar-situacao-financeira-do-brb/",
-          "source": "www.portaltela.com",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "O ministro Luiz Fux homologou acordo envolvendo o governo federal e o BRB, com linha de crédito de R$ 3 bilhões da Caixa e criação de empresa pública para assumir obrigações do banco."
-        },
-        {
-          "title": "Lula defende a catadores Trabuco na Fazenda: 'Sei o caráter desse homem'",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-defende-banqueiro-na-fazenda-sei-o-carater-desse-homem.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula defendeu a escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda, afirmando conhecer seu caráter."
-        },
-        {
-          "title": "Lula expected to name Audo Faleiro as Brazil’s foreign minister, sources say",
-          "url": "https://wtbx.com/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazils-foreign-minister-sources-say/",
-          "source": "wtbx.com",
-          "theme": "Relações exteriores",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula deve nomear Audo Faleiro como ministro das Relações Exteriores, em substituição a Mauro Vieira, segundo fontes citadas pela Reuters."
-        },
-        {
-          "title": "Lula sanctions tax breaks for Brazil's waste pickers; R$274m announced",
-          "url": "https://en.hot08.com/posts/article-cb4de479-4f4d-434f-888f-a7291105c966/",
-          "source": "en.hot08.com",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Lula sancionou benefícios fiscais para catadores e anunciou R$ 274 milhões voltados ao setor."
-        },
-        {
-          "title": "Brazil’s federal government hands over 2.254 homes across ten cities",
-          "url": "https://kettlenews.com/news/2026/12/18/federal-government-hands-over-2-254-homes-across-ten-brazilian-cities",
-          "source": "kettlenews.com",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "O governo federal entregou 2.254 moradias em dez cidades brasileiras."
-        },
-        {
-          "title": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
-          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O Orçamento fixou o salário mínimo de 2027 em R$ 1.743, com efeitos sobre aposentadorias e benefícios do INSS e sobre o abono."
-        },
-        {
-          "title": "Lula associa emendas a ‘assalto’, promete briga e diz que Boulos chega ao PT em ‘primeira classe’ – 18/12/2026 – Política - Acontece Paraná",
-          "url": "https://aconteceparana.com.br/lula-associa-emendas-a-assalto-promete-briga-e-diz-que-boulos-chega-ao-pt-em-primeira-classe-18-12-2026-politica/",
-          "source": "aconteceparana.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula comparou emendas parlamentares a um “assalto”, prometeu enfrentamento sobre o tema e afirmou que Boulos chega ao PT em “primeira classe”."
-        },
-        {
-          "title": "Lula compara orçamento a gastos domésticos e defende ajuste",
-          "url": "https://quenty.com.br/resumo/18-dezembro-2026/lula-defende-ajuste-fiscal-e-compara-orcamento-publico-as-contas-domesticas",
-          "source": "quenty.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Na ExpoCatadores, em São Paulo, Lula comparou o orçamento público aos gastos domésticos e defendeu controle e equilíbrio das contas."
-        },
-        {
-          "title": "Alckmin sinaliza três frentes contra o crime organizado",
-          "url": "https://www.spacemoney.com.br/politica/alckmin-tres-frentes-seguranca-publica-crime-organizado/",
-          "source": "www.spacemoney.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Indicado para o futuro Ministério da Segurança Pública, Geraldo Alckmin sinalizou prioridades como retomada territorial e combate ao crime organizado e ao crime digital."
-        },
-        {
-          "title": "Congresso Nacional derruba veto de Lula e flexibiliza regras para aquisição de armas por policiais e militares",
-          "url": "https://www.exclusivabahia.com.br/noticia/1219",
-          "source": "www.exclusivabahia.com.br",
-          "theme": "Segurança pública",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O Congresso derrubou veto de Lula e flexibilizou as regras de aquisição de armas por policiais e militares."
-        },
-        {
-          "title": "Lula diz que políticas para catadores avançaram menos do que esperava",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-diz-que-politicas-para-catadores-avancaram-menos-do-que-esperava.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Programas sociais",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Lula disse que as políticas para catadores avançaram menos do que ele esperava."
-        },
-        {
-          "title": "Lula promete viabilizar centro de direitos da população em situação de rua",
-          "url": "https://viva.com.br/cidadania-e-direitos/lula-promete-viabilizar-centro-de-direitos-da-populacao-em-situacao-de-rua.html",
-          "source": "viva.com.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula prometeu viabilizar um centro nacional de defesa dos direitos da população em situação de rua e pediu R$ 5 milhões ao Ministério da Fazenda para sua criação."
-        },
-        {
-          "title": "PT Ceará  – Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
-          "url": "https://ptceara.org.br/noticias/governo-lula-desmente-cortes-no-farmacia-popular-e-no-pe-de-meia/",
-          "source": "ptceara.org.br",
-          "theme": "Programas sociais",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "O governo negou cortes no Farmácia Popular e no Pé-de-Meia, com o Ministério do Planejamento confirmando R$ 1,5 bilhão adicionais."
-        },
-        {
-          "title": "Governo Lula garante orçamento recorde para saúde e educação em 2027",
-          "url": "https://pt.org.br/governo-lula-garante-orcamento-recorde-para-saude-e-educacao-em-2027/?amp=1",
-          "source": "pt.org.br",
-          "theme": "Saúde",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Segundo o governo, saúde e educação terão em 2027 os maiores orçamentos de sua história."
-        },
-        {
-          "title": "Brasil em 2027: o ajuste fiscal e o impacto sobre a população mais vulnerável",
-          "url": "https://portalnovocontexto.com.br/brasil-em-2027-o-ajuste-fiscal-e-o-impacto-sobre-a-populacao-mais-vulneravel/",
-          "source": "portalnovocontexto.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Matéria analisa como a proposta de ajuste fiscal e cortes bilionários do governo federal para 2027 pode afetar a população mais vulnerável, a saúde e a educação."
-        },
-        {
-          "title": "Lula cutuca Trump sobre IA: 'Quero que fale português e faça o L'",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-cutuca-trump-sobre-ia-quero-que-fale-portugues-e-faca-o-l.ghtm",
-          "source": "noticias.uol.com.br",
-          "theme": "Outros",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "Em tom descontraído, Lula cutucou Trump ao dizer que quer uma inteligência artificial que fale português e “faça o L”."
-        }
-      ]
+     "title": "Corte de 20% em benefícios tributários pode ser a medida mais potente do ajuste fiscal - Blog do Aragão",
+     "url": "https://blogmarcusaragao.com.br/corte-de-20-em-beneficios-tributarios-pode-ser-a-medida-mais-potente-do-ajuste-fiscal/",
+     "source": "blogmarcusaragao.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Análise aponta o corte de 20% nos benefícios tributários como potencialmente a medida mais potente do ajuste fiscal."
     },
     {
-      "date": "2026-12-19",
-      "balance": -3.1,
-      "stories": [
-        {
-          "title": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
-          "url": "https://negociosagora.com.br/2026/12/19/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb/",
-          "source": "negociosagora.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "O governo Lula publicou neste sábado uma medida provisória que regulamenta o acordo para socorrer o BRB."
-        },
-        {
-          "title": "ula critica valor recorde de emendas no Orçamento de 2027",
-          "url": "https://portalterradaluz.com.br/principal/politica-lula-critica-valor-recorde-de-emendas-no-orcamento-de-2027/",
-          "source": "portalterradaluz.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 2,
-          "summary": "Lula criticou o volume recorde de recursos destinados às emendas parlamentares no Orçamento da União de 2027."
-        },
-        {
-          "title": "Orçamento de 2027 aprovado: R$ 68,7 bilhões para emendas, mais dinheiro para o Bolsa Família e salário mínimo previsto em R$ 1.741. O que diz cada lado",
-          "url": "https://doisladosdapolitica.com.br/orcamento-2027-aprovado-emendas-68-bilhoes-salario-minimo-bolsa-familia-o-que-diz-cada-lado/",
-          "source": "doisladosdapolitica.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O Orçamento de 2027 foi aprovado com R$ 68,7 bilhões em emendas, mais recursos para o Bolsa Família e salário mínimo previsto de R$ 1.741."
-        },
-        {
-          "title": "A mudança que o governo Lula vai propor ao STF na reforma tributária",
-          "url": "https://www.newsboku.com/story/a-mudanca-que-o-governo-lula-vai-propor-ao-stf-na-reforma-tributaria",
-          "source": "www.newsboku.com",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Após o STF rejeitar pedidos de adiamento da reforma tributária, o governo Lula anunciou que proporá à Corte a prorrogação do início da cobrança dos novos impostos."
-        },
-        {
-          "title": "Lula ainda enfrenta impasses para definir ministérios de 2027; veja os nomes confirmados e cotados",
-          "url": "https://ncnews.com.br/2026/12/19/ministros-lula-2027-confirmados-cotados-impasses/",
-          "source": "ncnews.com.br",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1.5,
-          "summary": "Lula ainda enfrenta impasses para definir os ministérios de 2027, entre nomes já confirmados e outros cotados."
-        },
-        {
-          "title": "Lula assina decreto que regulamenta o fim da escala 6x1 e garante dois dias de descanso - Rádio Nova Ribeirão - O Som da Nossa Terra",
-          "url": "https://www.radionovaribeirao.com.br/noticias/lula-assina-decreto-que-regulamenta-o-fim-da-escala-6x1-e-garante-dois-dias-de-descanso/",
-          "source": "www.radionovaribeirao.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "Lula assinou decreto que regulamenta o fim da escala 6x1, estabelecendo jornada de até cinco dias de trabalho e garantindo dois dias de descanso."
-        },
-        {
-          "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
-          "url": "https://mixme.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
-          "source": "mixme.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Alckmin, futuro ministro da Segurança, prometeu ação firme contra o crime organizado em três frentes de combate."
-        },
-        {
-          "title": "Brazil: Congress approves 21 measures in a week that weaken fiscal adjustment package",
-          "url": "https://smartseithi.com/news/2026-12-19/brazil-congress-21-measures-fiscal-packa/",
-          "source": "smartseithi.com",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O Congresso aprovou em uma semana 21 medidas que enfraquecem o pacote de ajuste fiscal do governo."
-        },
-        {
-          "title": "'Meu pirão primeiro' do Congresso aumenta risco de estagflação na economia",
-          "url": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/19/meu-pirao-primeiro-do-congresso-dificulta-evitar-estagflacao-na-economia.htm",
-          "source": "economia.uol.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Análise avalia que a postura do Congresso na condução do Orçamento aumenta o risco de estagflação na economia em 2027."
-        },
-        {
-          "title": "Brazil's Congress approves 2027 guidelines with R$ 73.22 billion surplus target",
-          "url": "https://wo.news/en/story/2026/12/brazil-s-congress-approves-2027-guidelines-with-r-73-22-billion-surplus-target-9c49294c79ce/",
-          "source": "wo.news",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "O Congresso aprovou as diretrizes orçamentárias de 2027 com meta de superávit de R$ 73,22 bilhões e banda de tolerância de R$ 36,61 bilhões."
-        },
-        {
-          "title": "Rede privativa do governo é avaliada para integrar cinco forças de segurança na posse e em novo ministério",
-          "url": "https://hogrid.com/blog/tecnologia/rede-privativa-governo-avaliada-posse-cinco-forcas-seguranca",
-          "source": "hogrid.com",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "O governo federal avalia usar sua rede privativa de comunicação para integrar cinco forças de segurança na posse presidencial de 5 de janeiro de 2027 e no novo ministério."
-        }
-      ]
+     "title": "Lula Accelerates Cabinet Picks, Invites PSD Leaders as Party Fights Over Environment Seat",
+     "url": "https://particle.news/story/lula-accelerates-cabinet-picks-invites-psd-leaders-as-party-fights-over-environment-seat",
+     "source": "particle.news",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula acelerou as escolhas para o gabinete, convidou lideranças do PSD e partidos disputam a pasta do Meio Ambiente."
     },
     {
-      "date": "2026-12-20",
-      "balance": 1.6,
-      "stories": [
-        {
-          "title": "Lula confirma quatro nomes para ministérios, incluindo Audo Faleiro nas Relações Exteriores",
-          "url": "https://www.reuters.com/pt/brasil/URO3H7DMMBPAFJFUS5AAWUQLUE-2026-12-20/",
-          "source": "www.reuters.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 2,
-          "summary": "Lula confirmou quatro nomes para o ministério do próximo mandato, incluindo Audo Faleiro para o Ministério das Relações Exteriores."
-        },
-        {
-          "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
-          "url": "https://marconacional.com.br/materia/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb/",
-          "source": "marconacional.com.br",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "O governo federal editou uma medida provisória com um plano de emergência para proteger os depósitos no BRB."
-        },
-        {
-          "title": "Alckmin na Segurança Pública: o que muda no combate ao crime organizado?",
-          "url": "https://gazetadoparana.com.br/publico/alckmin-na-seguranca-publica-o-que-muda-no-combate-ao-crime-organizado",
-          "source": "gazetadoparana.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Alckmin assumirá o novo Ministério da Segurança Pública em 2027 com a missão de ampliar a integração policial e combater o crime organizado."
-        },
-        {
-          "title": "Lamento que empresários tenham tentado atrasar a 5x2 no STF, diz Lula",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lamento-que-empresarios-tenham-tentado-atrasar-a-5x2-no-stf-diz-lula.htm",
-          "source": "noticias.uol.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula lamentou que empresários tenham tentado atrasar no STF o início da escala de trabalho 5x2."
-        },
-        {
-          "title": "Lula promete salário mínimo acima da inflação em live",
-          "url": "https://quenty.com.br/resumo/20-dezembro-2026/lula-promete-manter-ganho-real-do-salario-minimo-mas-debate-se-ele-chega-ao-bolso",
-          "source": "quenty.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Em transmissão ao vivo, Lula prometeu um salário mínimo com reajuste acima da inflação."
-        },
-        {
-          "title": "Lula defende elevar investimentos no Brasil para até 21% do PIB",
-          "url": "https://www.connectweek.com.br/noticia/lula-meta-investimentos-21-pib",
-          "source": "www.connectweek.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1,
-          "summary": "Lula defendeu elevar a taxa de investimento no Brasil para uma faixa de 20% a 21% do PIB."
-        },
-        {
-          "title": "Record earmarks, pay rises and new tax breaks: the week Congress undid Brazil's fiscal adjustment",
-          "url": "https://ceoone.com.br/en/article/record-earmarks-pay-rises-and-new-tax-breaks-the-week-congress-undid-brazils-fiscal-adjustment",
-          "source": "ceoone.com.br",
-          "theme": "Economia",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "O Congresso aprovou emendas recordes, reajustes e novos benefícios fiscais que desfizeram o ajuste fiscal brasileiro."
-        },
-        {
-          "title": "How the Markets Won Brazil’s Third Round",
-          "url": "https://solidarity-us.org/how-the-markets-won-brazils-third-round/",
-          "source": "solidarity-us.org",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 0.5,
-          "summary": "Análise sustenta que os mercados saíram vencedores da disputa política brasileira, apesar da vitória eleitoral de Lula."
-        }
-      ]
+     "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+     "url": "https://pindoramafm.com.br/noticia/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+     "source": "pindoramafm.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O PT deve continuar no comando da Saúde e da Educação, pastas de grandes orçamentos, com Alexandre Padilha cotado para permanecer."
     },
     {
-      "date": "2026-12-21",
-      "balance": 0,
-      "stories": [
-        {
-          "sentiment": 0,
-          "source": "www.reuters.com",
-          "summary": "O ministro Dias Toffoli homologou o acordo do governo federal com o setor produtivo para adiar para março a entrada em vigor da reforma tributária.",
-          "theme": "Economia",
-          "title": "Toffoli homologa acordo para adiar entrada em vigor da reforma tributária para março",
-          "url": "https://www.reuters.com/pt/brasil/PANMAJQFRVMV5AND4TC3VDPD4A-2026-12-21/",
-          "weight": 2
-        },
-        {
-          "sentiment": 0,
-          "source": "negociosagora.com.br",
-          "summary": "Lula confirmou nomes para o quarto mandato, mantendo três ministros e trocando o comando das Relações Exteriores para Audo Faleiro.",
-          "theme": "Política e instituições",
-          "title": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
-          "url": "https://negociosagora.com.br/2026/12/21/lula-4-veja-os-ministros-anunciados-e-os-nomes-cotados-para-o-proximo-governo/",
-          "weight": 2
-        },
-        {
-          "sentiment": 0,
-          "source": "portaltrend.com.br",
-          "summary": "Lula fechou acordo com o MDB para o quarto mandato, destinando três ministérios ao partido a partir de 2027.",
-          "theme": "Política e instituições",
-          "title": "Lula fecha acordo com MDB e define três ministérios para 2027",
-          "url": "https://portaltrend.com.br/lula-fecha-acordo-mdb-isnaldo-bulhoes-renan-filho-jader-filho-ministerios-2027/",
-          "weight": 1.5
-        },
-        {
-          "sentiment": -1,
-          "source": "www.cm.com.br",
-          "summary": "O anúncio de quatro ministros abriu uma semana de Natal marcada por negociações de cargos e impasses entre os três poderes.",
-          "theme": "Política e instituições",
-          "title": "Quatro ministros são anunciados, mas há impasses nos três poderes",
-          "url": "https://www.cm.com.br/politica/2026/12/345001-quatro-ministros-sao-anunciados-mas-ha-impasses-nos-tres-poderes.html",
-          "weight": 1.5
-        },
-        {
-          "sentiment": 0,
-          "source": "www.cm.com.br",
-          "summary": "O governo publicou medida provisória que regulamenta o acordo do BRB após a homologação, pelo ministro Luiz Fux, do entendimento entre o GDF e a União.",
-          "theme": "Economia",
-          "title": "Governo publica medida provisória que regulamenta acordo do BRB",
-          "url": "https://www.cm.com.br/nacional/distrito-federal/2026/12/344998-governo-publica-medida-provisoria-que-regulamenta-acordo-do-brb.html",
-          "weight": 1.5
-        },
-        {
-          "sentiment": -1,
-          "source": "digesta.news",
-          "summary": "O Orçamento de 2027 aprovado pelo Congresso não inclui recursos para algumas promessas de campanha de Lula.",
-          "theme": "Economia",
-          "title": "Brazil's 2027 budget omits some Lula campaign promises",
-          "url": "https://digesta.news/cluster/1794267",
-          "weight": 1.5
-        },
-        {
-          "sentiment": 1,
-          "source": "nero.com.br",
-          "summary": "Lula afirmou que pretende continuar aumentando o salário mínimo acima da inflação.",
-          "theme": "Economia",
-          "title": "Lula promete manter aumento real do salário mínimo - Nero",
-          "url": "https://nero.com.br/lula-promete-manter-aumento-real-do-salario-minimo/",
-          "weight": 1
-        },
-        {
-          "sentiment": 0,
-          "source": "antoniodescobre-noticias.ciorcero07.workers.dev",
-          "summary": "Na manhã da votação do projeto de inteligência artificial, o governo classificou um anúncio contrário à proposta como desinformação.",
-          "theme": "Outros",
-          "title": "Today, 21 December: government calls ad against Brazil's AI bill disinformation before the vote",
-          "url": "https://antoniodescobre-noticias.ciorcero07.workers.dev/en/story/marco-legal-ia-21-dezembro-governo-chama-anuncio-folha-desinformacao-tres-anos-meio",
-          "weight": 1
-        },
-        {
-          "sentiment": 1,
-          "source": "www.gov.br",
-          "summary": "O Ministério da Justiça e Segurança Pública anunciou recorde histórico estimado de R$ 308 milhões em investimentos em operações integradas contra facções criminosas.",
-          "theme": "Segurança pública",
-          "title": "MJSP alcança recorde histórico de investimentos em operações integradas com investimento estimado de R$ 308 milhões",
-          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-alcanca-recorde-historico-de-investimentos-em-operacoes-integradas-com-investimento-estimado-de-r-308-milhoes",
-          "weight": 1
-        },
-        {
-          "sentiment": 1,
-          "source": "formoney.com.br",
-          "summary": "Geraldo Alckmin prometeu ação firme contra o crime organizado à frente da área de Segurança.",
-          "theme": "Segurança pública",
-          "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
-          "url": "https://formoney.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
-          "weight": 1
-        },
-        {
-          "sentiment": 0,
-          "source": "www.joaorego.com.br",
-          "summary": "Com oito nomes já anunciados, Lula iniciou conversas para completar o ministério e definir a cúpula militar do próximo governo.",
-          "theme": "Política e instituições",
-          "title": "Lula começa a fechar ministério e definir cúpula militar: veja quem fica, quem sai e quem pode entrar",
-          "url": "https://www.joaorego.com.br/2026/12/lula-comeca-fechar-ministerio-e-definir.html",
-          "weight": 1
-        },
-        {
-          "sentiment": 0,
-          "source": "sinalnacional.com.br",
-          "summary": "A Câmara aprovou o Desenrola 3.0 e o Senado aprovou regras do Cade para mercados digitais, em balanço da semana no Congresso.",
-          "theme": "Economia",
-          "title": "The week in Congress: House passes Desenrola 3.0; Senate approves Cade rules for digital markets",
-          "url": "https://sinalnacional.com.br/en-au/articles/the-week-in-congress-house-passes-desenrola-30;-senate-approves-cade-rules-for-digital-markets",
-          "weight": 1
-        },
-        {
-          "sentiment": 0,
-          "source": "www.brazilminute.com",
-          "summary": "A Câmara aprovou projeto que exige cinco anos de peças de reposição e combate a obsolescência programada, que agora segue para o presidente.",
-          "theme": "Outros",
-          "title": "Bill requiring five years of spare parts goes to the president",
-          "url": "https://www.brazilminute.com/news/bill-requiring-five-years-of-spare-parts-goes-to-the-president",
-          "weight": 0.5
-        },
-        {
-          "sentiment": 0,
-          "source": "antoniodescobre-noticias.ciorcero07.workers.dev",
-          "summary": "O governo defendeu antecipar a mudança da proteção digital do Brasil em razão do avanço da inteligência artificial.",
-          "theme": "Outros",
-          "title": "Hoje, 21 de dezembro: governo quer trocar a proteção digital do Brasil mais cedo por causa da IA",
-          "url": "https://antoniodescobre-noticias.ciorcero07.workers.dev/story/brasil-21-dezembro-gsi-ia-antecipar-protecao-digital-criptografia-pos-quantica-2030-2035",
-          "weight": 0.5
-        }
-      ]
+     "title": "Lula Reportedly Offers Brazil's Centre Parties Posts",
+     "url": "https://503k.datafold.top/lula-reportedly-offers-brazil-cabinet-posts/",
+     "source": "503k.datafold.top",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula teria oferecido cargos no gabinete a pelo menos dois partidos de centro para compor o quarto mandato."
+    },
+    {
+     "title": "Lula Appoints MDB Leader to Institutional Relations and PT Deputy to Secom",
+     "url": "https://montegre.com/en/news/lula-appoints-mdb-leader-to-institutional-relations-and-pt-deputy-to-secom",
+     "source": "montegre.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula nomeou uma liderança do MDB para as Relações Institucionais e Reginaldo Lopes para a Secom."
+    },
+    {
+     "title": "Governo Federal prorroga atuação da Força Nacional de Segurança Pública na Amazônia Legal",
+     "url": "https://oacre.com.br/governo-federal-prorroga-atuacao-da-forca-nacional-de-seguranca-publica-na-amazonia-legal/",
+     "source": "oacre.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "O governo federal prorrogou a atuação da Força Nacional de Segurança Pública na Amazônia Legal."
     }
-  ],
-  "updatedAt": "2026-12-22T03:06:45.529054Z"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "balance": 0.9,
+   "stories": [
+    {
+     "title": "Lula prevê reuniões com China, México e Canadá no G20",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/13/g20.ghtm",
+     "source": "economia.uol.com.br",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Lula embarca para Miami para a cúpula do G20, nos dias 14 e 15, com reuniões previstas com os líderes da China, do México e do Canadá."
+    },
+    {
+     "title": "Lula segura anúncio de ministros, embarca para o G20 e cobra fidelidade total do centrão",
+     "url": "https://osegundonoticias.com.br/2026/12/13/lula-segura-anuncio-de-ministros-embarca-para-o-g20-e-cobra-fidelidade-total-do-centrao/",
+     "source": "osegundonoticias.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula adia o anúncio dos ministros do quarto mandato para depois do G20 e cobra fidelidade do centrão nas negociações de formação do governo."
+    },
+    {
+     "title": "Lula rejeita adiamento da escala 5×2, anuncia projeto contra supersalários e revisão de benefícios tributários poderá gerar economia de R$ 48 bilhões",
+     "url": "https://redept.com.br/noticias/notas-do-pt/lula-rejeita-adiamento-da-escala-52-anuncia-projeto-contra-supersalarios-e-revisao-de-beneficios-tributarios-podera-gerar-economia-de-r-48-bilhoes",
+     "source": "redept.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula anuncia projeto contra supersalários e revisão de benefícios tributários com economia estimada de R$ 48 bilhões."
+    },
+    {
+     "title": "Ajuste fiscal passa pelo Congresso, cortando recursos de serviços públicos",
+     "url": "https://movimentorevista.com.br/2026/12/ajuste-fiscal-passa-pelo-congresso-mas-lobbies-preservam-privilegios/",
+     "source": "movimentorevista.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Matéria critica o ajuste fiscal aprovado pelo Congresso por manter cortes de recursos dos serviços públicos."
+    },
+    {
+     "title": "Brazil's Congress passes a 5% levy on Big Tech revenue and a higher tax on bank profits",
+     "url": "https://wisewallet.eu/news/brazil-congress-passes-5-percent-big-tech-levy-bank-tax-25-percent-dec-2026",
+     "source": "wisewallet.eu",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O Congresso aprova taxa de 5% sobre a receita das big techs e imposto maior sobre os lucros dos bancos no âmbito do pacote fiscal."
+    },
+    {
+     "title": "Governo pede ao STF que rejeite ações contra início da escala 5x2",
+     "url": "https://www.n3news.com.br/2026/12/stf-vai-julgar-acoes-contra-fim-da-escala-6x1",
+     "source": "www.n3news.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O governo federal pede ao STF que rejeite as ações da CNI e da Confenen contra o início da escala 5x2, previsto para quarta-feira, dia 16."
+    },
+    {
+     "title": "Congresso promulga Emenda Constitucional da Segurança Pública e governo federal cria novo ministério para a área",
+     "url": "https://democracias.com.br/congresso-promulga-emenda-constitucional-da-seguranca-publica-e-governo-federal-cria-novo-ministerio-para-a-area/",
+     "source": "democracias.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "O Congresso promulga a Emenda Constitucional da Segurança Pública e o governo federal cria um novo ministério para a área."
+    },
+    {
+     "title": "Lula cabinet: coalition talks with centrão begin | VDD",
+     "url": "https://vddbrazil.com/en/lula-cabinet-centrao-coalition-talks/",
+     "source": "vddbrazil.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula inicia conversas de coalizão com o centrão sobre a distribuição de ministérios, prometendo convivência harmoniosa."
+    },
+    {
+     "title": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+     "url": "https://agregador.com.br/noticias/ver.php?slug=pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha",
+     "source": "agregador.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O PT deve continuar no comando dos ministérios da Saúde e da Educação em 2027, pastas que concentram os maiores orçamentos e promessas de campanha."
+    },
+    {
+     "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
+     "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
+     "source": "www.theinsider.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Para o quarto mandato, Lula planeja jornada de 40 horas, ampliação dos programas sociais e investimentos em inteligência artificial."
+    },
+    {
+     "title": "Brazil’s Lula Brings Tariff Fight to Miami",
+     "url": "https://503k.datafold.top/lula-g20-miami-trump-tariffs/",
+     "source": "503k.datafold.top",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula leva a disputa tarifária brasileira para a cúpula do G20 em Miami."
+    },
+    {
+     "title": "Lula anuncia que Geraldo Alckmin assumirá a Presidência do Brasil",
+     "url": "https://jpnews.informacaododia.com.br/lula-anuncia-que-geraldo-alckmin-assumira-a-presidencia-do-brasil/",
+     "source": "jpnews.informacaododia.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Lula anuncia que o vice-presidente Geraldo Alckmin assumirá a Presidência do Brasil."
+    },
+    {
+     "title": "Força Nacional na Amazônia Legal em 2027, Portaria 13/2026",
+     "url": "https://www.irmaospolicia.com.br/blog/geral/forca-nacional-amazonia-legal-ibama-2027-portaria-13",
+     "source": "www.irmaospolicia.com.br",
+     "theme": "Meio ambiente e clima",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Portaria mantém a Força Nacional atuando com o Ibama na Amazônia Legal até o fim de 2027."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "balance": -0.8,
+   "stories": [
+    {
+     "title": "STF tem dois votos pela manutenção do calendário da escala 5×2 e Lula participa da cúpula do G20 nos Estados Unidos",
+     "url": "https://redept.com.br/noticias/notas-do-pt/stf-tem-dois-votos-pela-manutencao-do-calendario-da-escala-52-e-lula-participa-da-cupula-do-g20-nos-estados-unidos",
+     "source": "redept.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 1,
+     "weight": 1.8,
+     "summary": "O STF registrou dois votos pela manutenção do calendário da escala 5×2, enquanto Lula participava da cúpula do G20 nos Estados Unidos."
+    },
+    {
+     "title": "Governo Lula: veja avaliação das nove áreas no Ipsos-Ipec",
+     "url": "https://ncnews.com.br/2026/12/14/governo-lula-avaliacao-ipsos-ipec-dez/",
+     "source": "ncnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.7,
+     "summary": "Pesquisa Ipsos-Ipec apontou avaliações negativas superiores às positivas em oito das nove áreas do governo Lula."
+    },
+    {
+     "title": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
+     "url": "https://wtbx.com/2026/12/14/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs/",
+     "source": "wtbx.com",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1.4,
+     "summary": "Lula advertiu contra a instrumentalização do comércio por meio de tarifas discriminatórias."
+    },
+    {
+     "title": "Ajuste fiscal eleva previsão de receitas do Orçamento de 2027 em R$ 15,1 bilhões",
+     "url": "https://linearc.com.br/sebraena/site/m014/noticia.asp?cd_noticia=240533170",
+     "source": "linearc.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.3,
+     "summary": "A Comissão Mista de Orçamento aprovou uma previsão de receitas do Orçamento de 2027 elevada em R$ 15,1 bilhões em razão do ajuste fiscal."
+    },
+    {
+     "title": "Lula Delays Cabinet Announcement Over Republicanos Port Ministry Dispute",
+     "url": "https://particle.news/story/lula-delays-cabinet-announcement-over-republicanos-port-ministry-dispute",
+     "source": "particle.news",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.2,
+     "summary": "Lula adiou a apresentação da equipe ministerial até depois do retorno do G20, em meio a uma disputa com o Republicanos pelo Ministério dos Portos."
+    },
+    {
+     "title": "À frente da Segurança Pública, Alckmin prevê secretarias de dados e integração com estados e prepara mudanças em presídios",
+     "url": "http://giro211.blogspot.com/2026/12/a-frente-da-seguranca-publica-alckmin.html",
+     "source": "giro211.blogspot.com",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1.2,
+     "summary": "Geraldo Alckmin prepara a estrutura da Segurança Pública com secretarias de dados, integração com os estados e mudanças em presídios."
+    },
+    {
+     "title": "Brazilian Congress Poised to Override Vetoes, Granting Salary Hikes to Judiciary and Legislative Staff",
+     "url": "https://bbnews.cc/en/news/brazilian-congress-poised-override-vetoes-granting-salary",
+     "source": "bbnews.cc",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.2,
+     "summary": "O Congresso se preparava para derrubar vetos presidenciais e restabelecer aumentos salariais para servidores da Justiça, do Legislativo e de órgãos de controle."
+    },
+    {
+     "title": "Durigan rejeita levar BRB para a Caixa; ele tem reunião com Celina",
+     "url": "https://mistobrasil.com/2026/12/14/durigan-rejeita-levar-brb-para-a-caixa-ele-tem-reuniao-com-celina/",
+     "source": "mistobrasil.com",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.1,
+     "summary": "O ministro da Fazenda, Dario Durigan, descartou transferir o BRB para a Caixa antes de se reunir com a governadora do Distrito Federal, Celina Leão."
+    },
+    {
+     "title": "No G20, Lula defende escolha de mulher latina como secretária-geral da ONU",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/no-g20-lula-defende-escolha-de-mulher-latina-como-secretaria-geral-da-onu.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1.1,
+     "summary": "Durante o G20 em Miami, Lula defendeu a escolha de uma mulher latino-americana para secretária-geral da ONU."
+    },
+    {
+     "title": "Lula sobe uma posição e é o 4º líder mais popular da América Latina, diz pesquisa",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/lula-sobe-ao-4-lugar-em-ranking-de-popularidade-na-america-latina.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula subiu uma posição e passou a ser o quarto líder mais popular da América Latina em ranking de pesquisa."
+    },
+    {
+     "title": "Lula defende ajuste fiscal promulgado e nega corte em benefícios sociais",
+     "url": "https://sbpcpe.org/evento/20261213-10",
+     "source": "sbpcpe.org",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula defendeu o ajuste fiscal promulgado e negou que ele implique cortes em benefícios sociais."
+    },
+    {
+     "title": "Lula decreta luto de 3 dias: 'Espírito inabalável de Raoni segue vivo'",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/lula-lamenta-morte-cacique-raoni.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Outros",
+     "sentiment": 0,
+     "weight": 0.9,
+     "summary": "Lula decretou luto oficial de três dias pela morte do cacique Raoni Metyktire."
+    },
+    {
+     "title": "Escolas comunitárias: Câmara vota hoje PNAE e PDDE diretos",
+     "url": "https://www.cgemfoco.com.br/brasil/camara-vota-hoje-escolas-comunitarias-merenda-pdde-2026",
+     "source": "www.cgemfoco.com.br",
+     "theme": "Educação",
+     "sentiment": 0,
+     "weight": 0.7,
+     "summary": "A Câmara votaria projeto para assegurar às escolas comunitárias acesso direto aos recursos do PNAE e do PDDE."
+    },
+    {
+     "title": "Governo Federal remaneja R$ 195 milhões da Defesa para transportes e reforça orçamento de rodovias e hidrovias",
+     "url": "https://diariodotransporte.com.br/2026/12/14/governo-federal-remaneja-r-195-milhoes-da-defesa-para-transportes-e-reforca-orcamento-de-rodovias-e-hidrovias/",
+     "source": "diariodotransporte.com.br",
+     "theme": "Infraestrutura e energia",
+     "sentiment": 0,
+     "weight": 0.6,
+     "summary": "O governo federal remanejou R$ 195 milhões da Defesa para reforçar o orçamento de rodovias e hidrovias."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "balance": 1.6,
+   "stories": [
+    {
+     "title": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 2,
+     "summary": "A Câmara aprovou o Desenrola 3.0, programa destinado a limpar o nome de pessoas físicas e microempreendedores individuais endividados."
+    },
+    {
+     "title": "'Temos autoridade moral e política' para falar em energia limpa, diz Lula",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lula-discurso-segundo-dia-g20-miami.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Meio ambiente e clima",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula afirmou no G20 que o Brasil tem autoridade moral e política para defender a energia limpa, em discurso contundente diante de Donald Trump."
+    },
+    {
+     "title": "Orçamento 2027 prevê proposta de corte de R$ 17,9 bi",
+     "url": "https://quenty.com.br/resumo/15-dezembro-2026/governo-lula-propoe-r-179-bilhoes-em-cortes-no-orcamento-de-2027",
+     "source": "quenty.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "O governo Lula propôs R$ 17,9 bilhões em cortes nas despesas previstas para o Orçamento de 2027."
+    },
+    {
+     "title": "Lula Cabinet: Trabuco at Finance, Alckmin on Security",
+     "url": "https://www.bexus.info/20261214-news-1368-en/",
+     "source": "www.bexus.info",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Luiz Carlos Trabuco deve assumir o Ministério da Fazenda e Geraldo Alckmin o novo Ministério da Segurança Pública no gabinete de Lula."
+    },
+    {
+     "title": "Lula faz balanço sobre o G20: “Temos que discutir os temas que estão mexendo com a sociedade”",
+     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/lula-faz-balanco-sobre-o-g20-201ctemos-que-discutir-os-temas-que-estao-mexendo-com-a-sociedade201d",
+     "source": "www.gov.br",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula fez um balanço da participação brasileira no G20 e explicou por que o Brasil não apoiou a declaração do encontro."
+    },
+    {
+     "title": "Lula diz a Xi que quer aprofundar relação com a China em minerais críticos",
+     "url": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/15/lula-diz-a-xi-que-quer-aprofundar-relacao-com-a-china-em-minerais-criticos.htm",
+     "source": "noticias.uol.com.br",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula disse a Xi Jinping, em reunião bilateral, que quer aprofundar a relação com a China na área de minerais críticos."
+    },
+    {
+     "title": "Supersalários ficam para 2027 após fala de Hugo Motta",
+     "url": "https://quenty.com.br/resumo/15-dezembro-2026/supersalarios-ficam-sem-previsao-de-votacao-apos-adiamento-do-projeto-de-lula",
+     "source": "quenty.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "A proposta contra os supersalários no serviço público não foi protocolada e o tema ficou para 2027 após fala de Hugo Motta."
+    },
+    {
+     "title": "Brazil’s Lula warns against weaponizing trade through discriminatory tariffs",
+     "url": "https://www.cnbc.africa/2026/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs",
+     "source": "www.cnbc.africa",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula alertou contra o uso de tarifas discriminatórias como instrumento de pressão no comércio internacional."
+    },
+    {
+     "title": "Government rules out Caixa purchase of BRB; Federal District schedules new meeting",
+     "url": "https://ofio.com.br/government-rules-out-caixa-purchase-of-brb-federal-district-schedules-new-meeting/",
+     "source": "ofio.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O governo federal descartou a compra do Banco de Brasília pela Caixa em meio à crise da instituição do Distrito Federal."
+    },
+    {
+     "title": "Governo divulga pauta da última semana de votações e MP das Bets fica de fora",
+     "url": "https://igamingwire.app/article/governo-divulga-pauta-da-ultima-semana-de-votacoes-e-mp-das-bets-fica-27ab4283-04dd-464c-8a9f-6aa169a2367b",
+     "source": "igamingwire.app",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O governo apresentou suas prioridades para a última semana de votações do Congresso sem incluir a medida provisória das bets."
+    },
+    {
+     "title": "Governo é contra pauta-bomba de reajuste do Simples e tenta barrar medida",
+     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/15/equipe-economica-e-contra-pauta-bomba-de-reajuste-do-simples-nacional.htm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O governo se posicionou contra o projeto de reajuste das faixas do Simples Nacional e tenta impedir sua votação na Câmara."
+    },
+    {
+     "title": "Congress Holds Final Joint Session to Vote on 34 Presidential Vetoes and the 2027 LDO",
+     "url": "https://particle.news/story/congress-holds-final-joint-session-to-vote-on-34-presidential-vetoes-and-the-2027-ldo",
+     "source": "particle.news",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Uma sessão conjunta do Congresso foi convocada para decidir sobre 34 vetos presidenciais, projetos orçamentários e a LDO de 2027."
+    },
+    {
+     "title": "PF faz buscas contra ex-governador Ibaneis Rocha em nova fase da Operação Compliance Zero",
+     "url": "https://www.argosnews.com.br/news/ai-ibaneis-compliance-zero-12a-fase-e3bfbbb22fff",
+     "source": "www.argosnews.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "A Polícia Federal realizou buscas contra o ex-governador Ibaneis Rocha em nova fase da Operação Compliance Zero."
+    },
+    {
+     "title": "No G20, Lula diz que vai ao Xingu entregar balsa solicitada por Raoni",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lula-raoni.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Meio ambiente e clima",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Lula anunciou que voltará ao Xingu para entregar a balsa prometida ao cacique Raoni."
+    },
+    {
+     "title": "Responsabilidade fiscal e compromisso social marcam política econômica do governo Lula",
+     "url": "https://ptnosenado.org.br/responsabilidade-fiscal-e-compromisso-social-marcam-politica-economica-do-governo-lula/",
+     "source": "ptnosenado.org.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "A política econômica do governo Lula foi apresentada como uma combinação de responsabilidade fiscal, crescimento, geração de empregos e compromisso social."
+    },
+    {
+     "title": "Conselho Nacional de Segurança Pública faz balanço de 2026 e debate prioridades para 2027",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/conselho-nacional-de-seguranca-publica-faz-balanco-de-2026-e-debate-prioridades-para-2027",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "O Conselho Nacional de Segurança Pública fez um balanço de 2026 e debateu as prioridades do setor para 2027."
+    },
+    {
+     "title": "Ministro da Justiça e da Segurança Pública participa da apresentação de resultados da Senappen em 2026",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/ministro-da-justica-e-da-seguranca-publica-participa-da-apresentacao-de-resultados-da-senappen-em-2026",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "O ministro da Justiça participou da apresentação dos resultados de 2026 da Senappen, que incluiu 138 penitenciárias estaduais."
+    },
+    {
+     "title": "Aqui Tem Dose Certa: medicamentos pediátricos manipulados no SUS",
+     "url": "https://anfarmag.org.br/conteudos/aqui-tem-dose-certa-medicamentos-pediatricos-sus/",
+     "source": "anfarmag.org.br",
+     "theme": "Saúde",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "O Ministério da Saúde lançou o Aqui Tem Dose Certa, iniciativa de medicamentos pediátricos manipulados no SUS."
+    },
+    {
+     "title": "Formatec-SUS celebra primeiro ano com quase 8 mil vagas iniciadas e inauguração de turmas de cursos técnicos no Distrito Federal",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/formatec-sus-celebra-primeiro-ano-com-quase-8-mil-vagas-iniciadas-e-inauguracao-de-turmas-de-cursos-tecnicos-no-distrito-federal",
+     "source": "www.gov.br",
+     "theme": "Saúde",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "O Formatec-SUS completou um ano com quase 8 mil vagas iniciadas e a abertura de novas turmas de cursos técnicos no Distrito Federal."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "balance": 1.3,
+   "stories": [
+    {
+     "title": "Governo sanciona, sem vetos, lei que eleva taxação sobre bancos e big techs",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/pl-ajuste-fiscal.ghtm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Geraldo Alckmin, presidente em exercício, sancionou sem vetos a lei que cria a Cide-Digital e eleva a taxação sobre bancos e grandes empresas de tecnologia."
+    },
+    {
+     "title": "Após impasse no G20, Lula enfrenta queda na aprovação, novos impostos e pressão para definir ministérios",
+     "url": "https://jornalagoralitoralnorte.com.br/apos-impasse-no-g20-lula-enfrenta-queda-na-aprovacao-novos-impostos-e-pressao-para-definir-ministerios/",
+     "source": "jornalagoralitoralnorte.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Após o impasse no G20, Lula enfrenta queda de aprovação, novos impostos e pressão para definir a composição dos ministérios."
+    },
+    {
+     "title": "Lula deve anunciar até o fim da semana os ministros do Centrão",
+     "url": "http://oportavoz.com.br/noticia/lula-deve-anunciar-ate-o-fim-da-semana-os-ministros-do-centrao-c9b13111",
+     "source": "oportavoz.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula prevê anunciar até o fim da semana os ministros indicados pelo Centrão, cujos cinco partidos podem comandar até 11 ministérios."
+    },
+    {
+     "title": "\"Useless document\": Brazil President Lula criticises G20 declaration over climate change exclusion",
+     "url": "http://www.OdishaPost.news/news/useless-document-brazil-president-lula-criticises-g20-declaration-over-climate-change-exclusion20261216081202/",
+     "source": "www.odishapost.news",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula criticou a declaração do G20 pela exclusão do tema climático, chamando-a de documento inútil, e o Brasil se recusou a assiná-la."
+    },
+    {
+     "title": "Fim da 6x1: Lula pede que empresários compreendam que povo tem de descansar",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/lula-6x1.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Ao chegar ao Brasil, Lula celebrou o fim da escala 6x1 e pediu que empresários compreendam a necessidade de descanso dos trabalhadores."
+    },
+    {
+     "title": "PL das big techs: Senado aprova regulação econômica dos mercados digitais",
+     "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/16/pl-das-big-techs-dezembro-2026.ghtm",
+     "source": "www.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "O Senado aprovou o texto-base do projeto do governo de regulação econômica dos mercados digitais, conhecido como PL das big techs."
+    },
+    {
+     "title": "Governo propõe tirar R$ 3 bilhões do Farmácia Popular e do Pé-de-Meia Universitário",
+     "url": "http://ncnews.com.br/2026/12/16/governo-cortes-farmacia-popular-pe-de-meia-orcamento-2027/",
+     "source": "ncnews.com.br",
+     "theme": "Programas sociais",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "O governo propôs retirar R$ 1 bilhão do Farmácia Popular e R$ 2 bilhões da reserva do Pé-de-Meia Universitário no Orçamento de 2027."
+    },
+    {
+     "title": "Presidente Lula sanciona Projeto de Lei que institucionaliza a Força Nacional do SUS nesta quinta-feira (17/12), em Brasília",
+     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-sanciona-projeto-de-lei-que-institucionaliza-a-forca-nacional-do-sus-nesta-quinta-feira-17-12-em-brasilia",
+     "source": "www.gov.br",
+     "theme": "Saúde",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O Planalto anunciou que Lula sancionará em 17 de dezembro o projeto que institucionaliza a Força Nacional do SUS."
+    },
+    {
+     "title": "Senate Rejects Government, Maintains Tax Credits for Charities",
+     "url": "https://www.nexa.plus/en/news/17-12-2026/senate-rejects-government-maintains-tax-credits-for-charities",
+     "source": "www.nexa.plus",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O Senado manteve a imunidade tributária de entidades filantrópicas, como Santas Casas e Apaes, em derrota legislativa para o governo."
+    },
+    {
+     "title": "Petrobras Export Margins Squeezed by Extended 12% Oil Tax",
+     "url": "https://brznews.com/article/politics-petrobras-export-margins-squeezed-by-extended-12-oil-tax",
+     "source": "brznews.com",
+     "theme": "Infraestrutura e energia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O governo prorrogou por dois meses o imposto de 12% sobre exportações de petróleo bruto, pressionando as margens da Petrobras."
+    },
+    {
+     "title": "Senate Approves Desenrola 3.0 Bill Including MEI Provisions",
+     "url": "https://www.nexa.plus/en/news/17-12-2026/senate-approves-desenrola-3-0-bill-including-mei-provisions",
+     "source": "www.nexa.plus",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O Senado aprovou o Desenrola 3.0, originado de medida provisória, incluindo dispositivos voltados aos microempreendedores individuais."
+    },
+    {
+     "title": "Andrade Assis - Advogado",
+     "url": "https://andradeassis.jur.adv.br/detalhe_noticia/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula",
+     "source": "andradeassis.jur.adv.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O ministro Flávio Dino, do STF, deu cinco dias para o governo federal explicar as regras do decreto de Lula sobre a escala 6x1."
+    },
+    {
+     "title": "Guardas Municipais recebem 286 novas viaturas, além de armas de menor potencial ofensivo, para reforçar o policiamento preventivo em todo o País",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/guardas-municipais-recebem-286-novas-viaturas-alem-de-armas-de-menor-potencial-ofensivo-para-reforcar-o-policiamento-preventivo-em-todo-o-pais",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Guardas municipais receberam 286 novas viaturas e armas de menor potencial ofensivo para reforçar o policiamento preventivo no país."
+    },
+    {
+     "title": "Dados apontam queda de 51,9% nos roubos de cargas no RJ",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/dados-apontam-queda-de-51-9-nos-roubos-de-cargas-no-rj",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Dados do Ministério da Justiça apontaram queda de 51,9% nos roubos de cargas no Rio de Janeiro após ação integrada com o governo estadual."
+    },
+    {
+     "title": "Brazil: Decree authorizes 950 federal appointments",
+     "url": "https://www.lexvira.com/en/pulse/brazil-decree-authorizes-950-federal-appointments",
+     "source": "www.lexvira.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Decreto federal autorizou 950 nomeações de aprovados em concursos públicos que estavam fora dos limites originais de vagas."
+    },
+    {
+     "title": "Governo Federal destina mais de R$ 4 milhões em drones e tecnologia antidrone para reforçar a segurança pública da Bahia",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-destina-mais-de-r-4-milhoes-em-drones-e-tecnologia-antidrone-para-reforcar-a-seguranca-publica-da-bahia-1",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "O governo federal destinou mais de R$ 4 milhões em drones e tecnologia antidrone para a segurança pública da Bahia."
+    },
+    {
+     "title": "Governo Federal combate incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-combate-incendios-florestais-na-amazonia-com-recursos-do-fundo-nacional-de-seguranca-publica",
+     "source": "www.gov.br",
+     "theme": "Meio ambiente e clima",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "O governo federal anunciou ações de combate a incêndios florestais na Amazônia com recursos do Fundo Nacional de Segurança Pública."
+    },
+    {
+     "title": "Prounistas e cotistas têm desempenho acima da média no Enamed",
+     "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/prounistas-e-cotistas-tem-desempenho-acima-da-media-no-enamed",
+     "source": "www.gov.br",
+     "theme": "Educação",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "Estudantes de Medicina bolsistas do Prouni alcançaram 89% de proficiência no Enamed 2026, com desempenho também acima da média entre cotistas."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "balance": -1.9,
+   "stories": [
+    {
+     "title": "Congresso ignora ajuste e aprova Orçamento com valor recorde para emendas",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-orcamento-2027.ghtm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 2,
+     "summary": "O Congresso aprovou o Orçamento de 2027 com recorde de R$ 68,7 bilhões para emendas, ignorando o ajuste fiscal."
+    },
+    {
+     "title": "Lula afirma que ministérios do quarto mandato estão 99% definidos e confirma Padilha na Saúde",
+     "url": "https://ncnews.com.br/2026/12/17/lula-afirma-que-ministerios/",
+     "source": "ncnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula afirmou que os ministérios do quarto mandato estão 99% definidos e confirmou Alexandre Padilha na Saúde."
+    },
+    {
+     "title": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+     "url": "https://www.contaimpostos.com.br/noticias/2026-12-17-ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026-9d2bff",
+     "source": "www.contaimpostos.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "O ministro da Fazenda previu déficit de até R$ 60 bilhões nas contas públicas de 2026."
+    },
+    {
+     "title": "Brazil: Congress overturns Lula vetoes, restoring pay raises for court and Senate staff",
+     "url": "https://smartseithi.com/news/2026-12-17/brazil-congress-overturns-vetoes-pay/",
+     "source": "smartseithi.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "O Congresso derrubou vetos de Lula e restabeleceu reajustes salariais de servidores do Judiciário e do Senado."
+    },
+    {
+     "title": "Congresso aprova LDO de 2027 com meta de superávit de R$ 73 bilhões",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/congresso-aprova-ldo-2027.ghtm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O Congresso aprovou a LDO de 2027 com meta de superávit de R$ 73 bilhões."
+    },
+    {
+     "title": "Lula brings Mexico and Canada together at Trump’s G20 summit | CDS News",
+     "url": "https://cdsnews.com/article/lula-uses-g20-summit-to-rally-mexico-and-canada-against-tariff-pressures-607109/",
+     "source": "cdsnews.com",
+     "theme": "Relações exteriores",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula articulou com México e Canadá uma reação conjunta às pressões tarifárias durante a cúpula do G20."
+    },
+    {
+     "title": "Lula destaca papel das Forças Armadas na defesa da democracia",
+     "url": "https://agoradiario.com.br/noticia/37153/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
+     "source": "agoradiario.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Em cerimônia em Brasília, Lula destacou o papel das Forças Armadas na defesa da democracia."
+    },
+    {
+     "title": "Governo anuncia Elias Rosa para ministro da Defesa no 4º mandato de Lula",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O governo anunciou Márcio Elias Rosa como ministro da Defesa no quarto mandato de Lula."
+    },
+    {
+     "title": "Alckmin urges public security partnerships as PRF remit expands",
+     "url": "https://kettlenews.com/news/2026/12/17/alckmin-calls-for-federal-priority-and-municipal-role-in-public-security",
+     "source": "kettlenews.com",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Alckmin defendeu parcerias de segurança pública com liderança federal, participação dos municípios e apoio da Defesa, em meio à ampliação das atribuições da PRF."
+    },
+    {
+     "title": "Brazil enacts digital platform tax and raises bank levy",
+     "url": "https://wo.news/en/story/2026/12/brazil-enacts-digital-platform-tax-and-raises-bank-levy-aa2aed03e40a/",
+     "source": "wo.news",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O Brasil instituiu imposto de até 5% sobre receitas de plataformas digitais e elevou a tributação sobre bancos."
+    },
+    {
+     "title": "GDF fecha acordo com Fazenda para manter BRB público, diz governadora",
+     "url": "https://noticias.uol.com.br/colunas/cezar-feitoza/2026/12/17/brb-continua-banco-publico-e-gdf-fecha-acordo-com-fazenda-diz-governadora.htm",
+     "source": "noticias.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "A governadora do Distrito Federal afirmou ter fechado acordo com o Ministério da Fazenda para manter o BRB público."
+    },
+    {
+     "title": "Governo dá medalha de mérito na saúde a Bela Gil, Claudia Raia e ex-BBBs",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/governo-da-medalha-de-merito-na-saude-a-bela-gil-claudia-raia-e-ex-bbbs.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Saúde",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "O governo federal condecorou artistas como Gilberto Gil, Bela Gil e Cláudia Raia e ex-BBBs com medalha de mérito na saúde."
+    },
+    {
+     "title": "Lula diz ter recusado convite de Harvard e ironiza Ciro: 'Veja como voltou'",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-relembra-convite-de-harvard-e-ironiza-ciro-veja-como-voltou.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Lula disse ter recusado um convite de Harvard em 1998 e ironizou Ciro Gomes ao comentar o episódio."
+    },
+    {
+     "title": "PRF realiza maior entrega de armamento de sua história e investe R$ 12,7 milhões na modernização do efetivo",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/prf-realiza-maior-entrega-de-armamento-de-sua-historia-e-investe-r-12-7-milhoes-na-modernizacao-do-efetivo",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "A PRF realizou a maior entrega de armamento de sua história, com investimento de R$ 12,7 milhões na modernização do efetivo."
+    },
+    {
+     "title": "Governo Federal lança Parlatório Inteligente com investimento de R$ 10,1 milhões para combater o crime organizado",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-lanca-parlatorio-inteligente-com-investimento-de-r-10-1-milhoes-para-combater-o-crime-organizado",
+     "source": "www.gov.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "O governo federal lançou o Parlatório Inteligente, com investimento de R$ 10,1 milhões para combater o crime organizado."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "balance": 0.5,
+   "stories": [
+    {
+     "title": "Brazil's Congress approves 2027 budget with record 68.7 billion reais in earmarks",
+     "url": "https://minhasnoticias.ia.br/en/news/2026-12-18/brazil-s-congress-approves-2027-budget-with-record-68-7-billion-reais-in-earmark/",
+     "source": "minhasnoticias.ia.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 2,
+     "summary": "O Congresso aprovou o Orçamento de 2027, de R$ 7,5 trilhões, com recorde de R$ 68,7 bilhões em emendas parlamentares."
+    },
+    {
+     "title": "BRB: Acordo entre Governo e Banco de Brasília - Portal Tela",
+     "url": "https://www.portaltela.com/politica/2026/12/18/fux-homologa-acordo-entre-uniao-e-df-para-reorganizar-situacao-financeira-do-brb/",
+     "source": "www.portaltela.com",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "O ministro Luiz Fux homologou acordo envolvendo o governo federal e o BRB, com linha de crédito de R$ 3 bilhões da Caixa e criação de empresa pública para assumir obrigações do banco."
+    },
+    {
+     "title": "Lula defende a catadores Trabuco na Fazenda: 'Sei o caráter desse homem'",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-defende-banqueiro-na-fazenda-sei-o-carater-desse-homem.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula defendeu a escolha do banqueiro Luiz Carlos Trabuco para comandar o Ministério da Fazenda, afirmando conhecer seu caráter."
+    },
+    {
+     "title": "Lula expected to name Audo Faleiro as Brazil’s foreign minister, sources say",
+     "url": "https://wtbx.com/2026/12/18/lula-expected-to-name-audo-faleiro-as-brazils-foreign-minister-sources-say/",
+     "source": "wtbx.com",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula deve nomear Audo Faleiro como ministro das Relações Exteriores, em substituição a Mauro Vieira, segundo fontes citadas pela Reuters."
+    },
+    {
+     "title": "Lula sanctions tax breaks for Brazil's waste pickers; R$274m announced",
+     "url": "https://en.hot08.com/posts/article-cb4de479-4f4d-434f-888f-a7291105c966/",
+     "source": "en.hot08.com",
+     "theme": "Programas sociais",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula sancionou benefícios fiscais para catadores e anunciou R$ 274 milhões voltados ao setor."
+    },
+    {
+     "title": "Brazil’s federal government hands over 2.254 homes across ten cities",
+     "url": "https://kettlenews.com/news/2026/12/18/federal-government-hands-over-2-254-homes-across-ten-brazilian-cities",
+     "source": "kettlenews.com",
+     "theme": "Programas sociais",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "O governo federal entregou 2.254 moradias em dez cidades brasileiras."
+    },
+    {
+     "title": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
+     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/minimo-de-r-1743-muda-inss-abono-e-seguro-desemprego-em-2027.ghtm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O Orçamento fixou o salário mínimo de 2027 em R$ 1.743, com efeitos sobre aposentadorias e benefícios do INSS e sobre o abono."
+    },
+    {
+     "title": "Lula associa emendas a ‘assalto’, promete briga e diz que Boulos chega ao PT em ‘primeira classe’ – 18/12/2026 – Política - Acontece Paraná",
+     "url": "https://aconteceparana.com.br/lula-associa-emendas-a-assalto-promete-briga-e-diz-que-boulos-chega-ao-pt-em-primeira-classe-18-12-2026-politica/",
+     "source": "aconteceparana.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula comparou emendas parlamentares a um “assalto”, prometeu enfrentamento sobre o tema e afirmou que Boulos chega ao PT em “primeira classe”."
+    },
+    {
+     "title": "Lula compara orçamento a gastos domésticos e defende ajuste",
+     "url": "https://quenty.com.br/resumo/18-dezembro-2026/lula-defende-ajuste-fiscal-e-compara-orcamento-publico-as-contas-domesticas",
+     "source": "quenty.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Na ExpoCatadores, em São Paulo, Lula comparou o orçamento público aos gastos domésticos e defendeu controle e equilíbrio das contas."
+    },
+    {
+     "title": "Alckmin sinaliza três frentes contra o crime organizado",
+     "url": "https://www.spacemoney.com.br/politica/alckmin-tres-frentes-seguranca-publica-crime-organizado/",
+     "source": "www.spacemoney.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Indicado para o futuro Ministério da Segurança Pública, Geraldo Alckmin sinalizou prioridades como retomada territorial e combate ao crime organizado e ao crime digital."
+    },
+    {
+     "title": "Congresso Nacional derruba veto de Lula e flexibiliza regras para aquisição de armas por policiais e militares",
+     "url": "https://www.exclusivabahia.com.br/noticia/1219",
+     "source": "www.exclusivabahia.com.br",
+     "theme": "Segurança pública",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O Congresso derrubou veto de Lula e flexibilizou as regras de aquisição de armas por policiais e militares."
+    },
+    {
+     "title": "Lula diz que políticas para catadores avançaram menos do que esperava",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-diz-que-politicas-para-catadores-avancaram-menos-do-que-esperava.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Programas sociais",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula disse que as políticas para catadores avançaram menos do que ele esperava."
+    },
+    {
+     "title": "Lula promete viabilizar centro de direitos da população em situação de rua",
+     "url": "https://viva.com.br/cidadania-e-direitos/lula-promete-viabilizar-centro-de-direitos-da-populacao-em-situacao-de-rua.html",
+     "source": "viva.com.br",
+     "theme": "Programas sociais",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula prometeu viabilizar um centro nacional de defesa dos direitos da população em situação de rua e pediu R$ 5 milhões ao Ministério da Fazenda para sua criação."
+    },
+    {
+     "title": "PT Ceará  – Governo Lula desmente cortes no Farmácia Popular e no Pé-de-Meia",
+     "url": "https://ptceara.org.br/noticias/governo-lula-desmente-cortes-no-farmacia-popular-e-no-pe-de-meia/",
+     "source": "ptceara.org.br",
+     "theme": "Programas sociais",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O governo negou cortes no Farmácia Popular e no Pé-de-Meia, com o Ministério do Planejamento confirmando R$ 1,5 bilhão adicionais."
+    },
+    {
+     "title": "Governo Lula garante orçamento recorde para saúde e educação em 2027",
+     "url": "https://pt.org.br/governo-lula-garante-orcamento-recorde-para-saude-e-educacao-em-2027/?amp=1",
+     "source": "pt.org.br",
+     "theme": "Saúde",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Segundo o governo, saúde e educação terão em 2027 os maiores orçamentos de sua história."
+    },
+    {
+     "title": "Brasil em 2027: o ajuste fiscal e o impacto sobre a população mais vulnerável",
+     "url": "https://portalnovocontexto.com.br/brasil-em-2027-o-ajuste-fiscal-e-o-impacto-sobre-a-populacao-mais-vulneravel/",
+     "source": "portalnovocontexto.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Matéria analisa como a proposta de ajuste fiscal e cortes bilionários do governo federal para 2027 pode afetar a população mais vulnerável, a saúde e a educação."
+    },
+    {
+     "title": "Lula cutuca Trump sobre IA: 'Quero que fale português e faça o L'",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-cutuca-trump-sobre-ia-quero-que-fale-portugues-e-faca-o-l.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Outros",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Em tom descontraído, Lula cutucou Trump ao dizer que quer uma inteligência artificial que fale português e “faça o L”."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "balance": -3.1,
+   "stories": [
+    {
+     "title": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
+     "url": "https://negociosagora.com.br/2026/12/19/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb/",
+     "source": "negociosagora.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "O governo Lula publicou neste sábado uma medida provisória que regulamenta o acordo para socorrer o BRB."
+    },
+    {
+     "title": "ula critica valor recorde de emendas no Orçamento de 2027",
+     "url": "https://portalterradaluz.com.br/principal/politica-lula-critica-valor-recorde-de-emendas-no-orcamento-de-2027/",
+     "source": "portalterradaluz.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 2,
+     "summary": "Lula criticou o volume recorde de recursos destinados às emendas parlamentares no Orçamento da União de 2027."
+    },
+    {
+     "title": "Orçamento de 2027 aprovado: R$ 68,7 bilhões para emendas, mais dinheiro para o Bolsa Família e salário mínimo previsto em R$ 1.741. O que diz cada lado",
+     "url": "https://doisladosdapolitica.com.br/orcamento-2027-aprovado-emendas-68-bilhoes-salario-minimo-bolsa-familia-o-que-diz-cada-lado/",
+     "source": "doisladosdapolitica.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O Orçamento de 2027 foi aprovado com R$ 68,7 bilhões em emendas, mais recursos para o Bolsa Família e salário mínimo previsto de R$ 1.741."
+    },
+    {
+     "title": "A mudança que o governo Lula vai propor ao STF na reforma tributária",
+     "url": "https://www.newsboku.com/story/a-mudanca-que-o-governo-lula-vai-propor-ao-stf-na-reforma-tributaria",
+     "source": "www.newsboku.com",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Após o STF rejeitar pedidos de adiamento da reforma tributária, o governo Lula anunciou que proporá à Corte a prorrogação do início da cobrança dos novos impostos."
+    },
+    {
+     "title": "Lula ainda enfrenta impasses para definir ministérios de 2027; veja os nomes confirmados e cotados",
+     "url": "https://ncnews.com.br/2026/12/19/ministros-lula-2027-confirmados-cotados-impasses/",
+     "source": "ncnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Lula ainda enfrenta impasses para definir os ministérios de 2027, entre nomes já confirmados e outros cotados."
+    },
+    {
+     "title": "Lula assina decreto que regulamenta o fim da escala 6x1 e garante dois dias de descanso - Rádio Nova Ribeirão - O Som da Nossa Terra",
+     "url": "https://www.radionovaribeirao.com.br/noticias/lula-assina-decreto-que-regulamenta-o-fim-da-escala-6x1-e-garante-dois-dias-de-descanso/",
+     "source": "www.radionovaribeirao.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula assinou decreto que regulamenta o fim da escala 6x1, estabelecendo jornada de até cinco dias de trabalho e garantindo dois dias de descanso."
+    },
+    {
+     "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
+     "url": "https://mixme.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
+     "source": "mixme.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Alckmin, futuro ministro da Segurança, prometeu ação firme contra o crime organizado em três frentes de combate."
+    },
+    {
+     "title": "Brazil: Congress approves 21 measures in a week that weaken fiscal adjustment package",
+     "url": "https://smartseithi.com/news/2026-12-19/brazil-congress-21-measures-fiscal-packa/",
+     "source": "smartseithi.com",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O Congresso aprovou em uma semana 21 medidas que enfraquecem o pacote de ajuste fiscal do governo."
+    },
+    {
+     "title": "'Meu pirão primeiro' do Congresso aumenta risco de estagflação na economia",
+     "url": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/19/meu-pirao-primeiro-do-congresso-dificulta-evitar-estagflacao-na-economia.htm",
+     "source": "economia.uol.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Análise avalia que a postura do Congresso na condução do Orçamento aumenta o risco de estagflação na economia em 2027."
+    },
+    {
+     "title": "Brazil's Congress approves 2027 guidelines with R$ 73.22 billion surplus target",
+     "url": "https://wo.news/en/story/2026/12/brazil-s-congress-approves-2027-guidelines-with-r-73-22-billion-surplus-target-9c49294c79ce/",
+     "source": "wo.news",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O Congresso aprovou as diretrizes orçamentárias de 2027 com meta de superávit de R$ 73,22 bilhões e banda de tolerância de R$ 36,61 bilhões."
+    },
+    {
+     "title": "Rede privativa do governo é avaliada para integrar cinco forças de segurança na posse e em novo ministério",
+     "url": "https://hogrid.com/blog/tecnologia/rede-privativa-governo-avaliada-posse-cinco-forcas-seguranca",
+     "source": "hogrid.com",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "O governo federal avalia usar sua rede privativa de comunicação para integrar cinco forças de segurança na posse presidencial de 5 de janeiro de 2027 e no novo ministério."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "balance": 1.6,
+   "stories": [
+    {
+     "title": "Lula confirma quatro nomes para ministérios, incluindo Audo Faleiro nas Relações Exteriores",
+     "url": "https://www.reuters.com/pt/brasil/URO3H7DMMBPAFJFUS5AAWUQLUE-2026-12-20/",
+     "source": "www.reuters.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Lula confirmou quatro nomes para o ministério do próximo mandato, incluindo Audo Faleiro para o Ministério das Relações Exteriores."
+    },
+    {
+     "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+     "url": "https://marconacional.com.br/materia/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb/",
+     "source": "marconacional.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O governo federal editou uma medida provisória com um plano de emergência para proteger os depósitos no BRB."
+    },
+    {
+     "title": "Alckmin na Segurança Pública: o que muda no combate ao crime organizado?",
+     "url": "https://gazetadoparana.com.br/publico/alckmin-na-seguranca-publica-o-que-muda-no-combate-ao-crime-organizado",
+     "source": "gazetadoparana.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Alckmin assumirá o novo Ministério da Segurança Pública em 2027 com a missão de ampliar a integração policial e combater o crime organizado."
+    },
+    {
+     "title": "Lamento que empresários tenham tentado atrasar a 5x2 no STF, diz Lula",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/lamento-que-empresarios-tenham-tentado-atrasar-a-5x2-no-stf-diz-lula.htm",
+     "source": "noticias.uol.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula lamentou que empresários tenham tentado atrasar no STF o início da escala de trabalho 5x2."
+    },
+    {
+     "title": "Lula promete salário mínimo acima da inflação em live",
+     "url": "https://quenty.com.br/resumo/20-dezembro-2026/lula-promete-manter-ganho-real-do-salario-minimo-mas-debate-se-ele-chega-ao-bolso",
+     "source": "quenty.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Em transmissão ao vivo, Lula prometeu um salário mínimo com reajuste acima da inflação."
+    },
+    {
+     "title": "Lula defende elevar investimentos no Brasil para até 21% do PIB",
+     "url": "https://www.connectweek.com.br/noticia/lula-meta-investimentos-21-pib",
+     "source": "www.connectweek.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula defendeu elevar a taxa de investimento no Brasil para uma faixa de 20% a 21% do PIB."
+    },
+    {
+     "title": "Record earmarks, pay rises and new tax breaks: the week Congress undid Brazil's fiscal adjustment",
+     "url": "https://ceoone.com.br/en/article/record-earmarks-pay-rises-and-new-tax-breaks-the-week-congress-undid-brazils-fiscal-adjustment",
+     "source": "ceoone.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O Congresso aprovou emendas recordes, reajustes e novos benefícios fiscais que desfizeram o ajuste fiscal brasileiro."
+    },
+    {
+     "title": "How the Markets Won Brazil’s Third Round",
+     "url": "https://solidarity-us.org/how-the-markets-won-brazils-third-round/",
+     "source": "solidarity-us.org",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 0.5,
+     "summary": "Análise sustenta que os mercados saíram vencedores da disputa política brasileira, apesar da vitória eleitoral de Lula."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "balance": 0,
+   "stories": [
+    {
+     "sentiment": 0,
+     "source": "www.reuters.com",
+     "summary": "O ministro Dias Toffoli homologou o acordo do governo federal com o setor produtivo para adiar para março a entrada em vigor da reforma tributária.",
+     "theme": "Economia",
+     "title": "Toffoli homologa acordo para adiar entrada em vigor da reforma tributária para março",
+     "url": "https://www.reuters.com/pt/brasil/PANMAJQFRVMV5AND4TC3VDPD4A-2026-12-21/",
+     "weight": 2
+    },
+    {
+     "sentiment": 0,
+     "source": "negociosagora.com.br",
+     "summary": "Lula confirmou nomes para o quarto mandato, mantendo três ministros e trocando o comando das Relações Exteriores para Audo Faleiro.",
+     "theme": "Política e instituições",
+     "title": "Lula 4: veja os ministros anunciados e os nomes cotados para o próximo governo",
+     "url": "https://negociosagora.com.br/2026/12/21/lula-4-veja-os-ministros-anunciados-e-os-nomes-cotados-para-o-proximo-governo/",
+     "weight": 2
+    },
+    {
+     "sentiment": 0,
+     "source": "portaltrend.com.br",
+     "summary": "Lula fechou acordo com o MDB para o quarto mandato, destinando três ministérios ao partido a partir de 2027.",
+     "theme": "Política e instituições",
+     "title": "Lula fecha acordo com MDB e define três ministérios para 2027",
+     "url": "https://portaltrend.com.br/lula-fecha-acordo-mdb-isnaldo-bulhoes-renan-filho-jader-filho-ministerios-2027/",
+     "weight": 1.5
+    },
+    {
+     "sentiment": -1,
+     "source": "www.cm.com.br",
+     "summary": "O anúncio de quatro ministros abriu uma semana de Natal marcada por negociações de cargos e impasses entre os três poderes.",
+     "theme": "Política e instituições",
+     "title": "Quatro ministros são anunciados, mas há impasses nos três poderes",
+     "url": "https://www.cm.com.br/politica/2026/12/345001-quatro-ministros-sao-anunciados-mas-ha-impasses-nos-tres-poderes.html",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 0,
+     "source": "www.cm.com.br",
+     "summary": "O governo publicou medida provisória que regulamenta o acordo do BRB após a homologação, pelo ministro Luiz Fux, do entendimento entre o GDF e a União.",
+     "theme": "Economia",
+     "title": "Governo publica medida provisória que regulamenta acordo do BRB",
+     "url": "https://www.cm.com.br/nacional/distrito-federal/2026/12/344998-governo-publica-medida-provisoria-que-regulamenta-acordo-do-brb.html",
+     "weight": 1.5
+    },
+    {
+     "sentiment": -1,
+     "source": "digesta.news",
+     "summary": "O Orçamento de 2027 aprovado pelo Congresso não inclui recursos para algumas promessas de campanha de Lula.",
+     "theme": "Economia",
+     "title": "Brazil's 2027 budget omits some Lula campaign promises",
+     "url": "https://digesta.news/cluster/1794267",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 1,
+     "source": "nero.com.br",
+     "summary": "Lula afirmou que pretende continuar aumentando o salário mínimo acima da inflação.",
+     "theme": "Economia",
+     "title": "Lula promete manter aumento real do salário mínimo - Nero",
+     "url": "https://nero.com.br/lula-promete-manter-aumento-real-do-salario-minimo/",
+     "weight": 1
+    },
+    {
+     "sentiment": 0,
+     "source": "antoniodescobre-noticias.ciorcero07.workers.dev",
+     "summary": "Na manhã da votação do projeto de inteligência artificial, o governo classificou um anúncio contrário à proposta como desinformação.",
+     "theme": "Outros",
+     "title": "Today, 21 December: government calls ad against Brazil's AI bill disinformation before the vote",
+     "url": "https://antoniodescobre-noticias.ciorcero07.workers.dev/en/story/marco-legal-ia-21-dezembro-governo-chama-anuncio-folha-desinformacao-tres-anos-meio",
+     "weight": 1
+    },
+    {
+     "sentiment": 1,
+     "source": "www.gov.br",
+     "summary": "O Ministério da Justiça e Segurança Pública anunciou recorde histórico estimado de R$ 308 milhões em investimentos em operações integradas contra facções criminosas.",
+     "theme": "Segurança pública",
+     "title": "MJSP alcança recorde histórico de investimentos em operações integradas com investimento estimado de R$ 308 milhões",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/mjsp-alcanca-recorde-historico-de-investimentos-em-operacoes-integradas-com-investimento-estimado-de-r-308-milhoes",
+     "weight": 1
+    },
+    {
+     "sentiment": 1,
+     "source": "formoney.com.br",
+     "summary": "Geraldo Alckmin prometeu ação firme contra o crime organizado à frente da área de Segurança.",
+     "theme": "Segurança pública",
+     "title": "Alckmin promete ação firme contra crime organizado à frente da Segurança",
+     "url": "https://formoney.com.br/alckmin-promete-acao-firme-contra-crime-organizado-a-frente-da-seguranca/",
+     "weight": 1
+    },
+    {
+     "sentiment": 0,
+     "source": "www.joaorego.com.br",
+     "summary": "Com oito nomes já anunciados, Lula iniciou conversas para completar o ministério e definir a cúpula militar do próximo governo.",
+     "theme": "Política e instituições",
+     "title": "Lula começa a fechar ministério e definir cúpula militar: veja quem fica, quem sai e quem pode entrar",
+     "url": "https://www.joaorego.com.br/2026/12/lula-comeca-fechar-ministerio-e-definir.html",
+     "weight": 1
+    },
+    {
+     "sentiment": 0,
+     "source": "sinalnacional.com.br",
+     "summary": "A Câmara aprovou o Desenrola 3.0 e o Senado aprovou regras do Cade para mercados digitais, em balanço da semana no Congresso.",
+     "theme": "Economia",
+     "title": "The week in Congress: House passes Desenrola 3.0; Senate approves Cade rules for digital markets",
+     "url": "https://sinalnacional.com.br/en-au/articles/the-week-in-congress-house-passes-desenrola-30;-senate-approves-cade-rules-for-digital-markets",
+     "weight": 1
+    },
+    {
+     "sentiment": 0,
+     "source": "www.brazilminute.com",
+     "summary": "A Câmara aprovou projeto que exige cinco anos de peças de reposição e combate a obsolescência programada, que agora segue para o presidente.",
+     "theme": "Outros",
+     "title": "Bill requiring five years of spare parts goes to the president",
+     "url": "https://www.brazilminute.com/news/bill-requiring-five-years-of-spare-parts-goes-to-the-president",
+     "weight": 0.5
+    },
+    {
+     "sentiment": 0,
+     "source": "antoniodescobre-noticias.ciorcero07.workers.dev",
+     "summary": "O governo defendeu antecipar a mudança da proteção digital do Brasil em razão do avanço da inteligência artificial.",
+     "theme": "Outros",
+     "title": "Hoje, 21 de dezembro: governo quer trocar a proteção digital do Brasil mais cedo por causa da IA",
+     "url": "https://antoniodescobre-noticias.ciorcero07.workers.dev/story/brasil-21-dezembro-gsi-ia-antecipar-protecao-digital-criptografia-pos-quantica-2030-2035",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "balance": -3.2,
+   "stories": [
+    {
+     "title": "Toffoli homologa acordo que adia reforma tributária",
+     "url": "https://www.cm.com.br/economia/2026/12/345466-toffoli-homologa-acordo-que-adia-reforma-tributaria.html",
+     "source": "www.cm.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 2,
+     "summary": "Toffoli homologou o acordo do governo federal que adia a reforma tributária, prolongamento de testes que pode custar até R$ 11,3 bilhões à União em 2027."
+    },
+    {
+     "title": "Congresso derruba18 vetos de Lula e impõe derrota política ao governo; reajustes de servidores e benefícios entram no centro da polêmica",
+     "url": "https://diariodeminas.com.br/congresso-derruba18-vetos-de-lula-e-impoe-derrota-politica-ao-governo-reajustes-de-servidores-e-beneficios-entram-no-centro-da-polemica/",
+     "source": "diariodeminas.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 2,
+     "summary": "O Congresso derrubou 18 vetos de Lula, impondo derrota política ao governo em meio à polêmica sobre reajustes de servidores e benefícios."
+    },
+    {
+     "title": "Só 16% dizem que a economia melhorou, menor índice do terceiro mandato de Lula, aponta Datafolha",
+     "url": "https://news.echoharbor.dev/articles/so-16-dizem-que-a-economia-melhorou-menor-indice-do-terceiro-mandato-de-lula-apo",
+     "source": "news.echoharbor.dev",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Datafolha aponta que só 16% dos brasileiros veem melhora na economia, menor índice do terceiro mandato de Lula."
+    },
+    {
+     "title": "Brazil's Lula names career diplomat Audo Faleiro as foreign minister",
+     "url": "https://terraworldnews.com/en/news/2026/12/22/welt-brasilien-lula-kabinett-2026-12-22",
+     "source": "terraworldnews.com",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula nomeou o diplomata de carreira Audo Faleiro como ministro das Relações Exteriores para o próximo mandato."
+    },
+    {
+     "title": "Lula entrega liderança do governo no Congresso ao MDB e negocia três ministérios",
+     "url": "https://www.kdbnoticias.com.br/noticia/lula-entrega-lideranca-do-governo-no-congresso-ao-mdb-e-negocia-tres-ministerios-225985",
+     "source": "www.kdbnoticias.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula entregou a liderança do governo no Congresso ao MDB e negociou três ministérios com o partido, selando uma aproximação política."
+    },
+    {
+     "title": "Congresso aprova Orçamento de 2027 com recursos acima do piso para saúde e educação e garantia de programas sociais",
+     "url": "https://ptnacamara.org.br/congresso-aprova-orcamento-de-2027-com-recursos-acima-do-piso-para-saude-e-educacao-e-garantia-de-programas-sociais/",
+     "source": "ptnacamara.org.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "O Congresso aprovou o Orçamento de 2027 com recursos acima do piso para saúde e educação e garantia de programas sociais."
+    },
+    {
+     "title": "Brazil police conduct raids in probe involving Flavio Bolsonaro, sources say",
+     "url": "https://duke.fm/2026/12/22/brazil-police-conduct-raids-in-probe-involving-flavio-bolsonaro-sources-say-2/",
+     "source": "duke.fm",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "A Polícia Federal cumpriu mandados de busca e apreensão contra o senador Flávio Bolsonaro em investigação sobre lavagem de dinheiro."
+    },
+    {
+     "title": "Lula pede atualizações diárias e planeja reação a eventual invasão de Cuba",
+     "url": "https://ospoderes.com.br/governo/lula-planeja-reacao-eventual-invasao-eua-cuba/",
+     "source": "ospoderes.com.br",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula pediu atualizações diárias e orientou o planejamento de uma resposta diplomática a uma eventual invasão de Cuba."
+    },
+    {
+     "title": "Lula negocia ministérios com Republicanos e impasse sobre Portos continua",
+     "url": "https://dailyjournal.news/news/2026-12-22/lula-negocia-ministerios-com-republicanos-e-impasse-sobre-portos-continua",
+     "source": "dailyjournal.news",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula negociou ministérios com o Republicanos, mas o impasse sobre a pasta de Portos continuou."
+    },
+    {
+     "title": "Lula testa Luciana Santos no Meio Ambiente e fecha ministério até quarta",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/lula-testa-luciana-santos-meio-ambiente-fecha-ministerio",
+     "source": "tvsimbrasil.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula se reuniu com Luciana Santos para testá-la no Ministério do Meio Ambiente e fechar a composição ministerial até quarta-feira."
+    },
+    {
+     "title": "Alckmin na Segurança Pública: o que muda no combate ao crime organizado?",
+     "url": "https://gazetadoparana.com.br/publico/alckmin-na-seguranca-publica-o-que-muda-no-combate-ao-crime-organizado",
+     "source": "gazetadoparana.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Alckmin assumirá o novo Ministério da Segurança Pública em 2027 com a missão de ampliar a integração policial e combater o crime organizado."
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-22T15:00:56.631733Z"
 }
