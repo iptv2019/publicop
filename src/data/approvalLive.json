@@ -1514,7 +1514,130 @@
      "weight": 0.5
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "balance": 3.5,
+   "stories": [
+    {
+     "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+     "url": "https://gazetadeparnaiba.com.br/2026/12/23/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo/",
+     "source": "gazetadeparnaiba.com.br",
+     "theme": "Relações exteriores",
+     "sentiment": 1,
+     "weight": 2,
+     "summary": "O governo federal decidiu conceder agrément ao embaixador dos Estados Unidos, encerrando o impasse diplomático e abrindo caminho para a reaproximação entre os países."
+    },
+    {
+     "title": "Quaest: Lula tem 47% de aprovação e 45% de desaprovação em dezembro",
+     "url": "https://ncnews.com.br/2026/12/23/quaest-lula-47-aprovacao-45-desaprovacao/",
+     "source": "ncnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Pesquisa Genial/Quaest divulgada em 23 de dezembro mostra o governo Lula com 47% de aprovação e 45% de desaprovação, indicando um eleitorado dividido no fim de 2026."
+    },
+    {
+     "title": "Brazil police raid network suspected of planning violent attacks during Lula’s inauguration",
+     "url": "https://ktwb.com/2026/12/23/brazil-police-raid-network-suspected-of-planning-violent-attacks-during-lulas-inauguration/",
+     "source": "ktwb.com",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "A polícia realizou operação contra 15 suspeitos em 14 cidades de oito estados por supostamente planejarem ataques violentos a instituições governamentais durante a posse de Lula."
+    },
+    {
+     "title": "Market rallies on fiscal orthodox hire as Brazil's economic vice tightens.",
+     "url": "https://www.24econews.com/brazil/2026-12-23-market-rallies-on-fiscal-orthodox-hire-as-brazils-economic",
+     "source": "www.24econews.com",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "A formação da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, com perfil fiscal ortodoxo, animou o mercado financeiro."
+    },
+    {
+     "title": "Congresso aprova Orçamento de 2027 com recursos acima do piso para saúde e educação e garantia de programas sociais",
+     "url": "https://ptnacamara.org.br/congresso-aprova-orcamento-de-2027-com-recursos-acima-do-piso-para-saude-e-educacao-e-garantia-de-programas-sociais/",
+     "source": "ptnacamara.org.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "O Congresso aprovou o Orçamento de 2027 com recursos acima do piso para saúde e educação e garantia de financiamento dos programas sociais."
+    },
+    {
+     "title": "MDB gets three ministries and leadership of Lula’s government in Congress",
+     "url": "https://ofio.com.br/mdb-gets-three-ministries-and-leadership-of-lulas-government-in-congress/",
+     "source": "ofio.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O MDB indicará os titulares de Relações Institucionais, Transportes e Comunicações e assumirá a liderança do governo Lula no Congresso."
+    },
+    {
+     "title": "Novo PAC supera previsão e busca ajudar a elevar investimento a 20% do PIB",
+     "url": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/23/novo-pac-supera-previsao-de-investimentos-e-busca-elevar-taxa-a-20-do-pib.htm",
+     "source": "economia.uol.com.br",
+     "theme": "Infraestrutura e energia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O Novo PAC superou as metas previstas para o governo Lula 3 e deve ajudar a elevar o investimento a 20% do PIB no próximo mandato."
+    },
+    {
+     "title": "Lula seeks Senate role for Randolfe Rodrigues as government leader post passes to MDB’s Marcelo Castro",
+     "url": "https://globalsouth.news/blog/20261223-lula-seeks-senate-role-for-randolfe-rodrigues-as-government-leader-post-passes/",
+     "source": "globalsouth.news",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula busca um cargo no Senado para Randolfe Rodrigues enquanto a liderança do governo passa para Marcelo Castro, do MDB."
+    },
+    {
+     "title": "A 12 dias da reforma tributária, governo Lula no STF para adiar impostos após Corte rejeitar pedido e expõe falha de planejamento de Brasília",
+     "url": "https://investidoresbrasil.com.br/reforma-tributaria-lula-stf-impostos/",
+     "source": "investidoresbrasil.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O governo Lula recorreu ao STF para tentar adiar impostos da reforma tributária após a Corte manter o calendário por 7 votos a 3, em episódio apresentado como falha de planejamento de Brasília."
+    },
+    {
+     "title": "Lula's Christmas Pardon Draft Leaves Out Bolsonaro and Jan. 8 Defendants as STF Cuts 220 Sentences",
+     "url": "https://www.567politics.com/news/brazil-lula-christmas-pardon-2026-draft-excludes-bolsonaro-january-8-moraes-220-sentences-dosimetria-december-2026",
+     "source": "www.567politics.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "A minuta do indulto natalino de Lula para 2026 deixa de fora Jair Bolsonaro e os condenados pelos atos de 8 de janeiro."
+    },
+    {
+     "title": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes",
+     "source": "www.gov.br",
+     "theme": "Saúde",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O Ministério da Saúde anunciou que a área terá em 2027 o maior orçamento de sua história, de R$ 299,6 bilhões, após a aprovação da lei pelo Congresso."
+    },
+    {
+     "title": "Mendonça multa Lula, Alckmin e coligação em R$ 45 mil por propaganda eleitoral irregular",
+     "url": "https://www.cm.com.br/politica/2026/12/345922-mendonca-multa-lula-alckmin-e-coligacao-em-rs-45-mil-por-propaganda-eleitoral-irregular.html",
+     "source": "www.cm.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 0.5,
+     "summary": "O ministro Mendonça multou Lula, Alckmin e a coligação em R$ 45 mil por propaganda eleitoral irregular."
+    },
+    {
+     "title": "Ministério da Saúde autoriza R$ 599.296.331 para custeio da atenção primária",
+     "url": "https://www.souenfermagem.com.br/noticias/ministerio-da-saude-autoriza-r-599-296-331-para-custeio-da-atencao-primaria/",
+     "source": "www.souenfermagem.com.br",
+     "theme": "Saúde",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "O Ministério da Saúde autorizou o repasse de R$ 599,3 milhões para o custeio de serviços da atenção primária."
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-23T03:04:36.795866Z"
+ "updatedAt": "2026-12-23T15:01:16.317045Z"
 }
