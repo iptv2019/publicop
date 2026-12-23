@@ -1331,109 +1331,190 @@
   },
   {
    "date": "2026-12-22",
-   "balance": -3.2,
+   "balance": -1.7,
    "stories": [
     {
-     "title": "Toffoli homologa acordo que adia reforma tributária",
-     "url": "https://www.cm.com.br/economia/2026/12/345466-toffoli-homologa-acordo-que-adia-reforma-tributaria.html",
-     "source": "www.cm.com.br",
-     "theme": "Economia",
      "sentiment": -1,
-     "weight": 2,
-     "summary": "Toffoli homologou o acordo do governo federal que adia a reforma tributária, prolongamento de testes que pode custar até R$ 11,3 bilhões à União em 2027."
+     "source": "v3.news",
+     "summary": "O governo federal aceitou adiar por 60 dias o início da reforma dos impostos sobre o consumo, pendente de homologação judicial.",
+     "theme": "Economia",
+     "title": "Government accepts 60-day delay to consumption-tax reform start, pending court homologation",
+     "url": "https://v3.news/events/0c86421b-ac47-4545-9692-905e8763bf73",
+     "weight": 2
     },
     {
+     "sentiment": -1,
+     "source": "diariodeminas.com.br",
+     "summary": "O Congresso derrubou 18 vetos de Lula, impondo uma derrota política ao governo em meio à polêmica sobre reajustes de servidores e benefícios.",
+     "theme": "Política e instituições",
      "title": "Congresso derruba18 vetos de Lula e impõe derrota política ao governo; reajustes de servidores e benefícios entram no centro da polêmica",
      "url": "https://diariodeminas.com.br/congresso-derruba18-vetos-de-lula-e-impoe-derrota-politica-ao-governo-reajustes-de-servidores-e-beneficios-entram-no-centro-da-polemica/",
-     "source": "diariodeminas.com.br",
-     "theme": "Política e instituições",
-     "sentiment": -1,
-     "weight": 2,
-     "summary": "O Congresso derrubou 18 vetos de Lula, impondo derrota política ao governo em meio à polêmica sobre reajustes de servidores e benefícios."
+     "weight": 2
     },
     {
+     "sentiment": -1,
+     "source": "www.territorioconservador.com.br",
+     "summary": "Lula corre para fechar o ministério até quarta-feira, recebe o PCdoB e afirma que os cargos irão para quem entregar votos.",
+     "theme": "Política e instituições",
+     "title": "Lula corre para fechar o ministério até quarta e diz que cargo vai para quem entrega votos",
+     "url": "https://www.territorioconservador.com.br/2026/12/lula-corre-para-fechar-o-ministerio-ate.html",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 0,
+     "source": "agenciacearense.com.br",
+     "summary": "Lula confirmou oito ministros para o quarto mandato, mas Educação, Justiça, Casa Civil e Meio Ambiente seguem sem definição.",
+     "theme": "Política e instituições",
+     "title": "Lula confirma oito ministros para o quarto mandato; Educação, Justiça, Casa Civil e Meio Ambiente seguem sem definição",
+     "url": "https://agenciacearense.com.br/lula-confirma-oito-ministros-para-o-quarto-mandato-educacao-justica-casa-civil-e-meio-ambiente-seguem-sem-definicao/",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 0,
+     "source": "www.monoscoops.com",
+     "summary": "Lula acertou que o MDB ocupará três ministérios e a liderança do governo no Congresso na próxima gestão.",
+     "theme": "Política e instituições",
+     "title": "Lula gives MDB three ministries and Congress leadership in next government",
+     "url": "https://www.monoscoops.com/story/lula-mdb-cabinet-congress-leadership-937d3918/",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 0,
+     "source": "contec.org.br",
+     "summary": "O governo editou uma medida provisória para proteger depósitos do BRB e autorizar um empréstimo de R$ 3 bilhões no âmbito de sua reestruturação financeira.",
+     "theme": "Economia",
+     "title": "Governo edita MP para proteger depósitos do BRB e autoriza empréstimo de R$ 3 bilhões",
+     "url": "https://contec.org.br/governo-edita-mp-para-proteger-depositos-do-brb-e-autoriza-emprestimo-de-r-3-bilhoes/",
+     "weight": 1.5
+    },
+    {
+     "sentiment": -1,
+     "source": "noticias.uol.com.br",
+     "summary": "O TSE aceitou uma ação de Flávio Bolsonaro contra Lula e Alckmin por suposto abuso de poder.",
+     "theme": "Política e instituições",
+     "title": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-e-apura-beneficios.ghtm",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 1,
+     "source": "watchboard.dev",
+     "summary": "O Brasil anunciou que aprovará Daniel Pérez como embaixador dos Estados Unidos, enquanto Washington restaurará um visto diplomático brasileiro.",
+     "theme": "Relações exteriores",
+     "title": "Brazil to approve Trump's ambassador as US… — Brazil",
+     "url": "https://watchboard.dev/brazil/events/2026-12-22-brazil-approves-trump-ambassador-us-restores-viotti-visa-2026-12-22/",
+     "weight": 1.5
+    },
+    {
+     "sentiment": -1,
+     "source": "news.echoharbor.dev",
+     "summary": "Apenas 16% dos brasileiros dizem que a economia melhorou, o menor índice do terceiro mandato de Lula segundo o Datafolha.",
+     "theme": "Economia",
      "title": "Só 16% dizem que a economia melhorou, menor índice do terceiro mandato de Lula, aponta Datafolha",
      "url": "https://news.echoharbor.dev/articles/so-16-dizem-que-a-economia-melhorou-menor-indice-do-terceiro-mandato-de-lula-apo",
-     "source": "news.echoharbor.dev",
+     "weight": 1.5
+    },
+    {
+     "sentiment": 1,
+     "source": "gmteight.com",
+     "summary": "O governo Lula planeja medidas para elevar a meta de ajuste fiscal para US$ 14 bilhões diante de preocupações de investidores.",
      "theme": "Economia",
-     "sentiment": -1,
-     "weight": 1.5,
-     "summary": "Datafolha aponta que só 16% dos brasileiros veem melhora na economia, menor índice do terceiro mandato de Lula."
+     "title": "Brazil's Lula government plans measures to raise fiscal adjustment target to $14 billion",
+     "url": "https://gmteight.com/flash/detail/1606605",
+     "weight": 1.5
     },
     {
-     "title": "Brazil's Lula names career diplomat Audo Faleiro as foreign minister",
-     "url": "https://terraworldnews.com/en/news/2026/12/22/welt-brasilien-lula-kabinett-2026-12-22",
-     "source": "terraworldnews.com",
-     "theme": "Relações exteriores",
-     "sentiment": 0,
-     "weight": 1.5,
-     "summary": "Lula nomeou o diplomata de carreira Audo Faleiro como ministro das Relações Exteriores para o próximo mandato."
-    },
-    {
-     "title": "Lula entrega liderança do governo no Congresso ao MDB e negocia três ministérios",
-     "url": "https://www.kdbnoticias.com.br/noticia/lula-entrega-lideranca-do-governo-no-congresso-ao-mdb-e-negocia-tres-ministerios-225985",
-     "source": "www.kdbnoticias.com.br",
-     "theme": "Política e instituições",
-     "sentiment": 0,
-     "weight": 1.5,
-     "summary": "Lula entregou a liderança do governo no Congresso ao MDB e negociou três ministérios com o partido, selando uma aproximação política."
-    },
-    {
+     "sentiment": 1,
+     "source": "ptnacamara.org.br",
+     "summary": "O Congresso aprovou o Orçamento de 2027 com recursos acima dos pisos de saúde e educação e garantia de programas sociais.",
+     "theme": "Economia",
      "title": "Congresso aprova Orçamento de 2027 com recursos acima do piso para saúde e educação e garantia de programas sociais",
      "url": "https://ptnacamara.org.br/congresso-aprova-orcamento-de-2027-com-recursos-acima-do-piso-para-saude-e-educacao-e-garantia-de-programas-sociais/",
-     "source": "ptnacamara.org.br",
-     "theme": "Economia",
-     "sentiment": 1,
-     "weight": 1.5,
-     "summary": "O Congresso aprovou o Orçamento de 2027 com recursos acima do piso para saúde e educação e garantia de programas sociais."
+     "weight": 1.5
     },
     {
-     "title": "Brazil police conduct raids in probe involving Flavio Bolsonaro, sources say",
-     "url": "https://duke.fm/2026/12/22/brazil-police-conduct-raids-in-probe-involving-flavio-bolsonaro-sources-say-2/",
-     "source": "duke.fm",
-     "theme": "Segurança pública",
      "sentiment": 0,
-     "weight": 1.5,
-     "summary": "A Polícia Federal cumpriu mandados de busca e apreensão contra o senador Flávio Bolsonaro em investigação sobre lavagem de dinheiro."
-    },
-    {
-     "title": "Lula pede atualizações diárias e planeja reação a eventual invasão de Cuba",
-     "url": "https://ospoderes.com.br/governo/lula-planeja-reacao-eventual-invasao-eua-cuba/",
-     "source": "ospoderes.com.br",
-     "theme": "Relações exteriores",
-     "sentiment": 0,
-     "weight": 1,
-     "summary": "Lula pediu atualizações diárias e orientou o planejamento de uma resposta diplomática a uma eventual invasão de Cuba."
-    },
-    {
-     "title": "Lula negocia ministérios com Republicanos e impasse sobre Portos continua",
-     "url": "https://dailyjournal.news/news/2026-12-22/lula-negocia-ministerios-com-republicanos-e-impasse-sobre-portos-continua",
-     "source": "dailyjournal.news",
+     "source": "www.567politics.com",
+     "summary": "A minuta do indulto natalino de Lula deixa de fora Jair Bolsonaro e os réus do 8 de janeiro, enquanto o STF reduz 220 penas.",
      "theme": "Política e instituições",
-     "sentiment": -1,
-     "weight": 1,
-     "summary": "Lula negociou ministérios com o Republicanos, mas o impasse sobre a pasta de Portos continuou."
+     "title": "Lula's Christmas Pardon Draft Leaves Out Bolsonaro and Jan. 8 Defendants as STF Cuts 220 Sentences",
+     "url": "https://www.567politics.com/news/brazil-lula-christmas-pardon-2026-draft-excludes-bolsonaro-january-8-moraes-220-sentences-dosimetria-december-2026",
+     "weight": 1
     },
     {
+     "sentiment": 0,
+     "source": "tvsimbrasil.com.br",
+     "summary": "Lula avalia Luciana Santos para o Ministério do Meio Ambiente enquanto tenta fechar a composição do ministério até quarta-feira.",
+     "theme": "Política e instituições",
      "title": "Lula testa Luciana Santos no Meio Ambiente e fecha ministério até quarta",
      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/lula-testa-luciana-santos-meio-ambiente-fecha-ministerio",
-     "source": "tvsimbrasil.com.br",
-     "theme": "Política e instituições",
-     "sentiment": 0,
-     "weight": 1,
-     "summary": "Lula se reuniu com Luciana Santos para testá-la no Ministério do Meio Ambiente e fechar a composição ministerial até quarta-feira."
+     "weight": 1
     },
     {
+     "sentiment": 0,
+     "source": "brazileconomy.com.br",
+     "summary": "Trabuco monta uma equipe econômica de perfil fiscalista, em um movimento que testa sua autonomia no governo Lula.",
+     "theme": "Economia",
+     "title": "Trabuco escala time de perfil fiscalista e testa sua autonomia no governo Lula",
+     "url": "https://brazileconomy.com.br/economia/2026/12/trabuco-escala-time-de-perfil-fiscalista-e-testa-sua-autonomia-no-governo-lula/",
+     "weight": 1
+    },
+    {
+     "sentiment": 0,
+     "source": "www.evanews.com.br",
+     "summary": "O ministro José Guimarães defendeu a manutenção de uma frente ampla leal a Lula no Congresso.",
+     "theme": "Política e instituições",
+     "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+     "url": "https://www.evanews.com.br/noticia/ministro-defende-frente-ampla-com-lealdade-a-lula-no-congresso-66lsh6",
+     "weight": 1
+    },
+    {
+     "sentiment": -1,
+     "source": "www.cm.com.br",
+     "summary": "Os ministros Fux e Mendonça, do STF, contrariaram o governo Lula em decisões sobre acesso a medicamentos pelo SUS.",
+     "theme": "Saúde",
+     "title": "Fux e Mendonça contrariam governo Lula em decisões sobre acesso a medicamentos do SUS",
+     "url": "https://www.cm.com.br/colunistas/paulo-cappelli/2026/12/345695-fux-e-mendonca-contrariam-governo-lula-em-decisoes-sobre-acesso-a-medicamentos-do-sus.html",
+     "weight": 1
+    },
+    {
+     "sentiment": -1,
+     "source": "www.territorioconservador.com.br",
+     "summary": "O Ministério da Justiça e Segurança Pública anunciou investimento recorde de R$ 308 milhões, mas a matéria destaca a fragilidade do combate ao crime.",
+     "theme": "Segurança pública",
+     "title": "O recorde de R$ 308 milhões em segurança pública que não esconde a fragilidade do combate ao crime",
+     "url": "https://www.territorioconservador.com.br/2026/12/o-recorde-de-r-308-milhoes-em-seguranca.html",
+     "weight": 1
+    },
+    {
+     "sentiment": 0,
+     "source": "gazetadoparana.com.br",
+     "summary": "Alckmin assumirá a nova pasta de Segurança Pública em 2027 com a missão de ampliar a integração policial e enfraquecer financeiramente o crime organizado.",
+     "theme": "Segurança pública",
      "title": "Alckmin na Segurança Pública: o que muda no combate ao crime organizado?",
      "url": "https://gazetadoparana.com.br/publico/alckmin-na-seguranca-publica-o-que-muda-no-combate-ao-crime-organizado",
-     "source": "gazetadoparana.com.br",
-     "theme": "Segurança pública",
-     "sentiment": 0,
-     "weight": 1,
-     "summary": "Alckmin assumirá o novo Ministério da Segurança Pública em 2027 com a missão de ampliar a integração policial e combater o crime organizado."
+     "weight": 1
+    },
+    {
+     "sentiment": 1,
+     "source": "www.gov.br",
+     "summary": "O Ministério da Saúde terá em 2027 o maior orçamento de sua história, de R$ 299,6 bilhões.",
+     "theme": "Saúde",
+     "title": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões",
+     "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-tera-o-maior-orcamento-da-historia-em-2027-r-299-6-bilhoes",
+     "weight": 1
+    },
+    {
+     "sentiment": 1,
+     "source": "blogdatatamonteles.com.br",
+     "summary": "O programa Pé-de-Meia paga mais uma parcela de R$ 200 a estudantes do ensino médio.",
+     "theme": "Educação",
+     "title": "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio",
+     "url": "https://blogdatatamonteles.com.br/brasil/educacao-br/programa-pe-de-meia-paga-mais-uma-parcela-a-estudantes-do-ensino-medio/",
+     "weight": 0.5
     }
    ]
   }
  ],
- "updatedAt": "2026-12-22T15:00:56.631733Z"
+ "updatedAt": "2026-12-23T03:04:36.795866Z"
 }
