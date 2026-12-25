@@ -1610,7 +1610,67 @@
      "summary": "O Congresso entrou em recesso sem instalar a comissão mista da MP 1.394, sobre a proibição das apostas."
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "balance": 2,
+   "stories": [
+    {
+     "title": "Em pronunciamento, Lula aponta segurança e custo de vida como desafios",
+     "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/lula-pronunciamento-natal.ghtm",
+     "source": "noticias.uol.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Em pronunciamento de Natal em rede nacional, Lula fez um balanço do mandato e apontou a segurança pública e o custo de vida como principais desafios."
+    },
+    {
+     "title": "Lula anuncia 18 ministros do novo governo federal; pasta do Meio Ambiente segue indefinida",
+     "url": "https://politica360.net/rj/rio-de-janeiro/noticia/2026/12/24/lula-anuncia-18-ministros-do-novo-governo-federal-pasta-do-meio-ambiente-segue-indefinida-15b81b",
+     "source": "politica360.net",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Lula anunciou 18 ministros do novo governo federal, incluindo nomes para a Fazenda e a Segurança Pública, mas a pasta do Meio Ambiente permaneceu indefinida."
+    },
+    {
+     "title": "URGENTE: Lula amplia para R$ 8,3 bilhões dinheiro do Pró-Transporte, prorroga mais uma vez subvenção de R$ 2,12 ao diesel, estabelece regras para financiar ônibus elétricos e estende às concessões comuns aportes federais de até 80% no Novo PAC",
+     "url": "https://diariodotransporte.com.br/2026/12/24/urgente-lula-amplia-para-r-83-bilhoes-dinheiro-do-pro-transporte-prorroga-mais-uma-vez-subvencao-de-r-212-ao-diesel-estabelece-regras-para-financiar-onibus-eletricos-e-estende-as-concessoes-com/",
+     "source": "diariodotransporte.com.br",
+     "theme": "Infraestrutura e energia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula ampliou para R$ 8,3 bilhões os recursos do Pró-Transporte, prorrogou a subvenção ao diesel e estabeleceu regras para ônibus elétricos e aportes federais do Novo PAC."
+    },
+    {
+     "title": "Terceiro mandato de Lula caminha para a menor inflação acumulada em quatro anos desde o Plano Real, com IPCA de 19,46% até novembro",
+     "url": "https://tribunadoaraguaia.com.br/terceiro-mandato-de-lula-caminha-para-a-menor-inflacao-acumulada-em-quatro-anos-desde-o-plano-real-com-ipca-de-1946-ate-novembro/",
+     "source": "tribunadoaraguaia.com.br",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O terceiro mandato de Lula caminha para a menor inflação acumulada em quatro anos desde o Plano Real, com IPCA de 19,46% até novembro."
+    },
+    {
+     "title": "Falhas na articulação jurídica ampliaram dependência do governo Lula III do STF",
+     "url": "https://ncnews.com.br/2026/12/24/governo-lula-iii-dependencia-stf/",
+     "source": "ncnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Falhas na articulação jurídica do governo Lula III ampliaram sua dependência das decisões do Supremo Tribunal Federal."
+    },
+    {
+     "title": "Smart Seithi (@smartseithi.bsky.social)",
+     "url": "https://bsky.app/profile/smartseithi.bsky.social/post/3n5g6lv3jub2r",
+     "source": "bsky.app",
+     "theme": "Economia",
+     "sentiment": 1,
+     "weight": 0.5,
+     "summary": "Decreto publicado em 24 de dezembro fixou o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027."
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-24T03:03:37.850065Z"
+ "updatedAt": "2026-12-25T03:03:49.842663Z"
 }
