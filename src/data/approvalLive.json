@@ -1670,7 +1670,112 @@
      "summary": "Decreto publicado em 24 de dezembro fixou o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027."
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "balance": -1.2,
+   "stories": [
+    {
+     "title": "Lula promete tarifa zero em 2027, rejeita retorno das bets e admite alto custo de vida",
+     "url": "https://papocaboconews.com.br/2026/12/25/lula-promete-tarifa-zero-em-2027-rejeita-retorno-das-bets-e-admite-alto-custo-de-vida/",
+     "source": "papocaboconews.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "No pronunciamento de Natal, Lula prometeu tarifa zero em 2027, rejeitou o retorno das bets e admitiu que o custo de vida continua alto, com propostas ainda dependentes de superação de desafios políticos e orçamentários."
+    },
+    {
+     "title": "Brazil's Lula picks Camilo Santana as chief of staff, names nine more ministers",
+     "url": "https://wo.news/en/story/2026/12/brazils-lula-picks-camilo-santana-as-chief-of-staff-names-nine-more-ministers-7fa9cf43efca/",
+     "source": "wo.news",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula escolheu Camilo Santana para a Casa Civil e anunciou outros nove ministros para o próximo mandato."
+    },
+    {
+     "title": "Brazil's President Lula Gives Christmas Address on National Radio and Television: Ending the 6x1 Schedule and the Online Betting Ban Mark 2026, With a New Public Security Ministry to Fight Criminal Factions in 2027",
+     "url": "https://groupstarmedia.com/article/d20261225-bfrc22.html?lang=en",
+     "source": "groupstarmedia.com",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula celebrou o fim da escala 6x1 e a proibição das bets em 2026 e anunciou um novo ministério de Segurança Pública para combater facções criminosas em 2027."
+    },
+    {
+     "title": "Lula prepara novo anúncio de ministros e pode ter 41 pastas",
+     "url": "https://transmissaopolitica.com.br/politica-nacional/2026/12/25/novo-governo-lula-ministros-2027/",
+     "source": "transmissaopolitica.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula prepara para sábado um novo anúncio de ministros, e a equipe do próximo governo poderá chegar a 41 pastas."
+    },
+    {
+     "title": "Brasil envia ajuda humanitária ao Paraguai",
+     "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/brasil-envia-ajuda-humanitaria-ao-paraguai",
+     "source": "www.gov.br",
+     "theme": "Relações exteriores",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula determinou o envio de ajuda humanitária brasileira ao Paraguai para apoiar a resposta às inundações no país vizinho."
+    },
+    {
+     "title": "Lula's Christmas pardon excludes January 8 convicts and organised-crime prisoners in Brazil",
+     "url": "https://www.monoscoops.com/story/brazil-christmas-pardon-prisoners-decree-32e37610/",
+     "source": "www.monoscoops.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O indulto de Natal assinado por Lula excluiu condenados pelos atos de 8 de janeiro e presos ligados ao crime organizado."
+    },
+    {
+     "title": "Brazil's Betting Ban Pushed to 2027 as Congress Adjourns Without Action on MP 1,394",
+     "url": "https://igamingwire.lat/news/brazil-s-betting-ban-pushed-to-2027-as-congress-adjourns-without-actio-29ad8f0e-9bbc-4f4c-af01-9cda376aa253",
+     "source": "igamingwire.lat",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O Congresso entrou em recesso sem votar a medida provisória sobre a proibição das bets, adiando a decisão para 2027."
+    },
+    {
+     "title": "Lula Says Brazil's Betting Ban Will Stay, Vote Due by 4 March",
+     "url": "https://igaming-times.com/news/regulatory/lula-brazil-betting-ban-christmas-address-congress",
+     "source": "igaming-times.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula afirmou que a proibição das bets será mantida, mas a medida caducará em 4 de março se o Congresso não votá-la."
+    },
+    {
+     "title": "Governo Lula depende do Supremo por falha na assessoria jurídica",
+     "url": "http://nossapraca.com/belem/news/falta-de-assessoria-juridica-fez-governo-lula-iii-2946717",
+     "source": "nossapraca.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Falhas na assessoria jurídica teriam tornado o governo Lula dependente de decisões do Supremo Tribunal Federal, inclusive sobre a reforma tributária."
+    },
+    {
+     "title": "Vaga no STF só será preenchida em 2027, sem consenso no Senado",
+     "url": "https://www.capitalbrasil.com.br/noticia/vaga-no-stf-so-sera-preenchida-em-2027-sem-consenso-no-senado",
+     "source": "www.capitalbrasil.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "A vaga aberta no Supremo Tribunal Federal só deverá ser preenchida em 2027 devido à falta de consenso no Senado."
+    },
+    {
+     "title": "Lula marca nova live com André Janones em meio a anúncios de ministros",
+     "url": "https://www.cm.com.br/politica/2026/12/346117-lula-marca-nova-live-com-andre-janones-em-meio-a-anuncios-de-ministros.html",
+     "source": "www.cm.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Lula marcou uma nova live com André Janones para sábado, em meio à confirmação de 18 ministros do próximo governo."
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-25T03:03:49.842663Z"
+ "updatedAt": "2026-12-26T03:04:07.490617Z"
 }
