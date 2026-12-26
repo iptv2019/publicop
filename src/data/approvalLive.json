@@ -1775,7 +1775,130 @@
      "summary": "Lula marcou uma nova live com André Janones para sábado, em meio à confirmação de 18 ministros do próximo governo."
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "balance": -2,
+   "stories": [
+    {
+     "title": "Lula deve anunciar 23 ministros restantes em live neste sábado",
+     "url": "https://oportavoz.com.br/noticia/lula-deve-anunciar-23-ministros-restantes-em-live-neste-sabado-0343072a",
+     "source": "oportavoz.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Lula deve anunciar em live com André Janones os 23 ministros restantes do quarto mandato, após já confirmar 18 dos 41 integrantes previstos."
+    },
+    {
+     "title": "Quarto governo Lula começa com 39 ministérios e pode ir a 41 | katavNews",
+     "url": "https://katavnews.com.br/noticia/com-seguranca-publica-governo-inicia-4-mandato-com-39-ministerios-e-pode-chegar-a-41",
+     "source": "katavnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O quarto governo Lula começará com 39 ministérios e poderá chegar a 41, com Geraldo Alckmin assumindo a nova pasta da Segurança Pública desmembrada da Justiça."
+    },
+    {
+     "title": "Lula destaca avanços em pronunciamento de Natal: fim da jornada 6×1 e proibição das bets",
+     "url": "https://br.finctime.com.br/lula-destaca-avancos-em-pronunciamento-de-natal-fim-da-jornada-6x1-e-proibicao-das-bets/",
+     "source": "br.finctime.com.br",
+     "theme": "Programas sociais",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "No pronunciamento de Natal, Lula destacou como avanços o fim da jornada 6×1 e a proibição das bets."
+    },
+    {
+     "title": "Lula encerra terceiro mandato com dívida de R$ 11,3 trilhões, inflação em alta, juros elevados e bomba fiscal para 2027",
+     "url": "https://www.diariodopais.com.br/noticia/lula-encerra-terceiro-mandato-com-divida-de-r-11-3-trilhoes-inflacao-em-alta-juros-elevados-e-bomba-fiscal-para-2027",
+     "source": "www.diariodopais.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Lula encerra o terceiro mandato com dívida de R$ 11,3 trilhões, inflação em alta, juros elevados e forte pressão fiscal para 2027."
+    },
+    {
+     "title": "Live de Lula neste sábado (26) pode confirmar João Campos como ministro da Ciência e Tecnologia",
+     "url": "https://www.ouricuriemfoco.com.br/live-de-lula-neste-sabado-26-pode-confirmar-joao-campos-como-ministro-da-ciencia-e-tecnologia/",
+     "source": "www.ouricuriemfoco.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "A live de Lula neste sábado pode confirmar João Campos como ministro da Ciência e Tecnologia."
+    },
+    {
+     "title": "Brazil's Lula picks Camilo Santana as chief of staff, names nine more ministers",
+     "url": "https://wo.news/en/story/2026/12/brazils-lula-picks-camilo-santana-as-chief-of-staff-names-nine-more-ministers-7fa9cf43efca/",
+     "source": "wo.news",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula escolheu Camilo Santana para a chefia da Casa Civil e anunciou outros nove ministros, em meio à falta de maioria do PT no Senado."
+    },
+    {
+     "title": "Lula uses Christmas address to defend betting ban and promise cheaper food in 2027",
+     "url": "https://www.monoscoops.com/story/lula-brazil-betting-ban-workweek-address-ce32e90f/",
+     "source": "www.monoscoops.com",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula usou o pronunciamento de Natal para defender a proibição das apostas e prometer comida mais barata em 2027."
+    },
+    {
+     "title": "Lula reconhece custo de vida alto e anuncia tarifa zero e mudanças na segurança pública para 2027",
+     "url": "https://www.centralgoiano.com.br/2026/12/lula-reconhece-custo-de-vida-alto-e.html",
+     "source": "www.centralgoiano.com.br",
+     "theme": "Economia",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula reconheceu o custo de vida alto e anunciou tarifa zero e mudanças na segurança pública para 2027."
+    },
+    {
+     "title": "Lula's Christmas pardon excludes January 8 convicts and organised-crime prisoners in Brazil",
+     "url": "https://www.monoscoops.com/story/brazil-christmas-pardon-prisoners-decree-32e37610/",
+     "source": "www.monoscoops.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "O indulto de Natal assinado por Lula exclui condenados pelos atos de 8 de janeiro e presos ligados ao crime organizado."
+    },
+    {
+     "title": "Ajuste fiscal melhora projeções, mas dívida pública deve continuar crescendo até 2037",
+     "url": "https://radar-economico.com/2026/12/26/ajuste-fiscal-melhora-projecoes-mas-divida-publica-deve-continuar-crescendo-ate-2037/",
+     "source": "radar-economico.com",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "O ajuste fiscal melhora as projeções do governo federal, mas a dívida pública deve continuar crescendo até 2037."
+    },
+    {
+     "title": "Falta de assessoria jurídica fez governo Lula III dependente do Supremo",
+     "url": "http://blinknews.org/pt/news/falta-de-assessoria-juridica-fez-governo-lula-iii-dependente-do-supremo",
+     "source": "blinknews.org",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "A falta de assessoria jurídica teria deixado o governo Lula III dependente do Supremo Tribunal Federal, como expôs a discussão sobre a reforma tributária."
+    },
+    {
+     "title": "Pivetta vê crime organizado como Estado paralelo e cobra integração com a União",
+     "url": "https://nmt-dev.novarismarketing.com.br/2026/12/26/pivetta-ve-crime-organizado-como-estado-paralelo-e-cobra-integracao-com-a-uniao/",
+     "source": "nmt-dev.novarismarketing.com.br",
+     "theme": "Segurança pública",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Pivetta classificou o crime organizado como um Estado paralelo e cobrou maior integração com a União, com expectativa em torno do novo Ministério da Segurança Pública."
+    },
+    {
+     "title": "Vaga no STF só será preenchida em 2027, sem consenso no Senado",
+     "url": "https://www.capitalbrasil.com.br/noticia/vaga-no-stf-so-sera-preenchida-em-2027-sem-consenso-no-senado",
+     "source": "www.capitalbrasil.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "A escolha do próximo ministro do STF foi adiada para 2027 por falta de consenso no Senado."
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-26T03:04:07.490617Z"
+ "updatedAt": "2026-12-26T15:01:03.956538Z"
 }
