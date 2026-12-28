@@ -1856,109 +1856,145 @@
   },
   {
    "date": "2026-12-27",
-   "balance": -1.2,
+   "balance": -3.9,
    "stories": [
     {
-     "sentiment": 0,
-     "source": "qncnews.com",
-     "summary": "Lula confirmou Gilberto Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres, elevando para 20 o número de ministros anunciados.",
+     "title": "METADE DEFINIDA: Com Fátima Bezerra e Kassab, Lula chega a 20 ministros anunciados para o 4º mandato; veja lista",
+     "url": "https://www.martinsempauta.com/2026/12/metade-definida-com-fatima-bezerra-e.html",
+     "source": "www.martinsempauta.com",
      "theme": "Política e instituições",
-     "title": "Lula Names Kassab Cities Minister And Bezerra Women Minister As Cabinet Reaches 20",
-     "url": "https://qncnews.com/2026/12/27/lula-names-kassab-cities-minister-and-bezerra-women-minister-as-cabinet-reaches-20/",
-     "weight": 2
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "Lula confirmou Gilberto Kassab no Ministério das Cidades e Fátima Bezerra no Ministério das Mulheres, chegando a 20 ministros anunciados para o quarto mandato."
     },
     {
-     "sentiment": 0,
-     "source": "tendencia-news.com.br",
-     "summary": "Lula deixou para 2027 o anúncio de parte dos novos ministros, com a posse do novo governo prevista para 5 de janeiro.",
-     "theme": "Política e instituições",
-     "title": "Lula deixa para 2027 anúncio de parte dos novos ministros; posse está prevista para 5 de janeiro",
-     "url": "https://tendencia-news.com.br/noticia/lula-deixa-para-2027-anuncio-de-parte-dos-novos-ministros",
-     "weight": 1.5
-    },
-    {
-     "sentiment": 0,
-     "source": "nmt-dev.novarismarketing.com.br",
-     "summary": "Lula vinculou a permanência de ministros do Centrão no governo ao apoio de seus partidos às propostas governistas no Congresso.",
-     "theme": "Política e instituições",
-     "title": "Lula exige apoio do Centrão no Congresso para manter ministros no governo",
-     "url": "https://nmt-dev.novarismarketing.com.br/2026/12/27/lula-exige-apoio-do-centrao-no-congresso-para-manter-ministros-no-governo/",
-     "weight": 1.5
-    },
-    {
-     "sentiment": 1,
-     "source": "correio-capital.com",
-     "summary": "O novo governo foi estruturado com 41 ministérios e equipe econômica confirmada, em meio à queda do dólar para R$ 5,64.",
-     "theme": "Política e instituições",
-     "title": "Um governo de 41 ministérios estreia com o dólar em queda",
-     "url": "https://correio-capital.com/2026/12/27/carta-da-redacao-2026-12-27/",
-     "weight": 1.5
-    },
-    {
-     "sentiment": 0,
-     "source": "nmt-dev.novarismarketing.com.br",
-     "summary": "Geraldo Alckmin defendeu integrar Segurança Pública e Defesa, com compartilhamento de estruturas, no combate ao crime nas fronteiras.",
+     "title": "Lula assina MP que cria o Ministério da Segurança Pública e move a PF e a PRF",
+     "url": "https://infonews.today/noticia/lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica-e-move-a-pf-e-a-prf",
+     "source": "infonews.today",
      "theme": "Segurança pública",
-     "title": "Alckmin quer integrar Segurança Pública e Defesa no combate ao crime nas fronteiras",
-     "url": "https://nmt-dev.novarismarketing.com.br/2026/12/27/alckmin-quer-integrar-seguranca-publica-e-defesa-no-combate-ao-crime-nas-fronteiras/",
-     "weight": 1
-    },
-    {
      "sentiment": 0,
-     "source": "www.reuters.com",
-     "summary": "Lula anunciou que voltará ao Fórum Econômico Mundial de Davos após 20 anos para defender o multilateralismo.",
-     "theme": "Relações exteriores",
-     "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
-     "url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/",
-     "weight": 1
+     "weight": 1.5,
+     "summary": "Lula assinou uma medida provisória que cria o Ministério da Segurança Pública, a ser chefiado por Geraldo Alckmin, transferindo a PF e a PRF para a nova pasta."
     },
     {
-     "sentiment": 0,
-     "source": "gazetamercantil.com",
-     "summary": "Lula afirmou pretender elevar a taxa de investimento do Brasil a 21% do PIB para acelerar o crescimento econômico.",
-     "theme": "Economia",
-     "title": "Lula quer elevar taxa de investimento do Brasil a 21% do PIB para acelerar crescimento econômico",
-     "url": "https://gazetamercantil.com/lula-taxa-investimento-brasil-21-por-cento-pib",
-     "weight": 1
-    },
-    {
-     "sentiment": -1,
-     "source": "news.rodrigoborin.com",
-     "summary": "Congresso e Lula ajustaram o corte em emendas para R$ 5,7 bilhões, reduzindo o impacto tributário, mas afetando o equilíbrio fiscal.",
-     "theme": "Economia",
-     "title": "Congresso e Lula ajustam corte em emendas, reduzem impacto na carga tributária",
-     "url": "https://news.rodrigoborin.com/materia/1798348815090-4rxg-congresso-e-lula-ajustam-corte-em-emendas-reduzem-impacto-na",
-     "weight": 1
-    },
-    {
-     "sentiment": -1,
-     "source": "pensemercado.com",
-     "summary": "Diante de impasses políticos, Lula adiou para 2027 a indicação de um novo ministro ao Supremo Tribunal Federal.",
+     "title": "Lula deve ter 41 ministérios no quarto mandato, recorde desde a redemocratização",
+     "url": "https://portaldasradios.com.br/noticias/lula-deve-ter-41-ministerios-no-quarto-mandato-recorde-desde-a-redemocratizacao-1798412227006-165",
+     "source": "portaldasradios.com.br",
      "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "O quarto mandato de Lula deve ter 41 ministérios, número recorde desde a redemocratização."
+    },
+    {
+     "title": "The Jakarta Post",
+     "url": "https://japanseafood.space/world/2026/12/27/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism?utm_source=(direct)&utm_medium=single_more",
+     "source": "japanseafood.space",
+     "theme": "Relações exteriores",
+     "sentiment": 1,
+     "weight": 1.5,
+     "summary": "Lula voltará ao Fórum de Davos após 20 anos para defender o multilateralismo às vésperas de iniciar seu quarto mandato."
+    },
+    {
+     "title": "Governo Lula 4 enfrenta cenário de estagnação e inflação elevada em 2027",
+     "url": "https://conexrs.com.br/governo-lula-4-desafios-economia-2027/",
+     "source": "conexrs.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "O início do quarto mandato de Lula é marcado por cautela diante de um cenário de estagnação econômica e inflação elevada em 2027."
+    },
+    {
+     "title": "Novos ministérios de Lula sem verba definida no Orçamento | katavNews",
+     "url": "https://katavnews.com.br/noticia/novos-ministerios-de-lula-superam-marca-de-dilma-e-ainda-nao-tem-verba-definida-no-orcamento",
+     "source": "katavnews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "Os novos ministérios do quarto mandato ainda não têm verba definida no Orçamento e exigirão remanejamento de recursos já aprovados."
+    },
+    {
+     "title": "Lula acata indicação do Republicanos e busca ampliar apoio no Congresso",
+     "url": "https://veramundi.com/historia/xbr803a15a727b9ddd8?lang=en",
+     "source": "veramundi.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Lula acatou uma indicação do Republicanos em busca de ampliar o apoio ao governo no Congresso."
+    },
+    {
+     "title": "Justiça manda citar Lula e Janja: entenda a ação | 27/12 #Lula #Janja #Pavanato",
+     "url": "https://www.youtube.com/shorts/zYLqdhiUsTk",
+     "source": "www.youtube.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "A Justiça Federal de São Paulo determinou a citação de Lula, Janja e da União em uma ação popular."
+    },
+    {
+     "title": "Lula quer investimento a 21% do PIB; IBGE mostra 16,8%",
+     "url": "https://obairrista.news/materia/lula-quer-elevar-investimento-21-por-cento-pib-ibge-mostra-16-8-por-cento-3-b56896",
+     "source": "obairrista.news",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula defendeu elevar o investimento a 21% do PIB, enquanto o IBGE mostra 16,8%, sem apresentar medidas ou prazo para a meta."
+    },
+    {
+     "title": "Governo Lula depende do Supremo por falha na assessoria jurídica",
+     "url": "http://nossapraca.com/belem/news/falta-de-assessoria-juridica-fez-governo-lula-iii-2946717",
+     "source": "nossapraca.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "A matéria atribui a dependência do governo Lula em relação ao STF a uma falha de sua assessoria jurídica, citando a decisão sobre a reforma tributária."
+    },
+    {
      "title": "Lula adia indicação ao STF para 2027 diante de impasses políticos",
      "url": "https://pensemercado.com/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
-     "weight": 1
-    },
-    {
-     "sentiment": -1,
-     "source": "gazetadoparana.com.br",
-     "summary": "Matéria questiona se promessas de Lula para 2027, como tarifa zero no transporte e Pé-de-Meia Universitário, cabem no orçamento da União.",
-     "theme": "Economia",
-     "title": "As promessas de Lula para 2027 cabem no orçamento da União?",
-     "url": "https://gazetadoparana.com.br/publico/as-promessas-de-lula-para-2027-cabem-no-orcamento-da-uniao",
-     "weight": 1
-    },
-    {
-     "sentiment": 0,
-     "source": "elpulsodiarios.com",
-     "summary": "Análise apresenta a formação do quarto governo Lula, que começa em 5 de janeiro de 2027, e suas implicações para empresas espanholas.",
+     "source": "pensemercado.com",
      "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula adiou para 2027 a indicação de um novo ministro do STF diante de impasses políticos."
+    },
+    {
+     "title": "Em pronunciamento de Natal, Lula reconhece alto custo de vida e promete combater facções e reduzir filas do SUS",
+     "url": "https://redejornalimpacto.com.br/em-pronunciamento-de-natal-lula-reconhece-alto-custo-de-vida-e-promete-combater-faccoes-e-reduzir-filas-do-sus/",
+     "source": "redejornalimpacto.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Em pronunciamento de Natal, Lula reconheceu o alto custo de vida e prometeu combater facções e reduzir as filas do SUS entre as prioridades para 2027."
+    },
+    {
      "title": "Lula forms his fourth government: what changes in Brazil and why it matters for Spanish companies",
      "url": "https://elpulsodiarios.com/en/articles/lula-fourth-term-cabinet-brazil-spain-investment/",
-     "weight": 0.5
+     "source": "elpulsodiarios.com",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Análise explica a formação do quarto governo de Lula, com início em 5 de janeiro de 2027, e sua relevância para empresas espanholas."
+    },
+    {
+     "title": "Lula cabinet reshuffle: only 11 original ministers remain | VDD",
+     "url": "https://vddbrazil.com/en/lula-cabinet-reshuffle-original-ministers-remain/",
+     "source": "vddbrazil.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula encerra o terceiro mandato com 32 trocas ministeriais e apenas 11 ministros originais, em meio a escândalos, rupturas partidárias e pressão de aliados."
+    },
+    {
+     "title": "Brasil: acabou o dinheiro",
+     "url": "https://www.cm.com.br/colunistas/vinicius-lummertz/2026/12/346304-brasil-acabou-o-dinheiro.html",
+     "source": "www.cm.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 0.5,
+     "summary": "Coluna descreve a situação econômica brasileira como de escassez de recursos e cita um recuo de 0,4% do PIB."
     }
    ]
   }
  ],
- "updatedAt": "2026-12-27T15:01:25.353319Z"
+ "updatedAt": "2026-12-28T03:03:59.216767Z"
 }
