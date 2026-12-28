@@ -1994,7 +1994,157 @@
      "summary": "Coluna descreve a situação econômica brasileira como de escassez de recursos e cita um recuo de 0,4% do PIB."
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "balance": -2.5,
+   "stories": [
+    {
+     "title": "Governo Lula condena ataque dos EUA a Cuba e fala em 'violação do direito internacional'; veja repercussão",
+     "url": "https://www.everywherenews.net/portuguese/articles/cqx22m7ne741o",
+     "source": "www.everywherenews.net",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 2,
+     "summary": "O governo Lula condenou o ataque dos Estados Unidos a Cuba como violação do direito internacional, gerando repercussão diplomática."
+    },
+    {
+     "title": "Lula convoca reunião de emergência após ataque dos EUA a Cuba",
+     "url": "https://negociosagora.com.br/2026/12/28/lula-faz-reuniao-de-emergencia-depois-de-ataque-dos-eua-a-cuba/",
+     "source": "negociosagora.com.br",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula convocou reunião de emergência na Granja do Torto para alinhar a resposta diplomática brasileira à ofensiva militar norte-americana contra Cuba."
+    },
+    {
+     "title": "Lula enfrenta indefinições em ministérios a 9 dias para a posse",
+     "url": "https://blogdoaugustocesar.com/2026/12/28/lula-enfrenta-indefinicoes-em-ministerios-a-9-dias-para-a-posse/",
+     "source": "blogdoaugustocesar.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1.5,
+     "summary": "A nove dias da posse, Lula ainda enfrentava indefinições sobre ministérios após o feriado de Natal."
+    },
+    {
+     "title": "Lula entrega Cidades a Kassab, chega a 20 ministros e avisa o centrão: partido que não votar com o governo perde o cargo",
+     "url": "https://agronortaonews.com.br/politica/lula-entrega-cidades-a-kassab-chega-a-20-ministros-e-avisa-o-centrao-partido-que-nao-votar",
+     "source": "agronortaonews.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula confirmou Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, chegando a 20 ministros, e avisou que partidos do centrão que não votarem com o governo perderão cargos."
+    },
+    {
+     "title": "Lula assina MP que cria o Ministério da Segurança Pública e move a PF e a PRF",
+     "url": "https://infonews.today/noticia/lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica-e-move-a-pf-e-a-prf",
+     "source": "infonews.today",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 1.5,
+     "summary": "Lula assinou medida provisória que cria o Ministério da Segurança Pública, chefiado por Geraldo Alckmin, transferindo para a pasta a Polícia Federal e a Polícia Rodoviária Federal."
+    },
+    {
+     "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
+     "url": "https://www.tbsnews.net/world/brazils-lula-return-davos-after-20-years-push-multilateralism-1644161",
+     "source": "www.tbsnews.net",
+     "theme": "Relações exteriores",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "Lula voltará ao Fórum de Davos após 20 anos para defender o multilateralismo."
+    },
+    {
+     "title": "Brazil INSS payments resume December 28: when the R$1,743 pension floor begins",
+     "url": "https://economyworldwide.com/en/2026-12-28/brazil-inss-december-28-payment-calendar-january-2027-minimum-wage-1743-reais/",
+     "source": "economyworldwide.com",
+     "theme": "Programas sociais",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Os pagamentos do INSS foram retomados em 28 de dezembro, com informações sobre o início do piso previdenciário de R$ 1.743."
+    },
+    {
+     "title": "Brasil: acabou o dinheiro",
+     "url": "https://www.cm.com.br/colunistas/vinicius-lummertz/2026/12/346304-brasil-acabou-o-dinheiro.html",
+     "source": "www.cm.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Artigo de opinião afirma que o dinheiro acabou no Brasil e cita recuo de 0,4% do PIB no terceiro trimestre."
+    },
+    {
+     "title": "Lula adia indicação ao STF para 2027 diante de impasses políticos",
+     "url": "https://pensemercado.com/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
+     "source": "pensemercado.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula adiou para 2027 a indicação de um novo ministro do Supremo Tribunal Federal diante de impasses políticos."
+    },
+    {
+     "title": "Viaturas para Guardas Municipais: governo entrega 286 veículos",
+     "url": "https://jornaldejoinville.com.br/posts/viaturas-para-guardas-municipais-governo-entrega-286-veiculos/",
+     "source": "jornaldejoinville.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 1,
+     "weight": 1,
+     "summary": "O governo federal entregou 286 viaturas caracterizadas e semiblindadas para guardas municipais."
+    },
+    {
+     "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
+     "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
+     "source": "www.theinsider.com.br",
+     "theme": "Programas sociais",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Reeleito, Lula planeja para o quarto mandato jornada de 40 horas, ampliação de programas sociais e investimentos em inteligência artificial."
+    },
+    {
+     "title": "As promessas de Lula para 2027 cabem no orçamento da União?",
+     "url": "https://gazetadoparana.com.br/publico/as-promessas-de-lula-para-2027-cabem-no-orcamento-da-uniao",
+     "source": "gazetadoparana.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Matéria questiona se promessas de Lula para 2027, como tarifa zero no transporte e Pé-de-Meia Universitário, cabem no orçamento da União."
+    },
+    {
+     "title": "Lula cabinet reshuffle: only 11 original ministers remain | VDD",
+     "url": "https://vddbrazil.com/en/lula-cabinet-reshuffle-original-ministers-remain/",
+     "source": "vddbrazil.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Lula encerra o terceiro mandato com 32 trocas ministeriais e apenas 11 ministros originais, em meio a escândalos, rompimentos partidários e pressão de aliados."
+    },
+    {
+     "title": "Lula cabinet: election losers win ministries, allies out | VDD",
+     "url": "https://vddbrazil.com/en/lula-cabinet-election-losers-ministries-allies/",
+     "source": "vddbrazil.com",
+     "theme": "Política e instituições",
+     "sentiment": -1,
+     "weight": 1,
+     "summary": "Na montagem do gabinete do quarto mandato, políticos derrotados nas eleições de 2026 ganham ministérios enquanto alguns aliados ficam de fora."
+    },
+    {
+     "title": "Caminhos e desafios do governo federal a partir de 2027",
+     "url": "https://portaldanoticia.com.br/economia/o-que-muda-no-quarto-mandato-de-lula-veja-as-prioridades-e-os-desafios-para-2027/",
+     "source": "portaldanoticia.com.br",
+     "theme": "Política e instituições",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Análise aponta caminhos e desafios do governo federal a partir de 2027, com o início de um novo ciclo administrativo."
+    },
+    {
+     "title": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027",
+     "url": "https://vozdabaixada.com.br/as-mudancas-que-vao-redesenhar-a-seguranca-publica-no-brasil-a-partir-de-2027/",
+     "source": "vozdabaixada.com.br",
+     "theme": "Segurança pública",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "Mudanças impulsionadas por emenda devem redesenhar institucionalmente a segurança pública brasileira a partir de 2027."
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-28T03:03:59.216767Z"
+ "updatedAt": "2026-12-28T15:00:58.496477Z"
 }
