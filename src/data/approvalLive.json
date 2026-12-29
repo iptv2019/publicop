@@ -1997,88 +1997,88 @@
   },
   {
    "date": "2026-12-28",
-   "balance": -2.5,
+   "balance": -1.9,
    "stories": [
     {
-     "title": "Governo Lula condena ataque dos EUA a Cuba e fala em 'violação do direito internacional'; veja repercussão",
-     "url": "https://www.everywherenews.net/portuguese/articles/cqx22m7ne741o",
-     "source": "www.everywherenews.net",
+     "title": "Lula chama de inaceitável ataque dos EUA a Cuba e critica paralisia da ONU",
+     "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm",
+     "source": "noticias.uol.com.br",
      "theme": "Relações exteriores",
      "sentiment": 0,
      "weight": 2,
-     "summary": "O governo Lula condenou o ataque dos Estados Unidos a Cuba como violação do direito internacional, gerando repercussão diplomática."
+     "summary": "Lula classificou como inaceitável o ataque dos EUA a Cuba, criticou a paralisia da ONU e cobrou ação do Conselho de Segurança em carta aberta."
     },
     {
-     "title": "Lula convoca reunião de emergência após ataque dos EUA a Cuba",
-     "url": "https://negociosagora.com.br/2026/12/28/lula-faz-reuniao-de-emergencia-depois-de-ataque-dos-eua-a-cuba/",
-     "source": "negociosagora.com.br",
+     "title": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+     "url": "https://www.everywherenews.net/portuguese/articles/cqj991m8p4elo",
+     "source": "www.everywherenews.net",
      "theme": "Relações exteriores",
      "sentiment": 0,
      "weight": 1.5,
-     "summary": "Lula convocou reunião de emergência na Granja do Torto para alinhar a resposta diplomática brasileira à ofensiva militar norte-americana contra Cuba."
+     "summary": "O governo Lula convocou reunião de emergência para avaliar riscos e definir a reação brasileira ao ataque norte-americano a Cuba."
     },
     {
-     "title": "Lula enfrenta indefinições em ministérios a 9 dias para a posse",
-     "url": "https://blogdoaugustocesar.com/2026/12/28/lula-enfrenta-indefinicoes-em-ministerios-a-9-dias-para-a-posse/",
-     "source": "blogdoaugustocesar.com",
-     "theme": "Política e instituições",
+     "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+     "url": "https://mundoba.com.br/economia/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios/",
+     "source": "mundoba.com.br",
+     "theme": "Economia",
      "sentiment": -1,
      "weight": 1.5,
-     "summary": "A nove dias da posse, Lula ainda enfrentava indefinições sobre ministérios após o feriado de Natal."
+     "summary": "O governo federal propôs submeter R$ 547 bilhões em benefícios tributários a monitoramento e avaliação após relatório apontar falhas na gestão dos incentivos."
     },
     {
-     "title": "Lula entrega Cidades a Kassab, chega a 20 ministros e avisa o centrão: partido que não votar com o governo perde o cargo",
-     "url": "https://agronortaonews.com.br/politica/lula-entrega-cidades-a-kassab-chega-a-20-ministros-e-avisa-o-centrao-partido-que-nao-votar",
-     "source": "agronortaonews.com.br",
+     "title": "Lula encerra 2026 com 49% de aprovação e 47% de desaprovação, aponta pesquisa Nexus",
+     "url": "https://gazetamercantil.com/lula-aprovacao-desaprovacao-pesquisa-nexus-dezembro-2026",
+     "source": "gazetamercantil.com",
      "theme": "Política e instituições",
      "sentiment": 0,
      "weight": 1.5,
-     "summary": "Lula confirmou Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, chegando a 20 ministros, e avisou que partidos do centrão que não votarem com o governo perderão cargos."
+     "summary": "Pesquisa Nexus mostrou Lula encerrando 2026 com 49% de aprovação e 47% de desaprovação."
     },
     {
-     "title": "Lula assina MP que cria o Ministério da Segurança Pública e move a PF e a PRF",
-     "url": "https://infonews.today/noticia/lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica-e-move-a-pf-e-a-prf",
-     "source": "infonews.today",
-     "theme": "Segurança pública",
-     "sentiment": 0,
+     "title": "Dívida bruta do Brasil subirá em todo Lula 4 e atingirá 92,1% do PIB em 2031, mesmo com medidas, prevê Tesouro",
+     "url": "https://www.politicalivre.com.br/2026/12/divida-bruta-do-brasil-subira-em-todo-lula-4-e-atingira-92-1-do-pib-em-2031-mesmo-com-medidas-preve-tesouro",
+     "source": "www.politicalivre.com.br",
+     "theme": "Economia",
+     "sentiment": -1,
      "weight": 1.5,
-     "summary": "Lula assinou medida provisória que cria o Ministério da Segurança Pública, chefiado por Geraldo Alckmin, transferindo para a pasta a Polícia Federal e a Polícia Rodoviária Federal."
+     "summary": "O Tesouro previu que a dívida bruta seguirá subindo durante o quarto mandato de Lula e alcançará 92,1% do PIB em 2031, mesmo com medidas de contenção."
     },
     {
      "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
      "url": "https://www.tbsnews.net/world/brazils-lula-return-davos-after-20-years-push-multilateralism-1644161",
      "source": "www.tbsnews.net",
      "theme": "Relações exteriores",
-     "sentiment": 1,
-     "weight": 1,
-     "summary": "Lula voltará ao Fórum de Davos após 20 anos para defender o multilateralismo."
-    },
-    {
-     "title": "Brazil INSS payments resume December 28: when the R$1,743 pension floor begins",
-     "url": "https://economyworldwide.com/en/2026-12-28/brazil-inss-december-28-payment-calendar-january-2027-minimum-wage-1743-reais/",
-     "source": "economyworldwide.com",
-     "theme": "Programas sociais",
      "sentiment": 0,
      "weight": 1,
-     "summary": "Os pagamentos do INSS foram retomados em 28 de dezembro, com informações sobre o início do piso previdenciário de R$ 1.743."
+     "summary": "Lula anunciou que voltará ao Fórum de Davos após 20 anos para defender o multilateralismo."
     },
     {
-     "title": "Brasil: acabou o dinheiro",
-     "url": "https://www.cm.com.br/colunistas/vinicius-lummertz/2026/12/346304-brasil-acabou-o-dinheiro.html",
-     "source": "www.cm.com.br",
+     "title": "Lula Keeps Course as Audo Faleiro Takes Charge of Brazil's Foreign Ministry",
+     "url": "http://particle.news/story/lula-keeps-course-as-audo-faleiro-takes-charge-of-brazils-foreign-ministry",
+     "source": "particle.news",
+     "theme": "Relações exteriores",
+     "sentiment": 0,
+     "weight": 1,
+     "summary": "Audo Faleiro, diplomata próximo a Celso Amorim, assumirá o Itamaraty mantendo a linha da política externa de Lula."
+    },
+    {
+     "title": "Pela primeira vez em Lula 3, as projeções para o PIB terminam o ano piores do que começaram",
+     "url": "https://noticiaes.com.br/m/pela-primeira-vez-em-lula-3-as-projecoes-para-o-pib-terminam-o-ano-piores-do-que-comecaram.html",
+     "source": "noticiaes.com.br",
      "theme": "Economia",
      "sentiment": -1,
      "weight": 1,
-     "summary": "Artigo de opinião afirma que o dinheiro acabou no Brasil e cita recuo de 0,4% do PIB no terceiro trimestre."
+     "summary": "As projeções para o PIB terminaram 2026 piores do que começaram, algo inédito no terceiro mandato de Lula."
     },
     {
-     "title": "Lula adia indicação ao STF para 2027 diante de impasses políticos",
-     "url": "https://pensemercado.com/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
-     "source": "pensemercado.com",
-     "theme": "Política e instituições",
-     "sentiment": -1,
+     "title": "Governo Federal mobiliza bombeiros para ajuda humanitária no Paraguai",
+     "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-mobiliza-bombeiros-para-ajuda-humanitaria-no-paraguai",
+     "source": "www.gov.br",
+     "theme": "Relações exteriores",
+     "sentiment": 1,
      "weight": 1,
-     "summary": "Lula adiou para 2027 a indicação de um novo ministro do Supremo Tribunal Federal diante de impasses políticos."
+     "summary": "O governo federal mobilizou bombeiros militares, com apoio do Ministério da Justiça e Segurança Pública, para ajuda humanitária ao Paraguai."
     },
     {
      "title": "Viaturas para Guardas Municipais: governo entrega 286 veículos",
@@ -2093,10 +2093,10 @@
      "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
      "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
      "source": "www.theinsider.com.br",
-     "theme": "Programas sociais",
+     "theme": "Política e instituições",
      "sentiment": 0,
      "weight": 1,
-     "summary": "Reeleito, Lula planeja para o quarto mandato jornada de 40 horas, ampliação de programas sociais e investimentos em inteligência artificial."
+     "summary": "Reeleito, Lula planeja para o quarto mandato jornada de 40 horas, ampliação de programas sociais e ênfase em inteligência artificial."
     },
     {
      "title": "As promessas de Lula para 2027 cabem no orçamento da União?",
@@ -2105,46 +2105,28 @@
      "theme": "Economia",
      "sentiment": -1,
      "weight": 1,
-     "summary": "Matéria questiona se promessas de Lula para 2027, como tarifa zero no transporte e Pé-de-Meia Universitário, cabem no orçamento da União."
+     "summary": "Análise questiona se promessas de Lula para 2027, como tarifa zero no transporte, Pé-de-Meia Universitário e ampliação da saúde, cabem no Orçamento da União."
     },
     {
-     "title": "Lula cabinet reshuffle: only 11 original ministers remain | VDD",
-     "url": "https://vddbrazil.com/en/lula-cabinet-reshuffle-original-ministers-remain/",
-     "source": "vddbrazil.com",
-     "theme": "Política e instituições",
-     "sentiment": -1,
-     "weight": 1,
-     "summary": "Lula encerra o terceiro mandato com 32 trocas ministeriais e apenas 11 ministros originais, em meio a escândalos, rompimentos partidários e pressão de aliados."
-    },
-    {
-     "title": "Lula cabinet: election losers win ministries, allies out | VDD",
-     "url": "https://vddbrazil.com/en/lula-cabinet-election-losers-ministries-allies/",
-     "source": "vddbrazil.com",
-     "theme": "Política e instituições",
-     "sentiment": -1,
-     "weight": 1,
-     "summary": "Na montagem do gabinete do quarto mandato, políticos derrotados nas eleições de 2026 ganham ministérios enquanto alguns aliados ficam de fora."
-    },
-    {
-     "title": "Caminhos e desafios do governo federal a partir de 2027",
-     "url": "https://portaldanoticia.com.br/economia/o-que-muda-no-quarto-mandato-de-lula-veja-as-prioridades-e-os-desafios-para-2027/",
-     "source": "portaldanoticia.com.br",
-     "theme": "Política e instituições",
-     "sentiment": 0,
-     "weight": 0.5,
-     "summary": "Análise aponta caminhos e desafios do governo federal a partir de 2027, com o início de um novo ciclo administrativo."
-    },
-    {
-     "title": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027",
-     "url": "https://vozdabaixada.com.br/as-mudancas-que-vao-redesenhar-a-seguranca-publica-no-brasil-a-partir-de-2027/",
-     "source": "vozdabaixada.com.br",
+     "title": "Nova etapa da Força Nacional no Plano Amas começa nesta segunda com sede em Manaus e segue até março de 2027",
+     "url": "https://agroflorestamazonia.com/noticias-recentes/nova-etapa-da-forca-nacional-no-plano-amas-comeca-nesta-segunda-com-sede-em-manaus-e-segue-ate-marco-de-2027/amp/",
+     "source": "agroflorestamazonia.com",
      "theme": "Segurança pública",
      "sentiment": 0,
      "weight": 0.5,
-     "summary": "Mudanças impulsionadas por emenda devem redesenhar institucionalmente a segurança pública brasileira a partir de 2027."
+     "summary": "Uma nova etapa da Força Nacional no Plano Amas começou com sede em Manaus e previsão de atuação até março de 2027."
+    },
+    {
+     "title": "Cadastro Único: programas sociais além do Bolsa Família - RHCentral",
+     "url": "https://rhcentral.com.br/cadastro-unico-programas-sociais-alem-do-bolsa-familia/",
+     "source": "rhcentral.com.br",
+     "theme": "Programas sociais",
+     "sentiment": 0,
+     "weight": 0.5,
+     "summary": "O Cadastro Único funciona como porta de entrada para programas sociais federais além do Bolsa Família."
     }
    ]
   }
  ],
- "updatedAt": "2026-12-28T15:00:58.496477Z"
+ "updatedAt": "2026-12-29T03:03:14.831141Z"
 }
