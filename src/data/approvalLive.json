@@ -2303,7 +2303,148 @@
           "summary": "Uma nova lei estendeu até 2028 o prazo para aplicação dos recursos de conectividade escolar e para devolução de valores não gastos."
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "balance": 0,
+      "stories": [
+        {
+          "title": "Lula telefona a presidente de Cuba e critica omissão do Conselho de Segurança da ONU",
+          "url": "https://gazetadoparana.com.br/global/lula-telefona-a-presidente-de-cuba-e-critica-omissao-do-conselho-de-seguranca-da-onu",
+          "source": "gazetadoparana.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula telefonou ao presidente de Cuba para manifestar solidariedade após o ataque dos Estados Unidos e criticou a omissão do Conselho de Segurança da ONU."
+        },
+        {
+          "title": "Lula avança na composição do ministério para o quarto mandato",
+          "url": "https://www.n3news.com.br/2026/12/lula-define-ministros-para-o-quarto-mandato",
+          "source": "www.n3news.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula avançou na composição do ministério para o quarto mandato, com nomes para o Planalto e para a Esplanada dos Ministérios."
+        },
+        {
+          "title": "Lula deve anunciar novos ministros em live com Janones nesta quarta",
+          "url": "https://diaadianewsba.com.br/2026/12/30/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta/",
+          "source": "diaadianewsba.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula anunciou uma live nesta quarta-feira na qual deve apresentar novos ministros do quarto mandato."
+        },
+        {
+          "title": "Déficit primário cai 44% em 2026 e atinge menor nível do mandato Lula 3",
+          "url": "https://iamonitornews.com.br/noticia/d-ficit-prim-rio-cai-44-em-2026-e-atinge-menor-n-vel-do-mandato-lula-3",
+          "source": "iamonitornews.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O déficit primário do governo central caiu 43,9% em 2026 e atingiu o menor nível do terceiro mandato de Lula."
+        },
+        {
+          "title": "A menos de uma semana da posse, Lula ainda não anunciou 21 ministros",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-definicao-ministerios.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "A menos de uma semana da posse para o quarto mandato, Lula ainda não havia anunciado 21 ministros."
+        },
+        {
+          "title": "Posse de Lula terá Esplanada fechada por quase uma semana e fiscalização reforçada nas rodovias",
+          "url": "https://anacao.com.br/noticias/posse-lula-esplanada-fechada-fiscalizacao-rodovias.html",
+          "source": "anacao.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "A Esplanada dos Ministérios foi fechada a partir de 30 de dezembro e as rodovias terão fiscalização reforçada para a posse de Lula em 5 de janeiro, com expectativa de até 500 mil pessoas."
+        },
+        {
+          "title": "Orçamento 2027: Lula terá R$ 496,3 bi para saúde e educação",
+          "url": "https://iamonitornews.com.br/noticia/or-amento-2027-lula-ter-r-496-3-bi-para-sa-de-e-educa-o",
+          "source": "iamonitornews.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O Orçamento de 2027 reservará o valor recorde de R$ 496,3 bilhões para saúde e educação no início do quarto mandato de Lula."
+        },
+        {
+          "title": "Alcolumbre promulga reajustes para servidores federais",
+          "url": "https://quenty.com.br/resumo/29-dezembro-2026/alcolumbre-promulga-reajustes-escalonados-apos-congresso-derrubar-vetos-de-lula",
+          "source": "quenty.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Alcolumbre promulgou reajustes escalonados para servidores federais após o Congresso derrubar vetos de Lula."
+        },
+        {
+          "title": "Lula picks Luciana Santos to lead a new entrepreneurship ministry in Brazil",
+          "url": "https://wireva.mib.news/item/bc6351d9-9bbc-48e0-9dea-9265746e68dd/lula-picks-luciana-santos-to-lead-a-new-entrepreneurship-ministry-in-brazil/",
+          "source": "wireva.mib.news",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula convidou Luciana Santos, atual ministra da Ciência e Tecnologia, para comandar um novo ministério voltado ao empreendedorismo."
+        },
+        {
+          "title": "Lula avançou com agendas no Congresso em ano marcado por eleição polarizada",
+          "url": "https://se4tfpgnui.map.azionedge.net/brasil/lula-avancou-com-agendas-no-congresso-em-ano-marcado-por-eleicao-polarizada",
+          "source": "se4tfpgnui.map.azionedge.net",
+          "theme": "Política e instituições",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Em retrospectiva do ano eleitoral polarizado, Lula conseguiu avançar pautas sociais, econômicas e de segurança no Congresso."
+        },
+        {
+          "title": "Lula delega a novo ministro da Justiça articulação com o STF",
+          "url": "https://destaquenominuto.com/2026/12/30/lula-delega-a-novo-ministro-da-justica-articulacao-com-o-stf/all/",
+          "source": "destaquenominuto.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula delegou a Marco Aurélio de Carvalho, escolhido para o Ministério da Justiça, a articulação do governo com o STF."
+        },
+        {
+          "title": "Lula chega ao novo mandato sem nomes no Senado para STF, Banco Central e Cade",
+          "url": "https://anexo5.com/noticia/lula-chega-ao-novo-mandato-sem-nomes-no-senado-para-stf-banco-central-e-cade",
+          "source": "anexo5.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Lula chega ao novo mandato sem indicações ao Senado para vagas no STF, no Banco Central e no Cade, entre ao menos 11 cadeiras vazias em tribunais superiores e órgãos."
+        },
+        {
+          "title": "Governo cassa aposentadoria de Silvinei Vasques, ex-chefe da PRF",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/governo-cassa-aposentadoria-de-silvinei-vasques-ex-chefe-da-prf.htm",
+          "source": "noticias.uol.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O Ministério da Segurança Pública determinou a cassação da aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal."
+        },
+        {
+          "title": "Brazil sets 30 December cut-off for year-end tax debt payments",
+          "url": "https://altovium.com/news/brazil-pgfn-year-end-payment-slips-december-30-2026",
+          "source": "altovium.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A PGFN orientou contribuintes a pagar até 30 de dezembro os débitos federais com vencimento no fim do ano."
+        },
+        {
+          "title": "FPM de 30 de dezembro cai 6,72% ante 2025 e exige cautela com o caixa de janeiro",
+          "url": "https://evoluta.adm.br/observatorio/noticias/fpm-30-dezembro-2026-terceiro-decendio-valor-bruto-liquido/",
+          "source": "evoluta.adm.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 0.5,
+          "summary": "O último repasse do FPM de 2026, de R$ 6,83 bilhões brutos às prefeituras, caiu 6,72% em relação a 2025."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-30T03:04:47.375302Z"
+  "updatedAt": "2026-12-30T15:00:30.013365Z"
 }
