@@ -2129,118 +2129,181 @@
     },
     {
       "date": "2026-12-29",
-      "balance": -1.8,
+      "balance": -3.7,
       "stories": [
         {
-          "sentiment": 1,
-          "source": "pernambucoagora.com",
-          "summary": "O dólar caiu para R$ 5,64 e o Ibovespa subiu após o anúncio, por Luiz Carlos Trabuco, dos novos membros da equipe econômica.",
-          "theme": "Economia",
-          "title": "Dólar cai para R$ 5,64 e Ibovespa sobe após anúncio da nova equipe econômica de Trabuco",
-          "url": "https://pernambucoagora.com/2026/12/29/dolar-cai-para-r-564-e-ibovespa-sobe-apos-anuncio-da-nova-equipe-economica-de-trabuco/",
-          "weight": 2
-        },
-        {
-          "sentiment": 0,
-          "source": "www.reuters.com",
-          "summary": "Lula condenou as ações militares dos Estados Unidos contra Cuba, classificando-as como inaceitáveis e uma afronta à paz na América Latina.",
+          "title": "Brazil condemns US attack on Cuba six days after accepting US ambassador; Congress divided",
+          "url": "https://sinalnacional.com.br/ja-jp/articles/brazil-condemns-us-attack-on-cuba-six-days-after-accepting-us-ambassador;-congress-divided",
+          "source": "sinalnacional.com.br",
           "theme": "Relações exteriores",
-          "title": "Lula diz que ações militares dos EUA contra Cuba são \"inaceitáveis\" e afrontam paz na América Latina",
-          "url": "https://www.reuters.com/pt/mundo/TL6NO4KXI5M5PMFRUGM4AXAETI-2026-12-28/",
-          "weight": 2
-        },
-        {
-          "sentiment": -1,
-          "source": "www.nrsupport.com.br",
-          "summary": "Senado e Câmara derrubaram vetos presidenciais e promulgaram reajustes salariais para servidores públicos e outras leis vetadas por Lula.",
-          "theme": "Política e instituições",
-          "title": "Congresso promulga reajustes e leis vetadas por Lula",
-          "url": "https://www.nrsupport.com.br/2026/12/congresso-promulga-reajustes-e-leis-vetadas-por-lula/",
-          "weight": 1.5
-        },
-        {
           "sentiment": 0,
-          "source": "www.reuters.com",
-          "summary": "O governo Lula planeja iniciar em janeiro a retirada gradual do subsídio à gasolina, reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79.",
-          "theme": "Economia",
-          "title": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-          "url": "https://www.reuters.com/pt/economia/JINB4Z4GD5IUBLUWWJPXULEM3I-2026-12-29/",
-          "weight": 1.5
+          "weight": 2,
+          "summary": "O governo brasileiro condenou o ataque dos Estados Unidos a Cuba e pediu atuação do Conselho de Segurança da ONU, em meio a divisão no Congresso."
         },
         {
+          "title": "Alcolumbre promulga reajustes para servidores federais",
+          "url": "https://quenty.com.br/resumo/29-dezembro-2026/alcolumbre-promulga-reajustes-escalonados-apos-congresso-derrubar-vetos-de-lula",
+          "source": "quenty.com.br",
+          "theme": "Política e instituições",
           "sentiment": -1,
-          "source": "desk.ao",
-          "summary": "Lula criticou a aprovação do Orçamento com R$ 68,7 bilhões em emendas do Congresso.",
-          "theme": "Política e instituições",
-          "title": "Lula critica Congresso por emendas de 68,7 mil milhões de reais",
-          "url": "https://desk.ao/2026/12/29/lula-critica-congresso-emendas-orcamento-2027/",
-          "weight": 1.5
+          "weight": 1.5,
+          "summary": "Davi Alcolumbre promulgou reajustes escalonados para servidores federais depois que o Congresso derrubou vetos de Lula."
         },
         {
-          "sentiment": 1,
-          "source": "datelineglobal.org",
-          "summary": "Gilberto Kassab afirmou que o novo governo Lula será mais amplo, com a participação do PSD.",
+          "title": "Veja quem são os 20 ministros anunciados por Lula para o novo mandato",
+          "url": "https://informaalagoas.com.br/2026/12/29/veja-quem-sao-os-20-ministros-anunciados-por-lula-para-o-novo-mandato/",
+          "source": "informaalagoas.com.br",
           "theme": "Política e instituições",
-          "title": "Kassab says Lula's new government will be broader, with PSD on board",
-          "url": "https://datelineglobal.org/country/brazil/2026-12-29/0071acd58d-kassab-says-lulas-new-government-will-be-broader-with-psd-on-board",
-          "weight": 1.5
-        },
-        {
-          "sentiment": -1,
-          "source": "pensemercado.com",
-          "summary": "Lula adiou para 2027 a indicação de um novo ministro ao Supremo Tribunal Federal diante de impasses políticos.",
-          "theme": "Política e instituições",
-          "title": "Lula adia indicação ao STF para 2027 diante de impasses políticos",
-          "url": "https://pensemercado.com/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
-          "weight": 1.5
-        },
-        {
           "sentiment": 0,
-          "source": "oinstante.com.br",
-          "summary": "Um grupo de trabalho do governo propôs monitorar e avaliar periodicamente R$ 547 bilhões em benefícios tributários federais.",
-          "theme": "Economia",
-          "title": "Governo propõe monitorar R$ 547 bilhões em benefícios tributários federais",
-          "url": "https://oinstante.com.br/2026/12/29/governo-propoe-monitorar-r-547-bilhoes-em-beneficios-tributarios-federais/",
-          "weight": 1
+          "weight": 1.5,
+          "summary": "Lula já anunciou 20 nomes para compor a equipe ministerial de seu quarto mandato."
         },
         {
-          "sentiment": -1,
-          "source": "brznews.com",
-          "summary": "O governo aprovou a reestruturação emergencial do Banco de Brasília, banco regional suspenso, para isolar R$ 17 bilhões.",
+          "title": "Lula escolhe general Tomás Paiva para o GSI e Luciana Santos para o Empreendedorismo",
+          "url": "https://360politica.com/rj/rio-de-janeiro/noticia/2026/12/29/lula-escolhe-general-tomas-paiva-para-o-gsi-e-luciana-santos-para-o-empreendedorismo-7c9c7d",
+          "source": "360politica.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula escolheu o general Tomás Paiva para o GSI e Luciana Santos para o Ministério do Empreendedorismo na montagem do novo governo."
+        },
+        {
+          "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+          "url": "https://thap.com.br/noticia/37765/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+          "source": "thap.com.br",
           "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O Tesouro afirmou que os subsídios para conter a alta dos combustíveis impediram o governo federal de alcançar superávit primário em 2026."
+        },
+        {
           "title": "Resgate estatal vai reestruturar banco regional suspenso BRB",
           "url": "https://brznews.com/pt/article/politics-government-bailout-to-restructure-suspended-regional-bank-brb",
-          "weight": 1
-        },
-        {
+          "source": "brznews.com",
+          "theme": "Economia",
           "sentiment": -1,
-          "source": "staging.ecloudms.com",
-          "summary": "A preferência por Messias em vez de Pacheco para o STF desagradou o presidente do Senado, Davi Alcolumbre, e acendeu um alerta no Planalto.",
+          "weight": 1.5,
+          "summary": "O governo aprovou a reestruturação emergencial do BRB, banco regional suspenso, para isolar R$ 17 bilhões em ativos tóxicos."
+        },
+        {
+          "title": "Lula liga para Díaz-Canel após reunião do Conselho de Segurança da ONU",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm",
+          "source": "noticias.uol.com.br",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula telefonou para o presidente cubano Miguel Díaz-Canel para expressar solidariedade a Cuba após a reunião do Conselho de Segurança da ONU."
+        },
+        {
+          "title": "Déficit primário cai 44% em 2026 e atinge menor nível do mandato Lula 3",
+          "url": "https://iamonitornews.com.br/noticia/d-ficit-prim-rio-cai-44-em-2026-e-atinge-menor-n-vel-do-mandato-lula-3",
+          "source": "iamonitornews.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O déficit primário do governo central caiu 43,9% em 2026 e atingiu o menor nível do terceiro mandato de Lula."
+        },
+        {
+          "title": "Lula escolhe Marco Aurélio para a Justiça apesar de resistência no STF",
+          "url": "https://portalgoias.com.br/2026/12/29/lula-escolhe-marco-aurelio-para-a-justica-apesar-de-resistencia-no-stf/",
+          "source": "portalgoias.com.br",
           "theme": "Política e instituições",
-          "title": "RBMT - Messias ao invés de Pacheco no STF desagrada Alcolumbre, e Planalto acende alerta",
-          "url": "http://staging.ecloudms.com/materia/pdf/11713",
-          "weight": 1
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Lula definiu o advogado Marco Aurélio de Carvalho como futuro ministro da Justiça, apesar da resistência no STF."
         },
         {
+          "title": "Lula adia indicação ao STF para 2027 diante de impasses políticos",
+          "url": "https://pensemercado.com/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
+          "source": "pensemercado.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Lula adiou para 2027 a indicação de um novo ministro do STF diante de impasses políticos."
+        },
+        {
+          "title": "Congresso promulga lei complementar que veda limitar despesas do Fust e mais 7 atos",
+          "url": "https://quempauta.com.br/iura-novit-curia/2026-12-29-dou/",
+          "source": "quempauta.com.br",
+          "theme": "Política e instituições",
           "sentiment": 0,
-          "source": "ncnews.com.br",
-          "summary": "A posse presidencial de Lula, marcada para 5 de janeiro, terá três linhas de revista em Brasília e proibição de drones, lasers e máscaras.",
+          "weight": 1,
+          "summary": "O Diário Oficial de 29 de dezembro trouxe a promulgação de lei complementar que veda limitar despesas do Fust, além de outros sete atos."
+        },
+        {
+          "title": "Bráulio Borges desiste de integrar a equipe de Trabuco na Fazenda",
+          "url": "https://valoresedinheiro.com.br/economia/braulio-borges-desiste-fazenda-trabuco/",
+          "source": "valoresedinheiro.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Bráulio Borges desistiu de integrar a equipe de Trabuco no Ministério da Fazenda, onde havia sido anunciado como subsecretário de Política Econômica."
+        },
+        {
+          "title": "Congresso derruba veto de Lula e estende isenção de taxa de navegação até 2031",
+          "url": "https://tv7.com.br/economia/congresso-derruba-veto-de-lula-e-estende-isencao-de-taxa-de-navegacao-ate-2031/",
+          "source": "tv7.com.br",
+          "theme": "Infraestrutura e energia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O Congresso derrubou veto de Lula e estendeu até 2031 a isenção de taxa que reduz custos da navegação fluvial e de longo curso."
+        },
+        {
+          "title": "Adiamento de indicação ao STF trava nomeações em 16 agências e deixa 43 vagas abertas",
+          "url": "https://5news.com.br/noticia/CDicpFhG-V2xVDkz/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-4",
+          "source": "5news.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O adiamento da indicação de um novo ministro do STF travou nomeações em 16 agências e deixou 43 vagas abertas."
+        },
+        {
+          "title": "Disputa sobre reforma tributária expõe dependência do governo do STF",
+          "url": "http://reeleito.com.br/noticias/falta-de-assessoria-juridica-fez-governo-lula-iii-dependente-do-supremo-118680",
+          "source": "reeleito.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Um impasse na implementação da reforma tributária expôs a dependência do governo Lula em relação ao STF."
+        },
+        {
+          "title": "Governo Federal investe R$ 11,3 milhões na entrega de 40 veículos-cela a cinco estados",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-investe-r-11-3-milhoes-na-entrega-de-40-veiculos-cela-a-cinco-estados",
+          "source": "www.gov.br",
           "theme": "Segurança pública",
-          "title": "Posse presidencial terá três linhas de revista e proibição de drones, lasers e máscaras em Brasília",
-          "url": "https://ncnews.com.br/2026/12/29/posse-presidencial/",
-          "weight": 1
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo federal entregou 40 veículos-cela a cinco estados, com investimento de R$ 11,3 milhões do Ministério da Justiça e Segurança Pública."
         },
         {
+          "title": "Governo pede retirada de PL de Bolsonaro sobre porte de arma; outros projetos para Oficiais de Justiça seguem no Congresso",
+          "url": "https://www.infojusbrasil.com.br/2026/12/blog-post_29.html",
+          "source": "www.infojusbrasil.com.br",
+          "theme": "Segurança pública",
           "sentiment": 0,
-          "source": "ravencrow.cloud",
-          "summary": "O governo abriu crédito extraordinário de R$ 3,02 bilhões para antecipar pagamentos judiciais relacionados ao Fundef, utilizando dotação orçamentária da saúde.",
+          "weight": 0.5,
+          "summary": "O governo pediu a retirada de projeto de Bolsonaro sobre porte de arma, enquanto outras propostas relativas a oficiais de justiça seguem tramitando no Congresso."
+        },
+        {
+          "title": "Governo Federal libera R$ 17 milhões para saúde na Bahia",
+          "url": "https://www.politicaaovivo.com/governo-federal-libera-r-17-milhoes-para-saude-na-bahia/",
+          "source": "www.politicaaovivo.com",
+          "theme": "Saúde",
+          "sentiment": 1,
+          "weight": 0.5,
+          "summary": "O Ministério da Saúde liberou R$ 17,07 milhões para reforçar a atenção primária em 18 municípios baianos."
+        },
+        {
+          "title": "Prazo para aplicar verba de conectividade escolar é estendido até 2028",
+          "url": "https://tv7.com.br/educacao/prazo-para-aplicar-verba-de-conectividade-escolar-e-estendido-ate-2028/",
+          "source": "tv7.com.br",
           "theme": "Educação",
-          "title": "Brazil opens BRL 3.02 billion in credit for Fundef court-ordered payments | Raven Crow",
-          "url": "https://ravencrow.cloud/en/news/brazil-opens-brl-3-02-billion-in-credit-for-fundef-court-ordered-payments-2026-12-24/",
-          "weight": 1
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Uma nova lei estendeu até 2028 o prazo para aplicação dos recursos de conectividade escolar e para devolução de valores não gastos."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-29T15:01:25.835303Z"
+  "updatedAt": "2026-12-30T03:04:47.375302Z"
 }
