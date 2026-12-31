@@ -2306,88 +2306,88 @@
     },
     {
       "date": "2026-12-30",
-      "balance": 0,
+      "balance": -0.8,
       "stories": [
         {
-          "title": "Lula telefona a presidente de Cuba e critica omissão do Conselho de Segurança da ONU",
-          "url": "https://gazetadoparana.com.br/global/lula-telefona-a-presidente-de-cuba-e-critica-omissao-do-conselho-de-seguranca-da-onu",
-          "source": "gazetadoparana.com.br",
-          "theme": "Relações exteriores",
+          "title": "Brazil's Lula unveils additional group of ministers for next term",
+          "url": "https://www.reuters.com/world/americas/brazils-lula-unveils-additional-group-ministers-next-term-2026-12-30/",
+          "source": "www.reuters.com",
+          "theme": "Política e instituições",
           "sentiment": 0,
           "weight": 2,
-          "summary": "Lula telefonou ao presidente de Cuba para manifestar solidariedade após o ataque dos Estados Unidos e criticou a omissão do Conselho de Segurança da ONU."
+          "summary": "Lula anunciou um grupo adicional de ministros e completou a equipe de 41 nomes para o quarto mandato que começa em janeiro."
         },
         {
-          "title": "Lula avança na composição do ministério para o quarto mandato",
-          "url": "https://www.n3news.com.br/2026/12/lula-define-ministros-para-o-quarto-mandato",
-          "source": "www.n3news.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula avançou na composição do ministério para o quarto mandato, com nomes para o Planalto e para a Esplanada dos Ministérios."
-        },
-        {
-          "title": "Lula deve anunciar novos ministros em live com Janones nesta quarta",
-          "url": "https://diaadianewsba.com.br/2026/12/30/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta/",
-          "source": "diaadianewsba.com.br",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "Lula anunciou uma live nesta quarta-feira na qual deve apresentar novos ministros do quarto mandato."
-        },
-        {
-          "title": "Déficit primário cai 44% em 2026 e atinge menor nível do mandato Lula 3",
-          "url": "https://iamonitornews.com.br/noticia/d-ficit-prim-rio-cai-44-em-2026-e-atinge-menor-n-vel-do-mandato-lula-3",
-          "source": "iamonitornews.com.br",
-          "theme": "Economia",
-          "sentiment": 1,
-          "weight": 1.5,
-          "summary": "O déficit primário do governo central caiu 43,9% em 2026 e atingiu o menor nível do terceiro mandato de Lula."
-        },
-        {
-          "title": "A menos de uma semana da posse, Lula ainda não anunciou 21 ministros",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-definicao-ministerios.ghtm",
+          "title": "João Campos, Gleisi e mais: derrotados nas eleições assumem ministérios",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/joao-campos-gleisi-e-mais-derrotados-nas-eleicoes-assumem-ministerios.ghtm",
           "source": "noticias.uol.com.br",
           "theme": "Política e instituições",
           "sentiment": -1,
           "weight": 1.5,
-          "summary": "A menos de uma semana da posse para o quarto mandato, Lula ainda não havia anunciado 21 ministros."
+          "summary": "Políticos derrotados nas eleições de outubro, como João Campos e Gleisi, foram acomodados por Lula em ministérios do quarto mandato."
         },
         {
-          "title": "Posse de Lula terá Esplanada fechada por quase uma semana e fiscalização reforçada nas rodovias",
-          "url": "https://anacao.com.br/noticias/posse-lula-esplanada-fechada-fiscalizacao-rodovias.html",
-          "source": "anacao.com.br",
-          "theme": "Segurança pública",
-          "sentiment": 0,
-          "weight": 1.5,
-          "summary": "A Esplanada dos Ministérios foi fechada a partir de 30 de dezembro e as rodovias terão fiscalização reforçada para a posse de Lula em 5 de janeiro, com expectativa de até 500 mil pessoas."
-        },
-        {
-          "title": "Orçamento 2027: Lula terá R$ 496,3 bi para saúde e educação",
-          "url": "https://iamonitornews.com.br/noticia/or-amento-2027-lula-ter-r-496-3-bi-para-sa-de-e-educa-o",
-          "source": "iamonitornews.com.br",
+          "title": "Bradesco's Trabuco Named Brazil Finance Minister as Markets Rally",
+          "url": "https://brznews.com/article/politics-bradesco-s-trabuco-named-brazil-finance-minister-as-markets-rally",
+          "source": "brznews.com",
           "theme": "Economia",
           "sentiment": 1,
           "weight": 1.5,
-          "summary": "O Orçamento de 2027 reservará o valor recorde de R$ 496,3 bilhões para saúde e educação no início do quarto mandato de Lula."
+          "summary": "A nomeação de Luiz Carlos Trabuco, do Bradesco, para o Ministério da Fazenda foi bem recebida pelo mercado e impulsionou ativos brasileiros."
         },
         {
-          "title": "Alcolumbre promulga reajustes para servidores federais",
-          "url": "https://quenty.com.br/resumo/29-dezembro-2026/alcolumbre-promulga-reajustes-escalonados-apos-congresso-derrubar-vetos-de-lula",
-          "source": "quenty.com.br",
+          "title": "Brasil termina 2026 com emprego recorde, dívida em alta e economia em desaceleração",
+          "url": "https://gazetadoparana.com.br/publico/brasil-termina-2026-com-emprego-recorde-divida-em-alta-e-economia-em-desaceleracao",
+          "source": "gazetadoparana.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O Brasil encerra 2026 com emprego e renda recordes, mas com dívida pública elevada, alto custo com juros e desaceleração econômica."
+        },
+        {
+          "title": "Lula iniciará quarto mandato com orçamento recorde de R$ 496,3 bilhões para saúde e educação",
+          "url": "https://atitudepopular.com.br/lula-iniciara-quarto-mandato-com-orcamento-recorde-de-r-4963-bilhoes-para-saude-e-educacao/",
+          "source": "atitudepopular.com.br",
+          "theme": "Saúde",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "O orçamento de 2027 prevê o recorde de R$ 496,3 bilhões para saúde e educação no início do quarto mandato de Lula."
+        },
+        {
+          "title": "Lula confirma ministro que apoiou Flávio Bolsonaro na eleição",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-confirma-ministro-que-apoiou-flavio-bolsonaro-na-eleicao.ghtm",
+          "source": "noticias.uol.com.br",
           "theme": "Política e instituições",
           "sentiment": -1,
           "weight": 1,
-          "summary": "Alcolumbre promulgou reajustes escalonados para servidores federais após o Congresso derrubar vetos de Lula."
+          "summary": "Lula confirmou Pedro Lucas, deputado do União Brasil que apoiou Flávio Bolsonaro na eleição, como ministro do novo governo."
         },
         {
-          "title": "Lula picks Luciana Santos to lead a new entrepreneurship ministry in Brazil",
-          "url": "https://wireva.mib.news/item/bc6351d9-9bbc-48e0-9dea-9265746e68dd/lula-picks-luciana-santos-to-lead-a-new-entrepreneurship-ministry-in-brazil/",
-          "source": "wireva.mib.news",
-          "theme": "Política e instituições",
+          "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
+          "url": "https://priscilapacheconews.com.br/2026/12/30/lula-diz-que-buscara-posto-para-marina-silva-a-nivel-internacional/",
+          "source": "priscilapacheconews.com.br",
+          "theme": "Meio ambiente e clima",
           "sentiment": 0,
           "weight": 1,
-          "summary": "Lula convidou Luciana Santos, atual ministra da Ciência e Tecnologia, para comandar um novo ministério voltado ao empreendedorismo."
+          "summary": "Lula afirmou que buscará um posto internacional para Marina Silva após deixá-la fora da nova equipe ministerial."
+        },
+        {
+          "title": "Brazil President Lula calls Cuba's Diaz-Canel, expresses solidarity over US strikes; criticises UN inaction",
+          "url": "http://www.HimachalPatrika.com/news/brazil-president-lula-calls-cubas-diaz-canel-expresses-solidarity-over-us-strikes-criticises-un-inaction20261230063909/",
+          "source": "www.himachalpatrika.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula telefonou para Miguel Díaz-Canel, prestou solidariedade a Cuba diante de ataques dos Estados Unidos e criticou a inação da ONU."
+        },
+        {
+          "title": "Lula quer ampliar investimentos no Brasil e levar a economia a pelo menos 8º lugar no mundo",
+          "url": "https://www.reuters.com/pt/brasil/FLSN6R3H5BPTRDNEZKSN77Z6XE-2026-12-31/",
+          "source": "www.reuters.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Em sua última live do ano, Lula defendeu ampliar investimentos para levar a economia brasileira a pelo menos o oitavo lugar mundial até o fim do quarto mandato."
         },
         {
           "title": "Lula avançou com agendas no Congresso em ano marcado por eleição polarizada",
@@ -2396,55 +2396,73 @@
           "theme": "Política e instituições",
           "sentiment": 1,
           "weight": 1,
-          "summary": "Em retrospectiva do ano eleitoral polarizado, Lula conseguiu avançar pautas sociais, econômicas e de segurança no Congresso."
+          "summary": "Balanço aponta que Lula avançou pautas sociais, econômicas e de segurança no Congresso em um ano de eleição polarizada."
+        },
+        {
+          "title": "Congresso promulga Lei do Fust e prorroga Fust Direto até 2031 | PalmasTOP",
+          "url": "https://palmastop.com/2026/12/30/congresso-promulga-trechos-da-lei-do-fust-e-prorroga-fust-direto-ate-2031",
+          "source": "palmastop.com",
+          "theme": "Infraestrutura e energia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O Congresso promulgou trechos da Lei do Fust e prorrogou o Fust Direto até 2031 após derrubar vetos de Lula, liberando recursos de telecomunicações."
+        },
+        {
+          "title": "Lula deixa vaga do STF para 2027, e 43 cargos em 16 órgãos federais seguem sem titular",
+          "url": "https://pontodapraia.com.br/noticia/81654-lula-deixa-vaga-do-stf-para-2027-e-43-cargos-em-16-orgaos-federais-seguem-sem",
+          "source": "pontodapraia.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Lula adiou a indicação para uma vaga do STF para 2027 enquanto 43 cargos em 16 órgãos federais permanecem sem titular."
         },
         {
           "title": "Lula delega a novo ministro da Justiça articulação com o STF",
           "url": "https://destaquenominuto.com/2026/12/30/lula-delega-a-novo-ministro-da-justica-articulacao-com-o-stf/all/",
           "source": "destaquenominuto.com",
-          "theme": "Política e instituições",
-          "sentiment": 0,
-          "weight": 1,
-          "summary": "Lula delegou a Marco Aurélio de Carvalho, escolhido para o Ministério da Justiça, a articulação do governo com o STF."
-        },
-        {
-          "title": "Lula chega ao novo mandato sem nomes no Senado para STF, Banco Central e Cade",
-          "url": "https://anexo5.com/noticia/lula-chega-ao-novo-mandato-sem-nomes-no-senado-para-stf-banco-central-e-cade",
-          "source": "anexo5.com",
-          "theme": "Política e instituições",
-          "sentiment": -1,
-          "weight": 1,
-          "summary": "Lula chega ao novo mandato sem indicações ao Senado para vagas no STF, no Banco Central e no Cade, entre ao menos 11 cadeiras vazias em tribunais superiores e órgãos."
-        },
-        {
-          "title": "Governo cassa aposentadoria de Silvinei Vasques, ex-chefe da PRF",
-          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/governo-cassa-aposentadoria-de-silvinei-vasques-ex-chefe-da-prf.htm",
-          "source": "noticias.uol.com.br",
           "theme": "Segurança pública",
           "sentiment": 0,
           "weight": 1,
-          "summary": "O Ministério da Segurança Pública determinou a cassação da aposentadoria de Silvinei Vasques, ex-diretor-geral da Polícia Rodoviária Federal."
+          "summary": "Lula delegou ao novo ministro da Justiça, Marco Aurélio, a articulação do governo com o STF."
         },
         {
-          "title": "Brazil sets 30 December cut-off for year-end tax debt payments",
-          "url": "https://altovium.com/news/brazil-pgfn-year-end-payment-slips-december-30-2026",
-          "source": "altovium.com",
-          "theme": "Economia",
-          "sentiment": 0,
-          "weight": 0.5,
-          "summary": "A PGFN orientou contribuintes a pagar até 30 de dezembro os débitos federais com vencimento no fim do ano."
+          "title": "Lei Antifacção e PEC da Segurança Pública consolidam avanços articulados pelo MJSP no Congresso Nacional",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/lei-antifaccao-e-pec-da-seguranca-publica-consolidam-avancos-articulados-pelo-mjsp-no-congresso-nacional-1",
+          "source": "www.gov.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O Ministério da Justiça destacou a Lei Antifacção e a PEC da Segurança Pública como avanços de sua articulação no Congresso."
         },
         {
-          "title": "FPM de 30 de dezembro cai 6,72% ante 2025 e exige cautela com o caixa de janeiro",
-          "url": "https://evoluta.adm.br/observatorio/noticias/fpm-30-dezembro-2026-terceiro-decendio-valor-bruto-liquido/",
-          "source": "evoluta.adm.br",
+          "title": "Lei do primeiro emprego entra em vigor | Aresta",
+          "url": "https://canalaresta.com.br/2026/12/30/congresso-derruba-veto-do-governo-e-lei-do-primeiro-emprego-entra-em-vigor/",
+          "source": "canalaresta.com.br",
           "theme": "Economia",
           "sentiment": -1,
           "weight": 0.5,
-          "summary": "O último repasse do FPM de 2026, de R$ 6,83 bilhões brutos às prefeituras, caiu 6,72% em relação a 2025."
+          "summary": "A lei do primeiro emprego entrou em vigor após o Congresso derrubar veto do governo, reduzindo encargos para a contratação de jovens sem experiência formal."
+        },
+        {
+          "title": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+          "url": "http://alternativafm98.net/post/229494/governo-cassa-aposentadoria-de-silvinei-vasques-condenado-pelo-stf",
+          "source": "alternativafm98.net",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor da PRF condenado pelo STF."
+        },
+        {
+          "title": "Posse de Lula terá Esplanada fechada por quase uma semana e fiscalização reforçada nas rodovias",
+          "url": "https://anacao.com.br/noticias/posse-lula-esplanada-fechada-fiscalizacao-rodovias.html",
+          "source": "anacao.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O esquema de segurança da posse de Lula fechará a Esplanada por quase uma semana e reforçará a fiscalização nas rodovias."
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-30T15:00:30.013365Z"
+  "updatedAt": "2026-12-31T03:04:09.434734Z"
 }
