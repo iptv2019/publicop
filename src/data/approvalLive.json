@@ -2462,7 +2462,139 @@
           "summary": "O esquema de segurança da posse de Lula fechará a Esplanada por quase uma semana e reforçará a fiscalização nas rodovias."
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "balance": -2.3,
+      "stories": [
+        {
+          "title": "Lula divulga lista completa dos ministros; confira todos os nomes",
+          "url": "https://www.assbrasiljornalistas.org/lula-divulga-lista-completa-dos-ministros-confira-todos-os-nomes/",
+          "source": "www.assbrasiljornalistas.org",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula concluiu a formação de seu quarto governo e divulgou a lista completa dos 41 ministros."
+        },
+        {
+          "title": "Lula monta governo mais pragmático para 2027 com foco em contas públicas, custo de vida e apoio no Congresso",
+          "url": "https://www.bra1.com.br/politica/id-764592/lula_monta_governo_mais_pragmatico_para_2027_com_foco_em_contas_publicas_custo_de_vida_e_apoio_no_congresso",
+          "source": "www.bra1.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Análise aponta um governo Lula mais pragmático em 2027, com Economia entregue a nome do mercado, maior espaço ao Centrão e foco em contas públicas, custo de vida e apoio no Congresso."
+        },
+        {
+          "title": "Governo restabelece PIS e Cofins sobre gasolina em cerca de R$ 0,10 por litro em janeiro",
+          "url": "https://news.ae7tecnologia.com.br/noticias/2026-12-31-gasolina-pis-cofins-10-centavos-litro-janeiro",
+          "source": "news.ae7tecnologia.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Decreto restabeleceu parcialmente PIS e Cofins sobre a gasolina em cerca de R$ 0,10 por litro em janeiro, manteve a Cide zerada e prorrogou o benefício do etanol até 31 de janeiro."
+        },
+        {
+          "title": "Promessa de Lula para acabar com a fome vence nesta quinta – Fala Marback!",
+          "url": "https://paulo-henrique-coelho-marback-doliveira.portaldenoticiaspro.com.br/a-promessa-de-lula-vence-hoje-e-ja-tem-quase-24-anos/",
+          "source": "paulo-henrique-coelho-marback-doliveira.portaldenoticiaspro.com.br",
+          "theme": "Programas sociais",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "Venceu o prazo da promessa de Lula de acabar com a fome até o fim de 2026, enquanto relatório da ONU registra 1,2 milhão de pessoas em insegurança alimentar severa."
+        },
+        {
+          "title": "Ministros de Lula: 21 nomes anunciados, sem Haddad e Marina",
+          "url": "https://www.prona.com.br/ministros-de-lula-21-nomes-anunciados-sem-haddad-e-marina/",
+          "source": "www.prona.com.br",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O anúncio de mais 21 ministros confirmou as ausências de Fernando Haddad e Marina Silva no novo governo."
+        },
+        {
+          "title": "Washington Sends an Envoy to Luiz Inácio Lula da Silva's Inauguration as the Cuba Strike Tests His New Alliance",
+          "url": "https://paral.news/a/en/2026-12-31/lula-fourth-term-trump-cuba-economy.html",
+          "source": "paral.news",
+          "theme": "Relações exteriores",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Os Estados Unidos enviarão um representante à posse de Lula, em meio a tensões envolvendo Cuba que testam a nova relação diplomática brasileira."
+        },
+        {
+          "title": "Lula says he spoke 40 minutes with Cuba's Díaz-Canel and accuses US of inventing stories",
+          "url": "https://intelmapper.com/e/tg_ClashReport_112372.html",
+          "source": "intelmapper.com",
+          "theme": "Relações exteriores",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula afirmou ter conversado por 40 minutos com o presidente cubano Díaz-Canel e acusou os Estados Unidos de inventar histórias."
+        },
+        {
+          "title": "Promessas econômicas que Lula 3 deixou pendentes",
+          "url": "https://claudiodantas.com.br/promessas-economicas-lula-3/",
+          "source": "claudiodantas.com.br",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Balanço do terceiro mandato destaca promessas econômicas não cumpridas e um Brasil mais endividado."
+        },
+        {
+          "title": "Lula postpones Supreme Court nomination to 2027 amid political impasses",
+          "url": "https://pensemercado.com/en/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
+          "source": "pensemercado.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Lula adiou para 2027 a indicação de um novo ministro do Supremo Tribunal Federal diante de impasses políticos."
+        },
+        {
+          "title": "Quem é Álvaro Duboc, número 2 da Segurança Pública",
+          "url": "https://ncnews.com.br/2026/12/31/alvaro-duboc-alckmin-ministerio-seguranca/",
+          "source": "ncnews.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Geraldo Alckmin escolheu o delegado aposentado da Polícia Federal Álvaro Duboc como secretário-executivo do Ministério da Segurança Pública."
+        },
+        {
+          "title": "União investe R$ 1,8 bilhão em segurança com repasses para 2027",
+          "url": "http://piodojacuu.blogspot.com/2026/12/uniao-investe-r-18-bilhao-em-seguranca.html",
+          "source": "piodojacuu.blogspot.com",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo federal destinou R$ 1,8 bilhão a investimentos em segurança pública, com repasses previstos para 2027."
+        },
+        {
+          "title": "Governo do Brasil amplia prazos para exigência de cadastro biométrico em benefícios sociais",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-amplia-prazos-para-exigencia-de-cadastro-biometrico-em-beneficios-sociais",
+          "source": "www.gov.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O governo ampliou os prazos para a exigência de cadastro biométrico de beneficiários de programas sociais."
+        },
+        {
+          "title": "Governo Lula pede ao STF que derrube lei de banheiros por sexo biológico em igrejas",
+          "url": "https://guaranewsnoticias.com.br/noticia/governo-lula-pede-ao-stf-que-derrube-lei-de-banheiros-por-sexo-biologico-em-igrejas",
+          "source": "guaranewsnoticias.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A Advocacia-Geral da União pediu ao STF que declare inconstitucional a lei paraense que separa banheiros por sexo biológico em igrejas e escolas confessionais."
+        },
+        {
+          "title": "Lula says he will seek a position for Marina Silva at international level",
+          "url": "https://www.tangwall4nebraska.com/lula-says-he-will-seek-a-position-for-marina-silva-at-international-level/",
+          "source": "www.tangwall4nebraska.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "Lula afirmou que buscará uma posição em âmbito internacional para Marina Silva, fora do novo ministério."
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-31T03:04:09.434734Z"
+  "updatedAt": "2027-01-01T03:03:56.912706Z"
 }
