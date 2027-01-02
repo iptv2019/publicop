@@ -2594,7 +2594,121 @@
           "summary": "Lula afirmou que buscará uma posição em âmbito internacional para Marina Silva, fora do novo ministério."
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "balance": 1.7,
+      "stories": [
+        {
+          "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+          "url": "https://www.contaimpostos.com.br/noticias/2027-01-01-pacote-fiscal-veja-mudancas-que-comecam-a-valer-nesta-sexta-feira-5ea29b",
+          "source": "www.contaimpostos.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "O pacote fiscal aprovado pelo Congresso entra em vigor nesta sexta-feira, com novas regras para o controle das contas públicas federais, redução de incentivos e mudanças tributárias."
+        },
+        {
+          "title": "Lula anuncia últimos 21 ministros e fecha equipe de governo com 41 pastas",
+          "url": "https://ncnews.com.br/2027/01/01/lula-anuncia-ultimos/",
+          "source": "ncnews.com.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula anunciou os últimos 21 ministros e fechou a equipe de seu quarto mandato com 41 pastas."
+        },
+        {
+          "title": "For the first time, Brazil's presidential inauguration is not on January 1",
+          "url": "https://minhasnoticias.ia.br/en/news/2027-01-01/for-the-first-time-brazil-s-presidential-inauguration-is-not-on-january-1/",
+          "source": "minhasnoticias.ia.br",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Pela primeira vez, a posse presidencial não ocorre em 1º de janeiro, e Lula assumirá o quarto mandato em 5 de janeiro, conforme emenda constitucional de 2021."
+        },
+        {
+          "title": "Novo salário mínimo, MEI, licença-paternidade, multas de trânsito, IPVA: o que muda em janeiro",
+          "url": "https://maringafm.com.br/noticia/novo-salario-minimo-mei-licenca-paternidade-multas-de-transito-ipva-o-que-muda-em-janeiro",
+          "source": "maringafm.com.br",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Janeiro começa com salário mínimo R$ 122 maior e mudanças para MEI, licença-paternidade, multas de trânsito e IPVA."
+        },
+        {
+          "title": "Alckmin anuncia mais R$ 1,8 bilhão do governo Lula para a Segurança Pública",
+          "url": "https://www.pcdobnazare.com.br/blog/alckmin-anuncia-mais-r-1-8-bilhao-do-governo-lula-para-a-seguranca-publica-62fb41",
+          "source": "www.pcdobnazare.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "Alckmin anunciou mais R$ 1,8 bilhão do governo Lula para a segurança pública."
+        },
+        {
+          "title": "Lula vetoes rule that left the extra 2027 spending freeze to the executive",
+          "url": "https://radarfold.com/en/news/lula-vetoes-rule-that-left-the-extra-2027-spending-freeze-to-the-executive",
+          "source": "radarfold.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Lula vetou cláusula da lei de diretrizes orçamentárias de 2027 que deixava ao Executivo a decisão sobre o congelamento extra de gastos."
+        },
+        {
+          "title": "Jorge Messias rejected: Lula's Supreme Court setback | VDD",
+          "url": "https://vddbrazil.com/en/jorge-messias-supreme-court-senate-rejection/",
+          "source": "vddbrazil.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Após a rejeição de Jorge Messias pelos senadores, Lula precisará indicar um novo nome para o STF, em um revés para o governo."
+        },
+        {
+          "title": "Brazil forgives small-business debts automatically from New Year's Day",
+          "url": "https://wireva.mib.news/item/671202bc-16f0-43cb-91b7-f823123844e2/brazil-forgives-small-business-debts-automatically-from-new-year-s-day/",
+          "source": "wireva.mib.news",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Microempreendedores terão parte de suas dívidas com o governo federal perdoada automaticamente a partir de 1º de janeiro, sem necessidade de solicitação."
+        },
+        {
+          "title": "Alckmin nomeia ex-delegado da PF para secretaria-executiva da Segurança Pública",
+          "url": "https://www.webradiotribuna.com/2027/01/alckmin-nomeia-ex-delegado-da-pf-para.html",
+          "source": "www.webradiotribuna.com",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "Alckmin escolheu um ex-delegado da Polícia Federal para a secretaria-executiva do futuro Ministério da Segurança Pública."
+        },
+        {
+          "title": "Orçamento 2027: Lula terá R$ 496,3 bi para saúde e educação",
+          "url": "https://iamonitornews.com.br/noticia/or-amento-2027-lula-ter-r-496-3-bi-para-sa-de-e-educa-o",
+          "source": "iamonitornews.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O orçamento de 2027 destina R$ 496,3 bilhões à saúde e à educação, valor apresentado como recorde histórico, apesar dos desafios de execução."
+        },
+        {
+          "title": "Segurança pública em 2027: o que o governo pode mudar no combate às facções?",
+          "url": "https://agregador.com.br/noticias/seguranca-publica-em-2027-o-que-o-governo-pode-mudar-no-combate-as-faccoes.html",
+          "source": "agregador.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A partir da posse em 5 de janeiro, o governo poderá promover mudanças no combate ao crime organizado e às facções em 2027."
+        },
+        {
+          "title": "Brazil Sets January Gasoline Tax Rates and Extends Zero Cide Levy",
+          "url": "https://courtscast.com/brazil-january-2027-gasoline-pis-cofins-cide-decree-13226/",
+          "source": "courtscast.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "O governo federal definiu as alíquotas de janeiro de contribuições sobre a gasolina e manteve zerada a Cide até 31 de janeiro."
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-01T03:03:56.912706Z"
+  "updatedAt": "2027-01-02T03:03:43.812442Z"
 }
