@@ -2708,7 +2708,130 @@
           "summary": "O governo federal definiu as alíquotas de janeiro de contribuições sobre a gasolina e manteve zerada a Cide até 31 de janeiro."
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "balance": 0.7,
+      "stories": [
+        {
+          "title": "Lula vetoes parts of 2027 budget guidelines law, including protection for federal universities",
+          "url": "https://datelineglobal.org/country/brazil/2027-01-02/f52a059a55-lula-vetoes-parts-of-2027-budget-guidelines-law-including-protection-for-federal",
+          "source": "datelineglobal.org",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 2,
+          "summary": "Lula vetou partes da Lei de Diretrizes Orçamentárias de 2027, incluindo a proteção prevista para as universidades federais."
+        },
+        {
+          "title": "Lula cabinet: 21 new ministers complete Brazil's 41 posts | VDD",
+          "url": "https://vddbrazil.com/en/lula-cabinet-21-new-ministers-41/",
+          "source": "vddbrazil.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1.5,
+          "summary": "Lula anunciou 21 novos ministros, entre eles João Campos, Rafael Fonteles e Marcelo Freixo, e completou os 41 cargos do governo do quarto mandato."
+        },
+        {
+          "title": "Segurança pública terá investimento bilionário em viaturas, armamentos, drones e tecnologia em 2027",
+          "url": "https://ancora1.com/noticias/segurana-pblica-ter-investimento-bilionrio-em-viaturas-armamentos-drones-e-tecnologia-em-2027",
+          "source": "ancora1.com",
+          "theme": "Segurança pública",
+          "sentiment": 1,
+          "weight": 1.5,
+          "summary": "A segurança pública deverá receber investimento bilionário em 2027 para viaturas, armamentos, drones e tecnologia de modernização."
+        },
+        {
+          "title": "Brazil's Lula government plans measures to raise fiscal adjustment target to $14 billion",
+          "url": "https://gmteight.com/flash/detail/1606605",
+          "source": "gmteight.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1.5,
+          "summary": "O governo Lula planeja medidas para elevar a meta de ajuste fiscal para US$ 14 bilhões diante de preocupações de investidores."
+        },
+        {
+          "title": "Presidential inauguration moves to 5 January for the first time",
+          "url": "https://www.brazilminute.com/news/presidential-inauguration-moves-to-5-january-for-the-first-time",
+          "source": "www.brazilminute.com",
+          "theme": "Política e instituições",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "A posse presidencial ocorrerá em 5 de janeiro pela primeira vez, após emenda de 2021 encerrar as transmissões de cargo no Ano-Novo, com governadores assumindo no dia seguinte."
+        },
+        {
+          "title": "Brazil begins 2027 with ministerial changes and challenges to boost investments",
+          "url": "https://www.bnamericas.com/en/analysis/brazil-begins-2027-with-ministerial-changes-and-challenges-to-boost-investments",
+          "source": "www.bnamericas.com",
+          "theme": "Economia",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "O Brasil começa 2027 com mudanças ministeriais e o desafio de impulsionar investimentos em um cenário de desaceleração econômica."
+        },
+        {
+          "title": "Lula postpones Supreme Court nomination to 2027 amid political impasses",
+          "url": "https://pensemercado.com/en/news/lula-adia-indicacao-ao-stf-para-2027-diante-de-impasses-politicos-56ba6b",
+          "source": "pensemercado.com",
+          "theme": "Política e instituições",
+          "sentiment": -1,
+          "weight": 1,
+          "summary": "Lula adiou para 2027 a indicação de um novo ministro do STF em meio a impasses políticos."
+        },
+        {
+          "title": "Reeleito, Lula planeja para o 4º mandato 40 horas, mais programas sociais e IA",
+          "url": "https://www.theinsider.com.br/eleicoes2026/reeleito-lula-planeja-para-o-4o-mandato-40-horas-mais-programas-sociais-e-ia",
+          "source": "www.theinsider.com.br",
+          "theme": "Programas sociais",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "Para o quarto mandato, Lula planeja jornada de 40 horas, ampliação de programas sociais e iniciativas de inteligência artificial."
+        },
+        {
+          "title": "Governo Lula prevê R$ 495,6 bi para 7 programas sociais em 2027",
+          "url": "https://360politica.com/rj/rio-de-janeiro/noticia/2027/01/02/governo-lula-preve-r-4956-bi-para-7-programas-sociais-em-2027-92a626",
+          "source": "360politica.com",
+          "theme": "Programas sociais",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O governo prevê R$ 495,6 bilhões para sete programas sociais em 2027, com o Bolsa Família liderando a estimativa orçamentária."
+        },
+        {
+          "title": "Governo apresenta plano fiscal para equilibrar contas em 2027 sem cortar investimentos sociais",
+          "url": "https://www.theinsider.com.br/economia/governo-apresenta-plano-fiscal-para-equilibrar-contas-em-2027-sem-cortar-investi",
+          "source": "www.theinsider.com.br",
+          "theme": "Economia",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O ministro do Planejamento e Orçamento, Bruno Moretti, apresentou plano fiscal para equilibrar as contas em 2027 sem cortar investimentos sociais."
+        },
+        {
+          "title": "Brazil's Congress approves 2027 budget with R$68.7 billion linked to lawmakers' amendments",
+          "url": "https://www.monoscoops.com/story/brazil-congress-budget-amendments-1d54db3e/",
+          "source": "www.monoscoops.com",
+          "theme": "Economia",
+          "sentiment": 0,
+          "weight": 1,
+          "summary": "O Congresso aprovou o orçamento de 2027 com R$ 68,7 bilhões vinculados a emendas parlamentares, e o texto segue para sanção de Lula."
+        },
+        {
+          "title": "Orçamento 2027: Lula terá R$ 496,3 bi para saúde e educação",
+          "url": "https://iamonitornews.com.br/noticia/or-amento-2027-lula-ter-r-496-3-bi-para-sa-de-e-educa-o",
+          "source": "iamonitornews.com.br",
+          "theme": "Saúde",
+          "sentiment": 1,
+          "weight": 1,
+          "summary": "O orçamento de 2027 destina R$ 496,3 bilhões à saúde e à educação, valor descrito como recorde histórico, embora enfrente desafios."
+        },
+        {
+          "title": "Segurança pública em 2027: o que o governo pode mudar no combate às facções?",
+          "url": "https://agregador.com.br/noticias/seguranca-publica-em-2027-o-que-o-governo-pode-mudar-no-combate-as-faccoes.html",
+          "source": "agregador.com.br",
+          "theme": "Segurança pública",
+          "sentiment": 0,
+          "weight": 0.5,
+          "summary": "A partir de 5 de janeiro, mudanças na segurança pública podem alterar a estratégia do governo no combate às facções e ao crime organizado."
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T03:03:43.812442Z"
+  "updatedAt": "2027-01-02T15:05:23.612436Z"
 }
